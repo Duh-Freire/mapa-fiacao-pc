@@ -1,0 +1,1569 @@
+{
+  "aceite": {
+    "data_hora": "2026-11-29T23:00:00-03:00",
+    "itens_confirmados": [
+      "corsair-cx650-cp9020278",
+      "deepcool-ak400",
+      "gigabyte-gv-r76gaming-oc-8gd"
+    ],
+    "itens_corrigidos": [],
+    "itens_nao_verificados": [
+      "cpuc.fan.corrente_max_a",
+      "fonte.atx24.consumo_a",
+      "fonte.atx24.corrente_max_a",
+      "fonte.atx24.tensao_v",
+      "fonte.cpu_eps.consumo_a",
+      "fonte.cpu_eps.corrente_max_a",
+      "fonte.cpu_eps.tensao_v",
+      "fonte.molex1.consumo_a",
+      "fonte.molex1.corrente_max_a",
+      "fonte.molex1.tensao_v",
+      "fonte.molex2.consumo_a",
+      "fonte.molex2.corrente_max_a",
+      "fonte.molex2.tensao_v",
+      "fonte.pcie1.consumo_a",
+      "fonte.pcie1.corrente_max_a",
+      "fonte.pcie1.tensao_v",
+      "fonte.pcie2.consumo_a",
+      "fonte.pcie2.corrente_max_a",
+      "fonte.pcie2.tensao_v",
+      "gab.painel_audio.consumo_a",
+      "gab.painel_audio.corrente_max_a",
+      "gab.painel_audio.tensao_v",
+      "gab.painel_usb2.consumo_a",
+      "gab.painel_usb2.corrente_max_a",
+      "gab.painel_usb2.tensao_v",
+      "gab.painel_usb3.consumo_a",
+      "gab.painel_usb3.corrente_max_a",
+      "gab.painel_usb3.tensao_v",
+      "gpu.pcie_8pin.consumo_a",
+      "gpu.pcie_8pin.corrente_max_a",
+      "gpu.pcie_8pin.tensao_v",
+      "gpu.pcie_x16.consumo_a",
+      "gpu.pcie_x16.corrente_max_a",
+      "gpu.pcie_x16.tensao_v",
+      "l1.argb.corrente_max_a",
+      "l1.motor.corrente_max_a",
+      "l1.motor.tensao_v",
+      "l2.argb.corrente_max_a",
+      "l2.motor.corrente_max_a",
+      "l2.motor.tensao_v",
+      "mb.aafp.consumo_a",
+      "mb.aafp.corrente_max_a",
+      "mb.aafp.tensao_v",
+      "mb.add_gen2.consumo_a",
+      "mb.cha_fan1.consumo_a",
+      "mb.cha_fan2.consumo_a",
+      "mb.cpu_fan.consumo_a",
+      "mb.cpu_opt.consumo_a",
+      "mb.eatx12v.consumo_a",
+      "mb.eatx12v.corrente_max_a",
+      "mb.eatx12v.tensao_v",
+      "mb.eatxpwr.consumo_a",
+      "mb.eatxpwr.corrente_max_a",
+      "mb.eatxpwr.tensao_v",
+      "mb.f_panel.consumo_a",
+      "mb.f_panel.corrente_max_a",
+      "mb.f_panel.tensao_v",
+      "mb.pciex16_1.consumo_a",
+      "mb.pciex16_1.corrente_max_a",
+      "mb.pciex16_1.tensao_v",
+      "mb.rgb_header1.consumo_a",
+      "mb.rgb_header2.consumo_a",
+      "mb.u32g1_12.consumo_a",
+      "mb.u32g1_12.corrente_max_a",
+      "mb.u32g1_12.tensao_v",
+      "mb.usb_e12.consumo_a",
+      "mb.usb_e12.corrente_max_a",
+      "mb.usb_e12.tensao_v",
+      "mb.usb_e34.consumo_a",
+      "mb.usb_e34.corrente_max_a",
+      "mb.usb_e34.tensao_v",
+      "t1.argb.corrente_max_a",
+      "t1.motor.corrente_max_a",
+      "t1.motor.tensao_v"
+    ],
+    "papel": "montador",
+    "responsavel": "Teste",
+    "sha256": "6e73df1639c98a06b2b203749373397b20ea74f929c737b5745e8d6a1e5b7342",
+    "texto_termo": "TERMO DE CONFERÊNCIA DO MAPA DE FIAÇÃO\n\nEu, o responsável identificado neste termo, declaro que:\n1. Conferi os dados deste mapa com as peças que tenho em mãos e com os manuais e páginas citados nas fontes.\n2. Entendo que os itens listados como \"não verificados\" não têm fonte e devem ser conferidos por mim antes de ligar o PC.\n3. Os dados que corrigi estão listados como corrigidos e passam a valer como observação minha.\n4. Entendo que este mapa precisa ser revisado antes de ligar o PC e que ele não substitui os manuais da placa, da fonte e das demais peças.\n5. Sei que, se qualquer dado for alterado depois deste termo, o código de verificação (SHA-256) deixa de bater e o mapa passa a mostrar \"dados alterados após o aceite\"."
+  },
+  "bios_rules": [],
+  "build": {
+    "data": "2026-11-29",
+    "id": "sim2-tuf-b550m-cv100",
+    "nome": "2ª simulação: TUF GAMING B550M-PLUS + CV100 PEB + AK400",
+    "observacoes": "PC desmontado: todas as ligações planejadas (pendentes). A placa tem um só header ARGB (ADD_GEN 2): só o fan L1 vai nele; L2 e T1 ficam com o ARGB solto até haver um hub ARGB. RGB_HEADER1/2 são 12 V: nunca ligar ARGB neles."
+  },
+  "chains": [],
+  "components": [
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 155,
+        "fonte": "deepcool-ak400",
+        "largura": 127,
+        "nota": "largura = largura do fan; altura = do processador ao topo; profundidade = aletas + fan",
+        "profundidade": 97
+      },
+      "firmware": null,
+      "id": "cpuc",
+      "iluminacao": "nenhuma",
+      "marca": "DeepCool",
+      "modelo": "AK400",
+      "nome": "Air cooler DeepCool AK400",
+      "nome_curto": "AK400",
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": "deepcool-ak400",
+            "status": "verificado",
+            "valor": 0.13
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "fan",
+          "nome": "Fan do cooler (4 pinos PWM)",
+          "papel": "plugue",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "deepcool-ak400",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "tipo": "cooler_ar"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 86,
+        "fonte": "padrao-atx-fonte",
+        "largura": 150,
+        "nota": "padrão ATX, conferir",
+        "profundidade": 140
+      },
+      "firmware": null,
+      "id": "fonte",
+      "marca": "Corsair",
+      "modelo": "CX650 CP-9020278",
+      "modular": false,
+      "nome": "Fonte Corsair CX650 (CP-9020278)",
+      "nome_curto": "CX650",
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "atx24",
+          "nome": "24 pinos",
+          "papel": "plugue",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "atx_24pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "cpu_eps",
+          "nome": "CPU 4+4",
+          "papel": "plugue",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "eps_cpu_8pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "molex1",
+          "nome": "Molex 1",
+          "papel": "header",
+          "protocolo": "dc",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "molex_4pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "molex2",
+          "nome": "Molex 2",
+          "papel": "header",
+          "protocolo": "dc",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "molex_4pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "corsair-cx650-cp9020278",
+            "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+          },
+          "id": "pcie1",
+          "nome": "PCIe 6+2 (1)",
+          "papel": "plugue",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "pcie_8pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "corsair-cx650-cp9020278",
+            "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+          },
+          "id": "pcie2",
+          "nome": "PCIe 6+2 (2)",
+          "papel": "plugue",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "pcie_8pin"
+        }
+      ],
+      "potencia_w": {
+        "fonte": "corsair-cx650-cp9020278",
+        "valor": 650
+      },
+      "revisao": null,
+      "tipo": "fonte"
+    },
+    {
+      "arquitetura": "camara_dupla",
+      "arquitetura_fonte": "obs-montador-cv100-peb",
+      "catalogo": "encontrado",
+      "cooler_max_mm": {
+        "fonte": "mancer-cv100-peb-ficha",
+        "valor": 160
+      },
+      "dimensoes_mm": {
+        "altura": 370,
+        "fonte": "mancer-cv100-peb-ficha",
+        "largura": 270,
+        "nota": "a ficha chama 340 mm de 'Comprimento'; usado como profundidade (frente a trás), conferir",
+        "profundidade": 340
+      },
+      "firmware": null,
+      "gpu_max_mm": {
+        "fonte": "mancer-cv100-peb-ficha",
+        "valor": 320
+      },
+      "id": "gab",
+      "marca": "Mancer",
+      "modelo": "CV100 Purple Edition PEB",
+      "montagens": [
+        {
+          "fonte": "mancer-cv100-peb-ficha",
+          "id": "lateral",
+          "local": "lateral",
+          "quantidade": 2,
+          "radiador": [],
+          "tamanhos_fan": [
+            120
+          ]
+        },
+        {
+          "fonte": "mancer-cv100-peb-ficha",
+          "id": "traseira",
+          "local": "traseira",
+          "quantidade": 1,
+          "radiador": [
+            120
+          ],
+          "tamanhos_fan": [
+            120
+          ]
+        },
+        {
+          "fonte": "mancer-cv100-peb-ficha",
+          "id": "topo",
+          "local": "topo",
+          "quantidade": 2,
+          "radiador": [
+            240
+          ],
+          "tamanhos_fan": [
+            120
+          ]
+        },
+        {
+          "fonte": "mancer-cv100-peb-ficha",
+          "id": "inferior",
+          "local": "inferior",
+          "quantidade": 2,
+          "radiador": [],
+          "tamanhos_fan": [
+            120
+          ]
+        }
+      ],
+      "nome": "Gabinete Mancer CV100 Purple Edition (MCR-CV100-PEB)",
+      "nome_curto": "CV100",
+      "painel_frontal": {
+        "fonte": "mancer-cv100-peb-ficha",
+        "portas": [
+          "painel_audio",
+          "painel_usb2",
+          "painel_usb3"
+        ]
+      },
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "painel_audio",
+          "nome": "HD AUDIO",
+          "papel": "plugue",
+          "protocolo": "audio",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "audio_hd"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "painel_usb2",
+          "nome": "USB 2.0 (painel, 2 portas)",
+          "papel": "plugue",
+          "protocolo": "usb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "usb2_9pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "painel_usb3",
+          "nome": "USB 3.0 (painel)",
+          "papel": "plugue",
+          "protocolo": "usb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "usb3_19pin"
+        }
+      ],
+      "revisao": null,
+      "tipo": "gabinete"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 115,
+        "fonte": "gigabyte-gv-r76gaming-oc-8gd",
+        "largura": 282,
+        "nota": "comprimento × altura × espessura",
+        "profundidade": 50
+      },
+      "firmware": null,
+      "id": "gpu",
+      "marca": "Gigabyte",
+      "modelo": "RX 7600 GAMING OC 8G",
+      "nome": "Placa de vídeo Gigabyte Radeon RX 7600 GAMING OC 8G",
+      "nome_curto": "RX 7600",
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "gigabyte-gv-r76gaming-oc-8gd",
+            "texto": "Um cabo PCIe 6+2 da fonte, com as duas partes juntas."
+          },
+          "id": "pcie_8pin",
+          "nome": "Energia 8 pinos",
+          "obrigatorio_ocupado": true,
+          "papel": "header",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "pcie_8pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "pcie_x16",
+          "nome": "Encaixe PCIe x16",
+          "papel": "plugue",
+          "protocolo": "nenhum",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "pcie_slot_x16"
+        }
+      ],
+      "potencia_recomendada_w": {
+        "fonte": "gigabyte-gv-r76gaming-oc-8gd",
+        "valor": 550
+      },
+      "revisao": null,
+      "revisao_candidatas": [
+        "1.0",
+        "1.1"
+      ],
+      "tipo": "placa_video"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 120,
+        "fonte": "mancer-cv100-peb-ficha",
+        "largura": 120,
+        "profundidade": 25
+      },
+      "firmware": null,
+      "id": "l1",
+      "iluminacao": "argb",
+      "marca": "Mancer",
+      "modelo": "Fan Rainbow 120 (CV100)",
+      "nome": "Fan L1 (lateral)",
+      "nome_curto": "L1",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": "mancer-cv100-peb-ficha",
+            "status": "verificado",
+            "valor": 0.27
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "obs-montador-cv100-peb",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": "mancer-cv100-peb-ficha",
+            "status": "verificado",
+            "valor": 0.28
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "Motor (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "dc",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "fan_3pin_dc"
+        }
+      ],
+      "revisao": null,
+      "tamanho_mm": 120,
+      "tipo": "fan"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 120,
+        "fonte": "mancer-cv100-peb-ficha",
+        "largura": 120,
+        "profundidade": 25
+      },
+      "firmware": null,
+      "id": "l2",
+      "iluminacao": "argb",
+      "marca": "Mancer",
+      "modelo": "Fan Rainbow 120 (CV100)",
+      "nome": "Fan L2 (lateral)",
+      "nome_curto": "L2",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": "mancer-cv100-peb-ficha",
+            "status": "verificado",
+            "valor": 0.27
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "obs-montador-cv100-peb",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": "mancer-cv100-peb-ficha",
+            "status": "verificado",
+            "valor": 0.28
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "Motor (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "dc",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "fan_3pin_dc"
+        }
+      ],
+      "revisao": null,
+      "tamanho_mm": 120,
+      "tipo": "fan"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 244,
+        "fonte": "asus-e17265-p1-1",
+        "largura": 244,
+        "nota": "Micro ATX 24,4 cm × 24,4 cm (cota do desenho)"
+      },
+      "firmware": {
+        "tipo": "bios",
+        "versao": "desconhecida"
+      },
+      "form_factor": "mATX",
+      "id": "mb",
+      "ilustracao": {
+        "arquivo": "catalog/arte/asus_tuf-gaming-b550m-plus.svg",
+        "contorno": [
+          132.2,
+          282.7,
+          316.9,
+          468.1
+        ],
+        "fonte": "asus-e17265-p1-1",
+        "sha256": "9aacaeff2e68477a97f2bb7dafeb173cbc0a14956affc27ea341c1647778c7b0"
+      },
+      "marca": "ASUS",
+      "modelo": "TUF GAMING B550M-PLUS",
+      "nome": "Placa-mãe ASUS TUF GAMING B550M-PLUS",
+      "nome_curto": "placa-mãe",
+      "pontos_ref": {
+        "socket_cpu": {
+          "referencia": "centro do socket do processador no desenho do manual, p. 1-1",
+          "x": 133.7,
+          "y": 92.6
+        }
+      },
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 29/11/2026",
+            "x": 48.01,
+            "y": 238.96
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "asus-e17265-p1-5",
+            "texto": "Cabo \"HD AUDIO\" do painel frontal."
+          },
+          "id": "aafp",
+          "nome": "AAFP",
+          "papel": "header",
+          "protocolo": "audio",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "audio_hd"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 29/11/2026",
+            "x": 84.7,
+            "y": 238.48
+          },
+          "corrente_max_a": {
+            "fonte": "asus-e17265-p1-3",
+            "status": "verificado",
+            "valor": 3
+          },
+          "guia": {
+            "fonte": "asus-e17265-p1-3",
+            "texto": "Fita endereçável 5 V (5V/Data/Ground). Até 500 LEDs."
+          },
+          "id": "add_gen2",
+          "nome": "ADD_GEN 2",
+          "papel": "header",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "asus-e17265-p1-3",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 29/11/2026",
+            "x": 52.09,
+            "y": 151.04
+          },
+          "corrente_max_a": {
+            "fonte": "asus-e17265-p1-2",
+            "status": "verificado",
+            "valor": 1
+          },
+          "id": "cha_fan1",
+          "nome": "CHA_FAN1",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 29/11/2026",
+            "x": 110.29,
+            "y": 238.48
+          },
+          "corrente_max_a": {
+            "fonte": "asus-e17265-p1-2",
+            "status": "verificado",
+            "valor": 1
+          },
+          "id": "cha_fan2",
+          "nome": "CHA_FAN2",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 29/11/2026",
+            "x": 176.22,
+            "y": 23.91
+          },
+          "corrente_max_a": {
+            "fonte": "asus-e17265-p1-2",
+            "status": "verificado",
+            "valor": 1
+          },
+          "id": "cpu_fan",
+          "nome": "CPU_FAN",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 29/11/2026",
+            "x": 176.22,
+            "y": 15.16
+          },
+          "corrente_max_a": {
+            "fonte": "asus-e17265-p1-2",
+            "status": "verificado",
+            "valor": 1
+          },
+          "id": "cpu_opt",
+          "nome": "CPU_OPT",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 29/11/2026",
+            "x": 49.9,
+            "y": 6.75
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "asus-e17265-p1-2",
+            "texto": "Ligue o plugue de 8 pinos do processador. Sem esse cabo o PC não liga."
+          },
+          "id": "eatx12v",
+          "nome": "EATX12V",
+          "obrigatorio_ocupado": true,
+          "papel": "header",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "eps_cpu_8pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 29/11/2026",
+            "x": 237.59,
+            "y": 95.03
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "asus-e17265-p1-2",
+            "texto": "Encaixa de um jeito só; empurre até a trava estalar."
+          },
+          "id": "eatxpwr",
+          "nome": "EATXPWR",
+          "obrigatorio_ocupado": true,
+          "papel": "header",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "atx_24pin"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 29/11/2026",
+            "x": 155.33,
+            "y": 238.33
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "asus-e17265-p1-5",
+            "texto": "Power, reset e LEDs do gabinete (10-1 pinos). Os fios de LED têm + e −: siga o desenho do manual."
+          },
+          "id": "f_panel",
+          "nome": "F_PANEL",
+          "papel": "header",
+          "protocolo": "contato",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "f_panel"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 29/11/2026",
+            "x": 87.1,
+            "y": 181.67
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "asus-e17265-p1-1",
+            "texto": "Slot de cima, o mais perto do processador."
+          },
+          "id": "pciex16_1",
+          "nome": "PCIEX16_1",
+          "papel": "header",
+          "protocolo": "nenhum",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "pcie_slot_x16"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 29/11/2026",
+            "x": 178.99,
+            "y": 3.55
+          },
+          "corrente_max_a": {
+            "fonte": "asus-e17265-p1-4",
+            "status": "verificado",
+            "valor": 3
+          },
+          "guia": {
+            "fonte": "asus-e17265-p1-4",
+            "texto": "Fita 12V/G/R/B (não endereçável). O 12 V do cabo alinha com o 12 V da placa."
+          },
+          "id": "rgb_header1",
+          "nome": "RGB_HEADER1",
+          "papel": "header",
+          "protocolo": "rgb_12v",
+          "tensao_v": {
+            "fonte": "asus-e17265-p1-4",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "rgb_4pin_12v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 29/11/2026",
+            "x": 98.4,
+            "y": 238.48
+          },
+          "corrente_max_a": {
+            "fonte": "asus-e17265-p1-4",
+            "status": "verificado",
+            "valor": 3
+          },
+          "guia": {
+            "fonte": "asus-e17265-p1-4",
+            "texto": "Fita 12V/G/R/B (não endereçável). O 12 V do cabo alinha com o 12 V da placa."
+          },
+          "id": "rgb_header2",
+          "nome": "RGB_HEADER2",
+          "papel": "header",
+          "protocolo": "rgb_12v",
+          "tensao_v": {
+            "fonte": "asus-e17265-p1-4",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "rgb_4pin_12v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 29/11/2026",
+            "x": 239.57,
+            "y": 145.65
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "asus-e17265-p1-3",
+            "texto": "Cabo grosso de 19 pinos (USB 3.2 Gen 1) do painel frontal."
+          },
+          "id": "u32g1_12",
+          "nome": "U32G1_12",
+          "papel": "header",
+          "protocolo": "usb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "usb3_19pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 29/11/2026",
+            "x": 123.85,
+            "y": 238.37
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "asus-e17265-p1-3",
+            "texto": "Duas portas USB 2.0 do painel num conector só."
+          },
+          "id": "usb_e12",
+          "nome": "USB_E12",
+          "papel": "header",
+          "protocolo": "usb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "usb2_9pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 29/11/2026",
+            "x": 139.24,
+            "y": 238.33
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "asus-e17265-p1-3",
+            "texto": "Duas portas USB 2.0 do painel num conector só."
+          },
+          "id": "usb_e34",
+          "nome": "USB_E34",
+          "papel": "header",
+          "protocolo": "usb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "usb2_9pin"
+        }
+      ],
+      "revisao": null,
+      "tipo": "placa_mae"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 120,
+        "fonte": "mancer-cv100-peb-ficha",
+        "largura": 120,
+        "profundidade": 25
+      },
+      "firmware": null,
+      "id": "t1",
+      "iluminacao": "argb",
+      "marca": "Mancer",
+      "modelo": "Fan Rainbow 120 (CV100)",
+      "nome": "Fan T1 (traseira)",
+      "nome_curto": "T1",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": "mancer-cv100-peb-ficha",
+            "status": "verificado",
+            "valor": 0.27
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "obs-montador-cv100-peb",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": "mancer-cv100-peb-ficha",
+            "status": "verificado",
+            "valor": 0.28
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "Motor (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "dc",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "fan_3pin_dc"
+        }
+      ],
+      "revisao": null,
+      "tamanho_mm": 120,
+      "tipo": "fan"
+    }
+  ],
+  "connections": [
+    {
+      "cabo": "Fan do AK400 (4 pinos PWM)",
+      "destino": {
+        "componente": "mb",
+        "porta": "cpu_fan"
+      },
+      "id": "lig-001",
+      "nota": "O fan do processador vai sempre no CPU_FAN.",
+      "origem": {
+        "componente": "cpuc",
+        "porta": "fan"
+      },
+      "status": "pendente"
+    },
+    {
+      "cabo": "Motor do fan L1 (3 pinos)",
+      "destino": {
+        "componente": "mb",
+        "porta": "cha_fan1"
+      },
+      "id": "lig-002",
+      "origem": {
+        "componente": "l1",
+        "porta": "motor"
+      },
+      "status": "pendente"
+    },
+    {
+      "cabo": "Motor do fan L2 (3 pinos)",
+      "destino": {
+        "componente": "mb",
+        "porta": "cha_fan2"
+      },
+      "id": "lig-003",
+      "origem": {
+        "componente": "l2",
+        "porta": "motor"
+      },
+      "status": "pendente"
+    },
+    {
+      "cabo": "Motor do fan T1 (3 pinos)",
+      "destino": {
+        "componente": "mb",
+        "porta": "cpu_opt"
+      },
+      "id": "lig-004",
+      "nota": "CPU_OPT é um header de fan comum (1 A); os dois CHA_FAN já estão ocupados.",
+      "origem": {
+        "componente": "t1",
+        "porta": "motor"
+      },
+      "status": "pendente"
+    },
+    {
+      "cabo": "ARGB do fan L1 (3 pinos, 5 V)",
+      "destino": {
+        "componente": "mb",
+        "porta": "add_gen2"
+      },
+      "id": "lig-005",
+      "nota": "ADD_GEN 2 é 5 V. Nunca use RGB_HEADER1/2 (12 V): queima os LEDs.",
+      "origem": {
+        "componente": "l1",
+        "porta": "argb"
+      },
+      "status": "pendente"
+    },
+    {
+      "cabo": "ARGB do fan L2 (sem porta livre)",
+      "destino": null,
+      "id": "lig-006",
+      "nota": "A placa só tem um header ARGB. Precisa de hub ARGB.",
+      "origem": {
+        "componente": "l2",
+        "porta": "argb"
+      },
+      "status": "intencionalmente_desconectado"
+    },
+    {
+      "cabo": "ARGB do fan T1 (sem porta livre)",
+      "destino": null,
+      "id": "lig-007",
+      "nota": "A placa só tem um header ARGB. Precisa de hub ARGB.",
+      "origem": {
+        "componente": "t1",
+        "porta": "argb"
+      },
+      "status": "intencionalmente_desconectado"
+    },
+    {
+      "cabo": "24 pinos",
+      "destino": {
+        "componente": "mb",
+        "porta": "eatxpwr"
+      },
+      "id": "lig-008",
+      "origem": {
+        "componente": "fonte",
+        "porta": "atx24"
+      },
+      "status": "pendente"
+    },
+    {
+      "cabo": "CPU 4+4 pinos (as duas metades juntas)",
+      "destino": {
+        "componente": "mb",
+        "porta": "eatx12v"
+      },
+      "id": "lig-009",
+      "origem": {
+        "componente": "fonte",
+        "porta": "cpu_eps"
+      },
+      "status": "pendente"
+    },
+    {
+      "cabo": "PCIe 6+2, as duas partes juntas (1 × 8 pinos)",
+      "destino": {
+        "componente": "gpu",
+        "porta": "pcie_8pin"
+      },
+      "id": "lig-010",
+      "origem": {
+        "componente": "fonte",
+        "porta": "pcie1"
+      },
+      "status": "pendente"
+    },
+    {
+      "cabo": "Encaixe da placa de vídeo no slot de cima",
+      "destino": {
+        "componente": "mb",
+        "porta": "pciex16_1"
+      },
+      "id": "lig-011",
+      "origem": {
+        "componente": "gpu",
+        "porta": "pcie_x16"
+      },
+      "status": "pendente"
+    },
+    {
+      "cabo": "USB 3.0 (19 pinos)",
+      "destino": {
+        "componente": "mb",
+        "porta": "u32g1_12"
+      },
+      "id": "lig-012",
+      "origem": {
+        "componente": "gab",
+        "porta": "painel_usb3"
+      },
+      "status": "pendente"
+    },
+    {
+      "cabo": "USB 2.0 (2 portas, 9 pinos)",
+      "destino": {
+        "componente": "mb",
+        "porta": "usb_e12"
+      },
+      "id": "lig-013",
+      "origem": {
+        "componente": "gab",
+        "porta": "painel_usb2"
+      },
+      "status": "pendente"
+    },
+    {
+      "cabo": "HD AUDIO",
+      "destino": {
+        "componente": "mb",
+        "porta": "aafp"
+      },
+      "id": "lig-014",
+      "origem": {
+        "componente": "gab",
+        "porta": "painel_audio"
+      },
+      "status": "pendente"
+    }
+  ],
+  "montagem": {
+    "fans": [
+      {
+        "componente": "l1",
+        "id": "fl1",
+        "montagem": "lateral",
+        "rotulo": "L1",
+        "sentido": "entrada"
+      },
+      {
+        "componente": "l2",
+        "id": "fl2",
+        "montagem": "lateral",
+        "rotulo": "L2",
+        "sentido": "entrada"
+      },
+      {
+        "componente": "t1",
+        "id": "ft1",
+        "montagem": "traseira",
+        "rotulo": "T1",
+        "sentido": "saida"
+      }
+    ]
+  },
+  "schema_version": "1.2",
+  "sources": [
+    {
+      "data_acesso": "2026-11-28",
+      "descricao": "Manual E17265, p. 1-1: vista superior da placa (desenho vetorial usado na ilustração e nas coordenadas) e cota de 24,4 cm × 24,4 cm.",
+      "id": "asus-e17265-p1-1",
+      "pagina": "1-1 (PDF p. 11)",
+      "tipo": "manual",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/TUF_GAMING_B550M-PLUS/E17265_TUF_GAMING_B550M-PLUS_UM_v2_WEB.pdf"
+    },
+    {
+      "data_acesso": "2026-11-28",
+      "descricao": "Manual E17265, p. 1-2: CPU_FAN, CPU_OPT, CHA_FAN1 e CHA_FAN2 de 4 pinos, 1 A / 12 W cada; conector de 8 pinos do processador obrigatório.",
+      "id": "asus-e17265-p1-2",
+      "pagina": "1-2 (PDF p. 12)",
+      "tipo": "manual",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/TUF_GAMING_B550M-PLUS/E17265_TUF_GAMING_B550M-PLUS_UM_v2_WEB.pdf"
+    },
+    {
+      "data_acesso": "2026-11-28",
+      "descricao": "Manual E17265, p. 1-3: ADD_GEN 2 (Addressable Gen 2) para fitas WS2812B 5V/Data/Ground, até 3 A (5 V) e 500 LEDs; SATA, USB 3.2 Gen 1 e USB 2.0.",
+      "id": "asus-e17265-p1-3",
+      "pagina": "1-3 (PDF p. 13)",
+      "tipo": "manual",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/TUF_GAMING_B550M-PLUS/E17265_TUF_GAMING_B550M-PLUS_UM_v2_WEB.pdf"
+    },
+    {
+      "data_acesso": "2026-11-28",
+      "descricao": "Manual E17265, p. 1-4: RGB_HEADER1/2 para fitas 5050 12V/G/R/B, até 3 A (12 V), no máximo 3 m.",
+      "id": "asus-e17265-p1-4",
+      "pagina": "1-4 (PDF p. 14)",
+      "tipo": "manual",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/TUF_GAMING_B550M-PLUS/E17265_TUF_GAMING_B550M-PLUS_UM_v2_WEB.pdf"
+    },
+    {
+      "data_acesso": "2026-11-28",
+      "descricao": "Manual E17265, p. 1-5: áudio do painel frontal (AAFP) e painel do sistema F_PANEL 10-1 pinos (PWR_LED, HDD_LED, PWR_BTN, RESET).",
+      "id": "asus-e17265-p1-5",
+      "pagina": "1-5 (PDF p. 15)",
+      "tipo": "manual",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/TUF_GAMING_B550M-PLUS/E17265_TUF_GAMING_B550M-PLUS_UM_v2_WEB.pdf"
+    },
+    {
+      "confirmado_em": "2026-11-29",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-11-29",
+      "descricao": "Página oficial da Corsair CX650 (CP-9020278): 650 W, não modular; 1 × 24 pinos, 1 × CPU 4+4, 2 × PCIe 6+2, 3 × SATA, 2 × Molex (periférico 4 pinos); +12 V 52 A. A Corsair não publica manual com limite por conector.",
+      "id": "corsair-cx650-cp9020278",
+      "pagina": null,
+      "tipo": "pesquisa_fabricante",
+      "url": "https://www.corsair.com/us/en/p/psu/cp-9020278-na/cx-series-cx650-650-watt-80-plus-bronze-atx-power-supply-cp-9020278-na"
+    },
+    {
+      "confirmado_em": "2026-11-29",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-11-29",
+      "descricao": "Página oficial do DeepCool AK400: 127 × 97 × 155 mm (L × P × A); 1 fan de 120 mm, PWM 4 pinos, 12 V, 0,13 A; sem iluminação. O manual (AK400.pdf) só tem desenhos de montagem.",
+      "id": "deepcool-ak400",
+      "pagina": null,
+      "tipo": "pesquisa_fabricante",
+      "url": "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK400-Performance-CPU-Cooler-1851-1700-AM5/2024/15222.shtml"
+    },
+    {
+      "confirmado_em": "2026-11-29",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-11-29",
+      "descricao": "Especificações oficiais da Gigabyte Radeon RX 7600 GAMING OC 8G (GV-R76GAMING OC-8GD, rev. 1.0/1.1), lidas no navegador (o site bloqueia leitura automática): 282 × 115 × 50 mm, 1 conector de 8 pinos, fonte recomendada de 550 W.",
+      "id": "gigabyte-gv-r76gaming-oc-8gd",
+      "pagina": null,
+      "tipo": "pesquisa_fabricante",
+      "url": "https://www.gigabyte.com/us/Graphics-Card/GV-R76GAMING-OC-8GD-rev-10-11/sp"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-11-29",
+      "descricao": "Ficha oficial do Gabinete Gamer Mancer CV100 Purple Edition (MCR-CV100-PEB) em mancer.com.br, lida em 29/11/2026: 270 (largura) × 370 (altura) × 340 mm (a ficha chama o 340 de 'Comprimento'; usado como profundidade, frente a trás: conferir); placas M-ITX e M-ATX; fans: lateral 2 × 120, traseira 1 × 120, superior 2 × 120, inferior 2 × 120; radiador superior até 240 e traseiro 120; placa de vídeo até 320 mm; cooler até 160 mm; painel com 1 × USB 3.0, 2 × USB 2.0 e áudio HD; vem com 3 fans 120 × 120 × 25 mm Rainbow (ventoinha 0,28 A; LED até 0,27 A). A ficha não diz que é câmara dupla, não informa a fonte (comprimento máximo) nem o conector de power/reset.",
+      "id": "mancer-cv100-peb-ficha",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://mancer.com.br/p/gabinete-gamer-mancer-cv100-purple-edition-mid-tower-lateral-de-vidro-com-3-fans-preto-mcr-cv100-peb/"
+    },
+    {
+      "data_acesso": "2026-11-29",
+      "descricao": "Observação do montador (o usuário), 29/11/2026: gabinete de câmara dupla (a fonte fica atrás da bandeja da placa-mãe); os 3 fans de fábrica ficam 2 na lateral (entrada de ar) e 1 na traseira (saída); motor em header de fan de 3 pinos e LED ARGB de 3 pinos, 5 V.",
+      "id": "obs-montador-cv100-peb",
+      "pagina": null,
+      "tipo": "observacao_usuario",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-11-27",
+      "descricao": "Medida padrão de fonte ATX: 150 × 86 × 140 mm. Padrão de mercado: conferir a medida da peça (a profundidade da A650BN não foi lida no datasheet).",
+      "id": "padrao-atx-fonte",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    }
+  ]
+}

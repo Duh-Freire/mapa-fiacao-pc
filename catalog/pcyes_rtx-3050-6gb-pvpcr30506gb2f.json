@@ -1,0 +1,63 @@
+{
+  "conectores_energia": {
+    "fonte": "pcyes-pvpcr30506gb2f",
+    "nota": "a página diz \"Conector de alimentação: Não\"",
+    "valor": 0
+  },
+  "dimensoes_mm": {
+    "altura": 114,
+    "fonte": "pcyes-pvpcr30506gb2f",
+    "largura": 203,
+    "nota": "comprimento × altura × espessura (a página dá 203*114*42mm, sem dizer a ordem; 42 mm é a espessura)",
+    "profundidade": 42
+  },
+  "marca": "PCYes",
+  "modelo": "RTX 3050 6GB PVPCR30506GB2F",
+  "nome": "Placa de vídeo PCYes GeForce RTX 3050 6GB Dual Fan (PVPCR30506GB2F)",
+  "nome_curto": "RTX 3050",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "pcyes-pvpcr30506gb2f",
+        "texto": "Esta placa não tem conector de energia: recebe tudo pelo slot PCIe x16."
+      },
+      "id": "pcie_x16",
+      "nome": "Encaixe PCIe x16",
+      "papel": "plugue",
+      "protocolo": "nenhum",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_slot_x16"
+    }
+  ],
+  "potencia_recomendada_w": {
+    "fonte": "pcyes-pvpcr30506gb2f",
+    "valor": 500
+  },
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página oficial da PCYes, Placa de Vídeo RTX 3050 6GB 96-bit, modelo PVPCR30506GB2F (Dual Fan), lida no navegador: PCI Express 4.0, fonte de alimentação recomendada 500W, conector de alimentação: Não (dispensa conector de alimentação adicional), dimensões 203*114*42mm.",
+      "id": "pcyes-pvpcr30506gb2f",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.pcyes.com.br/placa-de-video-rtx-3050-6gb-96bit-pcyes-333089"
+    }
+  ],
+  "tipo": "placa_video"
+}

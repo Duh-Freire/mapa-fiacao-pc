@@ -1,0 +1,38 @@
+# 2ª simulação (29/11/2026), montagem sugerida pelo acervo, respondida como montador:
+# ASUS TUF GAMING B550M-PLUS + Mancer CV100 Purple Edition PEB (câmara dupla) + DeepCool AK400 (air cooler)
+# + fonte Corsair CX650 (CP-9020278) + Gigabyte Radeon RX 7600 GAMING OC 8G.
+# Nenhum valor elétrico ou medida é escrito aqui: tudo vem do catálogo (manual ASUS E17265 lido; páginas oficiais
+# conferidas pelo montador na etapa 3). O que não tem fonte fica "não verificado".
+# Respostas do montador: fonte atrás da bandeja; 2 fans na lateral (entrada) e 1 na traseira (saída); cada fan do
+# gabinete tem motor de 3 pinos e ARGB de 3 pinos (5 V).
+
+build sim2-tuf-b550m-cv100 "2ª simulação: TUF GAMING B550M-PLUS + CV100 PEB + AK400" 2026-11-29
+observacoes "PC desmontado: todas as ligações planejadas (pendentes). A placa tem um só header ARGB (ADD_GEN 2): só o fan L1 vai nele; L2 e T1 ficam com o ARGB solto até haver um hub ARGB. RGB_HEADER1/2 são 12 V: nunca ligar ARGB neles."
+
+componente mb    = ASUS | TUF GAMING B550M-PLUS | rev=null | bios=desconhecida | nome_curto=placa-mãe
+componente gab   = Mancer | CV100 Purple Edition PEB | rev=null | nome_curto=CV100
+componente fonte = Corsair | CX650 CP-9020278 | rev=null | nome_curto=CX650
+componente gpu   = Gigabyte | RX 7600 GAMING OC 8G | rev=null | nome_curto="RX 7600"
+componente cpuc  = DeepCool | AK400 | rev=null | nome_curto=AK400
+componente l1    = Mancer | Fan Rainbow 120 (CV100) | rev=null | nome="Fan L1 (lateral)" | nome_curto=L1
+componente l2    = Mancer | Fan Rainbow 120 (CV100) | rev=null | nome="Fan L2 (lateral)" | nome_curto=L2
+componente t1    = Mancer | Fan Rainbow 120 (CV100) | rev=null | nome="Fan T1 (traseira)" | nome_curto=T1
+
+ligar cpuc.fan -> mb.cpu_fan | cabo="Fan do AK400 (4 pinos PWM)" | pendente | nota="O fan do processador vai sempre no CPU_FAN."
+ligar l1.motor -> mb.cha_fan1 | cabo="Motor do fan L1 (3 pinos)" | pendente
+ligar l2.motor -> mb.cha_fan2 | cabo="Motor do fan L2 (3 pinos)" | pendente
+ligar t1.motor -> mb.cpu_opt | cabo="Motor do fan T1 (3 pinos)" | pendente | nota="CPU_OPT é um header de fan comum (1 A); os dois CHA_FAN já estão ocupados."
+ligar l1.argb -> mb.add_gen2 | cabo="ARGB do fan L1 (3 pinos, 5 V)" | pendente | nota="ADD_GEN 2 é 5 V. Nunca use RGB_HEADER1/2 (12 V): queima os LEDs."
+ligar l2.argb -> - | cabo="ARGB do fan L2 (sem porta livre)" | intencionalmente_desconectado | nota="A placa só tem um header ARGB. Precisa de hub ARGB."
+ligar t1.argb -> - | cabo="ARGB do fan T1 (sem porta livre)" | intencionalmente_desconectado | nota="A placa só tem um header ARGB. Precisa de hub ARGB."
+ligar fonte.atx24 -> mb.eatxpwr | cabo="24 pinos" | pendente
+ligar fonte.cpu_eps -> mb.eatx12v | cabo="CPU 4+4 pinos (as duas metades juntas)" | pendente
+ligar fonte.pcie1 -> gpu.pcie_8pin | cabo="PCIe 6+2, as duas partes juntas (1 × 8 pinos)" | pendente
+ligar gpu.pcie_x16 -> mb.pciex16_1 | cabo="Encaixe da placa de vídeo no slot de cima" | pendente
+ligar gab.painel_usb3 -> mb.u32g1_12 | cabo="USB 3.0 (19 pinos)" | pendente
+ligar gab.painel_usb2 -> mb.usb_e12 | cabo="USB 2.0 (2 portas, 9 pinos)" | pendente
+ligar gab.painel_audio -> mb.aafp | cabo="HD AUDIO" | pendente
+
+fan fl1 = l1 | rotulo=L1 | montagem=lateral | sentido=entrada
+fan fl2 = l2 | rotulo=L2 | montagem=lateral | sentido=entrada
+fan ft1 = t1 | rotulo=T1 | montagem=traseira | sentido=saida

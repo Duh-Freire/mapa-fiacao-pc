@@ -1,0 +1,98 @@
+{
+  "dimensoes_mm": {
+    "altura": 133,
+    "fonte": "risemode-g800-argb-b",
+    "largura": 95,
+    "nota": "13,3 × 9,5 × 11,5 cm (A × L × P) na página oficial; altura = do processador ao topo, conferir",
+    "profundidade": 115
+  },
+  "iluminacao": "argb",
+  "marca": "Rise Mode",
+  "modelo": "G800 Black ARGB RM-ACG8-ARGB-B",
+  "nome": "Air cooler Rise Mode G800 Black ARGB (RM-ACG8-ARGB-B)",
+  "nome_curto": "G800",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "risemode-g800-argb-manual",
+        "texto": "O manual (p. 2) liga o cooler por um plugue de 4 pinos no CPU_FAN."
+      },
+      "id": "fan",
+      "nome": "Fans do cooler (4 pinos PWM)",
+      "papel": "plugue",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "risemode-g800-argb-manual",
+        "texto": "ARGB de 3 pinos e 5 V (manual p. 2): só em header ARGB de 5 V ou controladora ARGB. Nunca no RGB de 12 V (4 pinos)."
+      },
+      "id": "argb",
+      "nome": "ARGB (3 pinos, 5 V)",
+      "papel": "plugue",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "risemode-g800-argb-manual",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página oficial do Air Cooler G800 Black ARGB (RM-ACG8-ARGB-B), lida em 01/12/2026: 2 fans de 90 mm, 800–2100 RPM; conector do fan 4 pinos PWM; iluminação ARGB de 3 pinos 5 V, sincronizável com a placa-mãe; 6 heatpipes; TDP 130–150 W; 13,3 × 9,5 × 11,5 cm (A × L × P). Não informa corrente nem quantos cabos saem dos fans. Manual em PDF na página (não baixado).",
+      "id": "risemode-g800-argb-b",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://risemode.com/g800-black-argb/"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual do Air Cooler G800 ARGB (inglês p. 1, português p. 2), etapa 5: \"Conecte o cabo 4p da fan no conector CPU FAN\" (o desenho mostra um plugue de 4 pinos) e \"Conecte o cabo ARGB a uma conexão 3p 5V ARGB de uma placa mãe ou controladora ARGB\" (desenho \"5V 3Pin ARGB\"). Não informa corrente nem consumo.",
+      "id": "risemode-g800-argb-manual",
+      "pagina": "1-2",
+      "tipo": "manual",
+      "url": "https://risemode.com/uploads/5918a699208f67f6/Rise%20Mode%20G800%20ARGB%20-%20Manual.pdf"
+    }
+  ],
+  "tipo": "cooler_ar"
+}

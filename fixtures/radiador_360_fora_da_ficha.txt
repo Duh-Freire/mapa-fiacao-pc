@@ -1,0 +1,31 @@
+build sim-f2-wc360 "Teste do acervo F2: Water Cooler All Black 360mm" 2026-12-01
+observacoes "Teste da peça nova do acervo (frente F2)."
+componente mb    = ASUS | TUF GAMING B650M-E WIFI | rev=null | bios=desconhecida | nome_curto=placa-mãe
+componente gab   = Mancer | CV100 Purple Edition PEB | rev=null | nome_curto=CV100
+componente gpu   = Gigabyte | RX 7600 GAMING OC 8G | rev=null | nome_curto="RX 7600"
+componente t1    = Mancer | Fan Rainbow 120 (CV100) | rev=null | nome="Fan T1 (traseira)" | nome_curto=T1
+ligar t1.motor -> mb.cha_fan1 | cabo="Motor do fan T1 (3 pinos)" | pendente
+ligar t1.argb -> mb.add_gen2_1 | cabo="ARGB do fan T1 (3 pinos, 5 V)" | pendente
+ligar fonte.atx24 -> mb.atx_pwr | cabo="24 pinos" | pendente
+ligar fonte.cpu_eps -> mb.atx_12v_1 | cabo="CPU 4+4 pinos (as duas metades juntas)" | pendente
+ligar fonte.pcie1 -> gpu.pcie_8pin | cabo="PCIe 6+2, as duas partes juntas (1 × 8 pinos)" | pendente
+ligar gpu.pcie_x16 -> mb.pciex16 | cabo="Encaixe da placa de vídeo no slot de cima" | pendente
+ligar gab.painel_usb3 -> mb.u32g1_89 | cabo="USB 3.0 (19 pinos)" | pendente
+ligar gab.painel_usb2 -> mb.usb_1415 | cabo="USB 2.0 (2 portas, 9 pinos)" | pendente
+ligar gab.painel_audio -> mb.aafp | cabo="HD AUDIO" | pendente
+fan ft1 = t1 | rotulo=T1 | montagem=traseira | sentido=saida
+componente fonte = MSI | MAG A650BN | rev=null | nome_curto=A650BN
+componente radiador = Rise Mode | Water Cooler All Black 360mm RM-WC-AB-360 radiador | rev=null | nome_curto=radiador
+componente bomba = Rise Mode | Water Cooler All Black 360mm RM-WC-AB-360 bomba | rev=null | nome_curto=bomba
+componente r1 = Rise Mode | Water Cooler All Black 360mm RM-WC-AB-360 fan | rev=null | nome="Fan R1 do radiador" | nome_curto=R1
+componente r2 = Rise Mode | Water Cooler All Black 360mm RM-WC-AB-360 fan | rev=null | nome="Fan R2 do radiador" | nome_curto=R2
+componente r3 = Rise Mode | Water Cooler All Black 360mm RM-WC-AB-360 fan | rev=null | nome="Fan R3 do radiador" | nome_curto=R3
+ligar bomba.motor -> - | cabo="Energia da bomba (conector não publicado)" | intencionalmente_desconectado | nota="Conferir na peça se é de 3 ou 4 pinos antes de ligar."
+ligar r1.motor -> - | cabo="Fan R1 (conector não publicado)" | intencionalmente_desconectado | nota="Conferir na peça."
+ligar r2.motor -> - | cabo="Fan R2 (conector não publicado)" | intencionalmente_desconectado | nota="Conferir na peça."
+ligar r3.motor -> - | cabo="Fan R3 (conector não publicado)" | intencionalmente_desconectado | nota="Conferir na peça."
+montagem radiador = topo | componente=radiador | aprovado_por=Teste | aprovado_em=2026-12-01
+opcao topo | titulo="A. Radiador no topo" | situacao=nao_consta_na_ficha | resumo="Teste: o CV100 lista radiador de até 240 mm no topo; 360 mm não consta." | ponto="Conferir na peça." | fonte=mancer-cv100-peb-ficha
+fan fr1 = r1 | rotulo=R1 | montagem=topo | sentido=saida | no_radiador
+fan fr2 = r2 | rotulo=R2 | montagem=topo | sentido=saida | no_radiador
+fan fr3 = r3 | rotulo=R3 | montagem=topo | sentido=saida | no_radiador

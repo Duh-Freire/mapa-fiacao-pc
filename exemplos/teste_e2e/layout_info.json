@@ -1,0 +1,38 @@
+{
+  "avisos": [],
+  "defeitos": [],
+  "escala_gabinete": "1:2",
+  "folhas": 3,
+  "formato_de_seguranca": false,
+  "formatos": {
+    "gabinete.energia": {
+      "arranjo": 0,
+      "cabos": 8,
+      "cruzamentos_com_salto": 0,
+      "formato": "completo",
+      "tentativas": [
+        0
+      ]
+    },
+    "gabinete.led": {
+      "arranjo": 0,
+      "cabos": 8,
+      "cruzamentos_com_salto": 0,
+      "formato": "completo",
+      "tentativas": [
+        0
+      ]
+    },
+    "placa": {
+      "aprox": false,
+      "arte": true,
+      "chamadas": 15,
+      "esc": 0.5,
+      "formato": "completo"
+    }
+  },
+  "verificador": {
+    "completo": "ok",
+    "rapido": "ok"
+  }
+}

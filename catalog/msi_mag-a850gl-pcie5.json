@@ -1,0 +1,317 @@
+{
+  "dimensoes_mm": {
+    "altura": 86,
+    "fonte": "msi-a850gl-pcie5-datasheet",
+    "largura": 150,
+    "nota": "o lado de 150 mm é a largura ATX; o datasheet (p. 1) e a página escrevem 140 × 150 × 86 mm (DxWxH)",
+    "profundidade": 140
+  },
+  "marca": "MSI",
+  "modelo": "MAG A850GL PCIE5",
+  "modular": true,
+  "nome": "Fonte MSI MAG A850GL PCIE5",
+  "nome_curto": "A850GL",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "atx24",
+      "nome": "24 pinos",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx_24pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a850gl-pcie5-datasheet",
+        "texto": "Plugue CPU 4+4: junte as duas metades para 8 pinos; em placa com CPU de 4 pinos, use uma metade."
+      },
+      "id": "cpu_eps",
+      "nome": "CPU 4+4 (1)",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "eps_cpu_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a850gl-pcie5-datasheet",
+        "texto": "Plugue CPU 4+4: junte as duas metades para 8 pinos; em placa com CPU de 4 pinos, use uma metade."
+      },
+      "id": "cpu_eps2",
+      "nome": "CPU 4+4 (2)",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "eps_cpu_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a850gl-pcie5-datasheet",
+        "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+      },
+      "id": "pcie1",
+      "nome": "PCIe 6+2 (1)",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a850gl-pcie5-datasheet",
+        "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+      },
+      "id": "pcie2",
+      "nome": "PCIe 6+2 (2)",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a850gl-pcie5-datasheet",
+        "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+      },
+      "id": "pcie3",
+      "nome": "PCIe 6+2 (3)",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a850gl-pcie5-datasheet",
+        "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+      },
+      "id": "pcie4",
+      "nome": "PCIe 6+2 (4)",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "molex1",
+      "nome": "Molex 1",
+      "papel": "header",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "molex_4pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "molex2",
+      "nome": "Molex 2",
+      "papel": "header",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "molex_4pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "molex3",
+      "nome": "Molex 3",
+      "papel": "header",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "molex_4pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "molex4",
+      "nome": "Molex 4",
+      "papel": "header",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "molex_4pin"
+    }
+  ],
+  "potencia_w": {
+    "fonte": "msi-a850gl-pcie5-datasheet",
+    "valor": 850
+  },
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página oficial MSI MAG A850GL PCIE5, aba Specification: 850 W, totalmente modular, 80 PLUS Gold; 1 × ATX 24 pinos, 2 × EPS 4+4, 4 × PCI-E 6+2, 1 × PCI-E 5.0 16 pinos (600 W), 8 × SATA, 4 × periférico 4 pinos (Molex), 1 × FDD 4 pinos; dimensões \"140 x 150 x 86 mm\" (DxWxH). O cabo de 16 pinos não tem tipo no schema e ficou fora das portas.",
+      "id": "msi-a850gl-pcie5-spec",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.msi.com/Power-Supply/MAG-A850GL-PCIE5/Specification"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Datasheet MSI MAG A850GL PCIE5 (gerado em 03/12/2025), p. 1: 850 W, totalmente modular; ATX 24 pinos 1, EPS (4+4 pin) 2, PCI-E 5.0 16 pinos 1 (600 W), PCI-E (6+2 pin) 4, SATA 8, periférico 4 pinos 4, FDD 1; dimensões \"140 x 150 x 86 mm\" (DxWxH); +12 V 70,5 A (846 W). P. 2: tabela de conectores com as mesmas quantidades. O cabo de 16 pinos não tem tipo no schema e ficou fora das portas.",
+      "id": "msi-a850gl-pcie5-datasheet",
+      "pagina": "1-2",
+      "tipo": "manual",
+      "url": "https://storage-asset.msi.com/datasheet/power-supply/global/MAG-A850GL-PCIE5.pdf"
+    }
+  ],
+  "tipo": "fonte"
+}

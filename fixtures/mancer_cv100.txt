@@ -1,0 +1,33 @@
+# Exemplo de gabinete de câmara dupla (schema 1.2): Mancer CV100 Purple Edition PEB + B550M AORUS ELITE + fonte MSI MAG A650BN
+# + placa de vídeo ASRock RX 6600 Challenger D. Serve para ver o desenho da câmara dupla (fonte atrás da bandeja, 2 fans na
+# lateral e 1 na traseira); NÃO é um PC conferido: a placa-mãe e a fonte são só as do catálogo que já existiam. Nenhum valor
+# elétrico é escrito aqui: tudo vem do catálogo (o que não tem fonte fica "não verificado").
+
+build exemplo-cv100 "Exemplo: Mancer CV100 PEB (câmara dupla) + B550M" 2026-11-29
+observacoes "Exemplo de teste do gabinete de câmara dupla: 2 fans na lateral (entrada) e 1 na traseira (saída), como confirmado pelo montador em 29/11/2026."
+
+componente mb    = Gigabyte | B550M AORUS ELITE | rev=null | bios=desconhecida | nome_curto=placa-mãe
+componente gab   = Mancer | CV100 Purple Edition PEB | rev=null | nome_curto=CV100
+componente fonte = MSI | MAG A650BN | rev=null | nome_curto=fonte
+componente gpu   = ASRock | RX 6600 Challenger D | rev=null | nome_curto="RX 6600 Challenger D"
+componente l1    = Mancer | Fan Rainbow 120 (CV100) | rev=null | nome="Fan L1 (lateral)" | nome_curto=L1
+componente l2    = Mancer | Fan Rainbow 120 (CV100) | rev=null | nome="Fan L2 (lateral)" | nome_curto=L2
+componente t1    = Mancer | Fan Rainbow 120 (CV100) | rev=null | nome="Fan T1 (traseira)" | nome_curto=T1
+
+ligar l1.motor -> mb.sys_fan1 | cabo="Motor do fan L1 (3 pinos)" | pendente
+ligar l2.motor -> mb.sys_fan2 | cabo="Motor do fan L2 (3 pinos)" | pendente
+ligar t1.motor -> mb.cpu_fan | cabo="Motor do fan T1 (3 pinos)" | pendente
+ligar l1.argb -> mb.d_led1 | cabo="ARGB do fan L1 (3 pinos, 5 V)" | pendente
+ligar l2.argb -> mb.d_led2 | cabo="ARGB do fan L2 (3 pinos, 5 V)" | pendente
+ligar t1.argb -> - | cabo="ARGB do fan T1 (sem porta livre)" | intencionalmente_desconectado
+ligar fonte.atx24 -> mb.atx | cabo="24 pinos" | pendente
+ligar fonte.cpu_eps -> mb.atx_12v | cabo="CPU 4+4 pinos" | pendente
+ligar fonte.pcie1 -> gpu.pcie_8pin | cabo="PCIe 6+2, as duas partes juntas (1 × 8 pinos)" | pendente
+ligar gpu.pcie_x16 -> mb.pciex16 | cabo="Encaixe da placa de vídeo no slot" | pendente
+ligar gab.painel_usb3 -> mb.f_u32 | cabo="USB 3.0 (19 pinos)" | pendente
+ligar gab.painel_usb2 -> mb.f_usb1 | cabo="USB 2.0 (2 portas, 9 pinos)" | pendente
+ligar gab.painel_audio -> mb.f_audio | cabo="HD AUDIO" | pendente
+
+fan fl1 = l1 | rotulo=L1 | montagem=lateral | sentido=entrada
+fan fl2 = l2 | rotulo=L2 | montagem=lateral | sentido=entrada
+fan ft1 = t1 | rotulo=T1 | montagem=traseira | sentido=saida

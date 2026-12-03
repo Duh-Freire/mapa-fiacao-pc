@@ -1,0 +1,10 @@
+# Os mapas, builds e relatórios são comparados byte a byte nos testes (gerados sempre com LF):
+# o checkout mantém LF em qualquer sistema, mesmo com core.autocrlf=true no Windows.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.pdf binary
+*.skill binary
+*.zip binary

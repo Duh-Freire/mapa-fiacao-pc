@@ -1,0 +1,175 @@
+{
+  "arquitetura": "camara_dupla",
+  "arquitetura_fonte": "redragon-wideload-lite-foto",
+  "cooler_max_mm": {
+    "fonte": "redragon-wideload-lite-ficha",
+    "valor": 175
+  },
+  "dimensoes_mm": {
+    "altura": 369,
+    "fonte": "redragon-wideload-lite-ficha",
+    "largura": 295,
+    "nota": "a página escreve 420 mm (L) × 369 mm (A) × 295 mm (P); usado 295 de largura e 420 de profundidade (a ordem L/P parece trocada, como no Wideload Pro de 308 × 428): conferir",
+    "profundidade": 420
+  },
+  "gpu_max_mm": {
+    "fonte": "redragon-wideload-lite-ficha",
+    "valor": 395
+  },
+  "marca": "Redragon",
+  "modelo": "Wideload Lite CA-604B",
+  "montagens": [
+    {
+      "fonte": "redragon-wideload-lite-ficha",
+      "id": "topo",
+      "local": "topo",
+      "quantidade": 3,
+      "radiador": [
+        360
+      ],
+      "tamanhos_fan": [
+        120,
+        140
+      ]
+    },
+    {
+      "fonte": "redragon-wideload-lite-ficha",
+      "id": "lateral",
+      "local": "lateral",
+      "quantidade": 2,
+      "radiador": [
+        240
+      ],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "redragon-wideload-lite-ficha",
+      "id": "inferior",
+      "local": "inferior",
+      "quantidade": 3,
+      "radiador": [
+        360
+      ],
+      "tamanhos_fan": [
+        120,
+        140
+      ]
+    },
+    {
+      "fonte": "redragon-wideload-lite-ficha",
+      "id": "traseira",
+      "local": "traseira",
+      "quantidade": 1,
+      "radiador": [],
+      "tamanhos_fan": [
+        120,
+        140
+      ]
+    }
+  ],
+  "nome": "Gabinete Redragon Wideload Lite Preto (CA-604B)",
+  "nome_curto": "Wideload Lite",
+  "painel_frontal": {
+    "fonte": "redragon-wideload-lite-ficha",
+    "portas": [
+      "painel_audio",
+      "painel_usb2",
+      "painel_usb3"
+    ]
+  },
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_usb3",
+      "nome": "USB 3.0 (painel)",
+      "papel": "plugue",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_usb2",
+      "nome": "USB 2.0 (painel, 1 porta)",
+      "papel": "plugue",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_audio",
+      "nome": "HD AUDIO",
+      "papel": "plugue",
+      "protocolo": "audio",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "audio_hd"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página oficial do Gabinete Redragon Wideload Lite Preto (CA-604B), lida no navegador em 01/12/2026: Mid Tower, ATX/Micro-ATX, 6 slots; janela lateral e frontal em vidro; painel 1 × USB 3.0, 1 × USB 2.0, HD Audio; fans: topo 3 × 120 ou 2 × 140, traseira 1 × 120 ou 1 × 140, painel da placa-mãe 2 × 120, tampa inferior 3 × 120 ou 2 × 140; não acompanha fans; water cooler: topo até 360, painel da placa-mãe até 240, tampa inferior até 360; placa de vídeo até 395 mm; air cooler até 175 mm; produto 420 mm (L) × 369 mm (A) × 295 mm (P). \"Painel da placa-mãe\" registrado como vaga lateral. Não informa comprimento máximo da fonte nem o conector de power/reset.",
+      "id": "redragon-wideload-lite-ficha",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.redragon.com.br/wideloadlite"
+    },
+    {
+      "confirmado_em": null,
+      "confirmado_por": null,
+      "data_acesso": "2026-12-01",
+      "descricao": "Foto oficial do topo da página (vista no navegador em 01/12/2026, nada baixado): frente e lateral de vidro, piso com grade para fans e sem shroud de fonte: a fonte fica atrás da bandeja da placa-mãe (câmara dupla). A página não escreve \"câmara dupla\": conferir na peça.",
+      "id": "redragon-wideload-lite-foto",
+      "pagina": null,
+      "tipo": "pesquisa_fabricante",
+      "url": "https://www.redragon.com.br/wideloadlite"
+    }
+  ],
+  "tipo": "gabinete"
+}

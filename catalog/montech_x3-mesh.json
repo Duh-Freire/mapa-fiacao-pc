@@ -1,0 +1,183 @@
+{
+  "cooler_max_mm": {
+    "fonte": "montech-x3-mesh-ficha",
+    "valor": 160
+  },
+  "dimensoes_mm": {
+    "altura": 480,
+    "fonte": "montech-x3-mesh-ficha",
+    "largura": 210,
+    "profundidade": 370
+  },
+  "gpu_max_mm": {
+    "fonte": "montech-x3-mesh-ficha",
+    "valor": 305
+  },
+  "marca": "Montech",
+  "modelo": "X3 MESH",
+  "montagens": [
+    {
+      "fonte": "montech-x3-mesh-ficha",
+      "id": "frente",
+      "local": "frente",
+      "quantidade": 3,
+      "radiador": [],
+      "tamanhos_fan": [
+        120,
+        140
+      ]
+    },
+    {
+      "fonte": "montech-x3-mesh-ficha",
+      "id": "topo",
+      "local": "topo",
+      "quantidade": 2,
+      "radiador": [
+        120,
+        240
+      ],
+      "tamanhos_fan": [
+        120,
+        140
+      ]
+    },
+    {
+      "fonte": "montech-x3-mesh-ficha",
+      "id": "traseira",
+      "local": "traseira",
+      "quantidade": 1,
+      "radiador": [
+        120
+      ],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "montech-x3-mesh-ficha",
+      "id": "shroud",
+      "local": "shroud",
+      "quantidade": 2,
+      "radiador": [],
+      "tamanhos_fan": [
+        120
+      ]
+    }
+  ],
+  "nome": "Gabinete Montech X3 MESH",
+  "painel_frontal": {
+    "fonte": "montech-x3-mesh-ficha",
+    "portas": [
+      "painel_audio",
+      "painel_f_panel",
+      "painel_usb2",
+      "painel_usb3"
+    ]
+  },
+  "portas": [
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_f_panel",
+      "nome": "Power, reset e LEDs",
+      "papel": "plugue",
+      "protocolo": "contato",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "f_panel"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_usb3",
+      "nome": "USB 3.0 (19 pinos)",
+      "papel": "plugue",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_usb2",
+      "nome": "USB 2.0 (9 pinos)",
+      "papel": "plugue",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_audio",
+      "nome": "HD AUDIO",
+      "papel": "plugue",
+      "protocolo": "audio",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "audio_hd"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-11-27",
+      "descricao": "Ficha oficial do X3 MESH (montechpc.com/x3-mesh): 370 × 210 × 480 mm; tabelas de suporte de fans e radiadores; placa de vídeo até 305 mm; cooler até 160 mm.",
+      "id": "montech-x3-mesh-ficha",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.montechpc.com/x3-mesh"
+    }
+  ],
+  "tipo": "gabinete"
+}

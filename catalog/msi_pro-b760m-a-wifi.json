@@ -1,0 +1,678 @@
+{
+  "dimensoes_mm": {
+    "altura": 244,
+    "fonte": "msi-b760ma-p17",
+    "largura": 244,
+    "nota": "Micro-ATX 244 mm × 244 mm"
+  },
+  "form_factor": "mATX",
+  "ilustracao": {
+    "arquivo": "catalog/arte/msi_pro-b760m-a-wifi.svg",
+    "contorno": [
+      92.0,
+      154.6,
+      302.3,
+      364.9
+    ],
+    "fonte": "msi-b760ma-p25",
+    "sha256": "81b59ad74a9bb45f199de3a30391e922716293713e793a80c7c138183070397e"
+  },
+  "marca": "MSI",
+  "modelo": "PRO B760M-A WIFI",
+  "nome": "Placa-mãe MSI PRO B760M-A WIFI",
+  "pontos_ref": {
+    "socket_cpu": {
+      "referencia": "centro do processador (ponta da linha guia \"Processor Socket\", retângulo central do LGA 1700) no desenho do manual, p. 25",
+      "x": 126.2,
+      "y": 80.4
+    }
+  },
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 237.87,
+        "y": 71.87
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p32",
+        "texto": "Cabo de 24 pinos da fonte. Encaixa de um jeito só; confira que ficou firme."
+      },
+      "id": "atx_pwr1",
+      "nome": "ATX_PWR1",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx_24pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 49.35,
+        "y": 6.81
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p32",
+        "texto": "Plugue CPU de 8 pinos (as duas metades do 4+4 juntas)."
+      },
+      "id": "cpu_pwr1",
+      "nome": "CPU_PWR1",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "eps_cpu_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 64.06,
+        "y": 6.93
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p32",
+        "texto": "Conector extra de 4 pinos do processador (+12 V), ao lado do CPU_PWR1. Use um segundo plugue CPU da fonte, se ela tiver."
+      },
+      "id": "cpu_pwr2",
+      "nome": "CPU_PWR2",
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx12v_4pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 170.95,
+        "y": 17.15
+      },
+      "corrente_max_a": {
+        "fonte": "msi-b760ma-p36",
+        "status": "verificado",
+        "valor": 2
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p36",
+        "texto": "Modo automático: reconhece fan PWM ou DC. Até 2 A."
+      },
+      "id": "cpu_fan1",
+      "nome": "CPU_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 237.92,
+        "y": 23.13
+      },
+      "corrente_max_a": {
+        "fonte": "msi-b760ma-p36",
+        "status": "verificado",
+        "valor": 3
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p36",
+        "texto": "Header da bomba do water cooler, modo PWM, até 3 A."
+      },
+      "id": "pump_fan1",
+      "nome": "PUMP_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "msi-b760ma-p36",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 31.53,
+        "y": 147.57
+      },
+      "corrente_max_a": {
+        "fonte": "msi-b760ma-p36",
+        "status": "verificado",
+        "valor": 1
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p36",
+        "texto": "Sai de fábrica em modo DC (até 1 A). Fan PWM de 4 pinos também gira; para controle PWM, troque o modo no BIOS (Hardware Monitor)."
+      },
+      "id": "sys_fan1",
+      "nome": "SYS_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 54.78,
+        "y": 239.01
+      },
+      "corrente_max_a": {
+        "fonte": "msi-b760ma-p36",
+        "status": "verificado",
+        "valor": 1
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p36",
+        "texto": "Sai de fábrica em modo DC (até 1 A). Fan PWM de 4 pinos também gira; para controle PWM, troque o modo no BIOS (Hardware Monitor)."
+      },
+      "id": "sys_fan2",
+      "nome": "SYS_FAN2",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 226.52,
+        "y": 228.82
+      },
+      "corrente_max_a": {
+        "fonte": "msi-b760ma-p39",
+        "status": "verificado",
+        "valor": 3
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p39",
+        "texto": "Fita ou fan ARGB de 5 V (+5V/Data/Ground), até 240 LEDs. Nunca no JRGB (12 V): queima os LEDs."
+      },
+      "id": "jargb_v2_1",
+      "nome": "JARGB_V2_1",
+      "papel": "header",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "msi-b760ma-p39",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 224.03,
+        "y": 6.23
+      },
+      "corrente_max_a": {
+        "fonte": "msi-b760ma-p39",
+        "status": "verificado",
+        "valor": 3
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p39",
+        "texto": "Fita ou fan ARGB de 5 V (+5V/Data/Ground), até 240 LEDs. Nunca no JRGB (12 V): queima os LEDs."
+      },
+      "id": "jargb_v2_2",
+      "nome": "JARGB_V2_2",
+      "papel": "header",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "msi-b760ma-p39",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 38.48,
+        "y": 238.36
+      },
+      "corrente_max_a": {
+        "fonte": "msi-b760ma-p38",
+        "status": "verificado",
+        "valor": 3
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p38",
+        "texto": "Fita 12V/G/R/B (não endereçável), até 2 m. O 12 V do cabo alinha com o 12 V da placa."
+      },
+      "id": "jrgb1",
+      "nome": "JRGB1",
+      "papel": "header",
+      "protocolo": "rgb_12v",
+      "tensao_v": {
+        "fonte": "msi-b760ma-p38",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "rgb_4pin_12v"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 22.19,
+        "y": 238.36
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p30",
+        "texto": "Cabo \"HD AUDIO\" do painel frontal."
+      },
+      "id": "jaud1",
+      "nome": "JAUD1",
+      "papel": "header",
+      "protocolo": "audio",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "audio_hd"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 232.79,
+        "y": 238.36
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p31",
+        "texto": "Power, reset e LEDs do gabinete (2×5). Os fios de LED têm + e −: siga o desenho do manual."
+      },
+      "id": "jfp1",
+      "nome": "JFP1",
+      "papel": "header",
+      "protocolo": "contato",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "f_panel"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 236.2,
+        "y": 144.13
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p34",
+        "texto": "Cabo grosso de 19 pinos (USB 3.2 Gen 1) do painel frontal."
+      },
+      "id": "jusb3",
+      "nome": "JUSB3",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 237.49,
+        "y": 182.63
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p34",
+        "texto": "Cabo grosso de 19 pinos (USB 3.2 Gen 1) do painel frontal."
+      },
+      "id": "jusb4",
+      "nome": "JUSB4",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 118.39,
+        "y": 238.39
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p35",
+        "texto": "Duas portas USB 2.0 do painel num conector só."
+      },
+      "id": "jusb1",
+      "nome": "JUSB1",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 91.89,
+        "y": 238.39
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p35",
+        "texto": "Duas portas USB 2.0 do painel num conector só."
+      },
+      "id": "jusb2",
+      "nome": "JUSB2",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do slot PCI_E1 no desenho do manual, p. 25 (PDF p. 27; mm do canto superior esquerdo da placa); medido no vetor do manual em 01/12/2026",
+        "x": 85.34,
+        "y": 162.82
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-b760ma-p28",
+        "texto": "Slot comprido de cima (PCI_E1, PCIe 4.0 x16 do processador)."
+      },
+      "id": "pci_e1",
+      "nome": "PCI_E1",
+      "papel": "header",
+      "protocolo": "nenhum",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_slot_x16"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI PRO B760M-A WIFI (multilíngue, parte em inglês), p. 17: Micro-ATX 9,6 in × 9,6 in (244 mm × 244 mm); 1 fan CPU, 1 bomba e 2 fans de sistema de 4 pinos; 1 RGB e 2 ARGB Gen2.",
+      "id": "msi-b760ma-p17",
+      "pagina": "17 (PDF p. 19)",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/PROB760M-AWIFI.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI PRO B760M-A WIFI, p. 25: vista superior da placa (Overview of Components), desenho vetorial usado na ilustração e nas coordenadas.",
+      "id": "msi-b760ma-p25",
+      "pagina": "25 (PDF p. 27)",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/PROB760M-AWIFI.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI PRO B760M-A WIFI, p. 28: PCI_E1 é o slot PCIe 4.0 x16 (do processador); PCI_E2 x1 e PCI_E3 x4, do chipset.",
+      "id": "msi-b760ma-p28",
+      "pagina": "28 (PDF p. 30)",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/PROB760M-AWIFI.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI PRO B760M-A WIFI, p. 30: JAUD1, áudio do painel frontal.",
+      "id": "msi-b760ma-p30",
+      "pagina": "30 (PDF p. 32)",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/PROB760M-AWIFI.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI PRO B760M-A WIFI, p. 31: JFP1 (power, reset, Power LED e HDD LED, 2×5) e JFP2 (buzzer e alto-falante).",
+      "id": "msi-b760ma-p31",
+      "pagina": "31 (PDF p. 33)",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/PROB760M-AWIFI.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI PRO B760M-A WIFI, p. 32: CPU_PWR1 de 8 pinos, CPU_PWR2 de 4 pinos (2× Ground, 2× +12V) e ATX_PWR1 de 24 pinos.",
+      "id": "msi-b760ma-p32",
+      "pagina": "32 (PDF p. 34)",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/PROB760M-AWIFI.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI PRO B760M-A WIFI, p. 34: JUSB3~4, USB 3.2 Gen 1 do painel; JUSB5, USB Type-C do painel.",
+      "id": "msi-b760ma-p34",
+      "pagina": "34 (PDF p. 36)",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/PROB760M-AWIFI.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI PRO B760M-A WIFI, p. 35: JUSB1~2, USB 2.0 do painel (2×5, pino 9 sem pino).",
+      "id": "msi-b760ma-p35",
+      "pagina": "35 (PDF p. 37)",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/PROB760M-AWIFI.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI PRO B760M-A WIFI, p. 36: CPU_FAN1 em modo automático, máx. 2 A / 24 W; PUMP_FAN1 em modo PWM, máx. 3 A / 36 W; SYS_FAN1~2 em modo DC, máx. 1 A / 12 W; o modo PWM dá 12 V constantes e o modo se troca no BIOS.",
+      "id": "msi-b760ma-p36",
+      "pagina": "36 (PDF p. 38)",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/PROB760M-AWIFI.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI PRO B760M-A WIFI, p. 38: JRGB1 para fitas 5050 12V/G/R/B, até 3 A (12 V) e 2 m.",
+      "id": "msi-b760ma-p38",
+      "pagina": "38 (PDF p. 40)",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/PROB760M-AWIFI.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI PRO B760M-A WIFI, p. 39: JARGB_V2_1~2 (A-RAINBOW V2) para até 240 LEDs endereçáveis, potência máxima de 3 A (5 V); pinos +5V, Data, sem pino, Ground.",
+      "id": "msi-b760ma-p39",
+      "pagina": "39 (PDF p. 41)",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/PROB760M-AWIFI.pdf"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    }
+  ],
+  "tipo": "placa_mae"
+}

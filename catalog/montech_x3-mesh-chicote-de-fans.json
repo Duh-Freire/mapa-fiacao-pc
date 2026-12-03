@@ -1,0 +1,34 @@
+{
+  "iluminacao": "rgb_fixo",
+  "marca": "Montech",
+  "modelo": "X3 MESH (chicote de fans)",
+  "nome": "Fans RGB do gabinete Montech X3 MESH (6 fans + botão LED)",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "molex",
+      "nome": "Molex do chicote (4 pinos)",
+      "papel": "plugue",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "molex_4pin"
+    }
+  ],
+  "revisao": null,
+  "sources": [],
+  "tipo": "fan"
+}

@@ -1,0 +1,20 @@
+{
+  "analisar PASTA --pacote P: veredito automático (normas, física e acervo); código 0 aceito, 1 recusado.": "analisar FOLDER --pacote P: automatic verdict (standards, physics and catalog); code 0 accepted, 1 refused.",
+  "O pacote tem {n} peças; o limite é {m} por pacote.": "The package has {n} parts; the limit is {m} per package.",
+  "Veredito: ACEITO. A peça entra pelo nível de confiança mostrado acima.": "Verdict: ACCEPTED. The part enters at the confidence level shown above.",
+  "  alerta: {rot}: {alerta}": "  warning: {rot}: {alerta}",
+  "Veredito: RECUSADO (forma ou fontes).": "Verdict: REFUSED (format or sources).",
+  "Veredito: RECUSADO.": "Verdict: REFUSED.",
+  "Pacote recusado pela análise automática. Nada foi gravado.": "Package refused by the automatic analysis. Nothing was saved.",
+  "a peça não traz nenhum valor verificado nem medida.": "the part has no verified value and no measurement.",
+  "porta {ref} ({tipo}): limite de {v} A, acima dos {n} A da norma.": "port {ref} ({tipo}): limit of {v} A, above the {n} A set by the standard.",
+  "porta {ref}: tensão {v} V não existe numa fonte de PC (3,3, 5, 12 ou −12 V).": "port {ref}: a PC power supply has no {v} V rail (3.3, 5, 12 or −12 V).",
+  "porta {ref}: limite de corrente {v} A fora do possível (0 a {m} A).": "port {ref}: current limit of {v} A is impossible (0 to {m} A).",
+  "medida {eixo} = {v} mm fora do possível para {tipo} ({lo} a {hi} mm).": "measurement {eixo} = {v} mm is impossible for {tipo} ({lo} to {hi} mm).",
+  "fonte '{f}' ({tipo}) sem endereço: ninguém consegue conferir.": "source '{f}' ({tipo}) has no address: nobody can check it.",
+  "porta {ref} ({tipo}): tensão {v} V, mas a norma do conector fixa {n} V.": "port {ref} ({tipo}): {v} V, but the connector standard sets {n} V.",
+  "porta {ref}: consumo {v} A fora do possível (0 a {m} A).": "port {ref}: draw of {v} A is impossible (0 to {m} A).",
+  "porta {ref}: {campo} = {v} A destoa do acervo ({lo} a {hi} A em {n} peças).": "port {ref}: {campo} = {v} A is out of line with the catalog ({lo} to {hi} A across {n} parts).",
+  "porta {ref}: consumo de {v} A é alto para fan ou iluminação.": "port {ref}: a draw of {v} A is high for a fan or lighting.",
+  "porta {ref}: coordenada ({x}, {y}) fora da placa ({l} × {a} mm).": "port {ref}: coordinate ({x}, {y}) is outside the board ({l} × {a} mm)."
+}

@@ -1,0 +1,144 @@
+{
+  "dimensoes_mm": {
+    "altura": 120,
+    "fonte": "risemode-magneto-pro-black",
+    "largura": 120,
+    "profundidade": 25
+  },
+  "iluminacao": "argb",
+  "marca": "Rise Mode",
+  "modelo": "Magneto Pro Black ARGB RM-MAPRO-ARGB-B fan",
+  "nome": "Fan Rise Mode Magneto Pro Black ARGB (kit RM-MAPRO-ARGB-B)",
+  "nome_curto": "Magneto",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "motor",
+      "nome": "PWM do cabo A (4 pinos)",
+      "papel": "plugue",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "argb",
+      "nome": "ARGB do cabo A (3 pinos)",
+      "papel": "plugue",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "argb-3pin-5v",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "motor_passagem",
+      "nome": "Encaixe lateral (PWM para o fan seguinte)",
+      "papel": "passagem",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "argb_passagem",
+      "nome": "Encaixe lateral (ARGB para o fan seguinte)",
+      "papel": "passagem",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "argb-3pin-5v",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-11-30",
+      "descricao": "Página oficial do Kit Fan Magneto Pro Black ARGB (RM-MAPRO-ARGB-B), lida em 30/11/2026: 3 fans de 120 × 120 × 25 mm; conexão do fan 4 pinos PWM; LED '5v motherboard', com controle; fans que se encaixam um no outro ('Uni Fan', um cabo só para PWM e ARGB); 800–2000 RPM. Não informa corrente nem potência.",
+      "id": "risemode-magneto-pro-black",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://risemode.com/p/kit-fan-magneto-pro-black-argb"
+    },
+    {
+      "data_acesso": "2026-11-30",
+      "descricao": "Manual do Kit Fan Magneto Pro: o cabo A (1 no kit) sai do encaixe lateral do fan e se divide em PWM de 4 pinos (header de fan) e ARGB de 3 pinos 5 V (header ARGB); a controladora B (opcional) é alimentada pelo SATA da fonte. Aviso: 1 conector ou 1 controladora liga no máximo 4 fans. Não informa corrente.",
+      "id": "risemode-magneto-pro-manual",
+      "pagina": "1-3",
+      "tipo": "manual",
+      "url": "https://risemode.com/uploads/92bbbe6fa68a5c7e/Manual-Magneto-Pro.pdf"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Padrão de mercado do ARGB de 3 pinos (5 V, dados, terra; 'VDG'). Citado como padrão; sem URL nem página (nenhum manual aberto na Fase 1).",
+      "id": "argb-3pin-5v",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    }
+  ],
+  "tamanho_mm": 120,
+  "tipo": "fan"
+}

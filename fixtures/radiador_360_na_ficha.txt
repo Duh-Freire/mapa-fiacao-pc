@@ -1,0 +1,32 @@
+build sim-g2-pro360 "Teste do acervo: TUF B650M-E WIFI + Wideload Pro + GIGABYTE GAMING 360 no topo" 2026-12-01
+observacoes "Teste da vaga de radiador de 360 mm do Wideload Pro (topo)."
+componente mb    = ASUS | TUF GAMING B650M-E WIFI | rev=null | bios=desconhecida | nome_curto=placa-mãe
+componente gab   = Redragon | Wideload Pro CA-604B-PRO | rev=null | nome_curto="Wideload Pro"
+componente fonte = MSI | MAG A650BN | rev=null | nome_curto=A650BN
+componente gpu   = Gigabyte | RX 7600 GAMING OC 8G | rev=null | nome_curto="RX 7600"
+ligar fonte.atx24 -> mb.atx_pwr | cabo="24 pinos" | pendente
+ligar fonte.cpu_eps -> mb.atx_12v_1 | cabo="CPU 4+4 pinos (as duas metades juntas)" | pendente
+ligar fonte.pcie1 -> gpu.pcie_8pin | cabo="PCIe 6+2, as duas partes juntas (1 × 8 pinos)" | pendente
+ligar gpu.pcie_x16 -> mb.pciex16 | cabo="Encaixe da placa de vídeo no slot de cima" | pendente
+ligar gab.painel_usb3 -> mb.u32g1_89 | cabo="USB 3.0 (19 pinos)" | pendente
+ligar gab.painel_usb2 -> mb.usb_1415 | cabo="USB 2.0 (2 portas, 9 pinos)" | pendente
+ligar gab.painel_audio -> mb.aafp | cabo="HD AUDIO" | pendente
+componente radiador = Gigabyte | GAMING 360 radiador | rev=null | nome_curto=radiador
+componente bomba = Gigabyte | GAMING 360 bomba | rev=null | nome_curto=bomba
+componente r1    = Gigabyte | GAMING 360 fan | rev=null | nome="Fan R1 do radiador" | nome_curto=R1
+componente r2    = Gigabyte | GAMING 360 fan | rev=null | nome="Fan R2 do radiador" | nome_curto=R2
+componente r3    = Gigabyte | GAMING 360 fan | rev=null | nome="Fan R3 do radiador" | nome_curto=R3
+ligar bomba.motor -> mb.aio_pump | cabo="Energia da bomba (3 pinos)" | pendente | nota="Manual p. 2: CPU OPT / AIO Pump; no BIOS, modo de tensão e 4500 RPM fixos."
+ligar r1.motor -> mb.cpu_fan | cabo="Cabo único de energia dos 3 fans (4 pinos)" | pendente
+ligar r2.motor -> r1.motor_passagem | cabo="Ligação de fábrica R1-R2" | pendente
+ligar r3.motor -> r2.motor_passagem | cabo="Ligação de fábrica R2-R3" | pendente
+ligar bomba.argb -> mb.add_gen2_1 | cabo="ARGB do bloco (3 pinos, 5 V)" | pendente
+ligar r1.argb -> bomba.argb_passagem | cabo="ARGB dos fans na passagem do bloco" | pendente
+ligar r2.argb -> r1.argb_passagem | cabo="Ligação de fábrica R1-R2 (ARGB)" | pendente
+ligar r3.argb -> r2.argb_passagem | cabo="Ligação de fábrica R2-R3 (ARGB)" | pendente
+cadeia ch-argb = mb.add_gen2_1 : bomba, r1, r2, r3
+fan fr1 = r1 | rotulo=R1 | montagem=topo | sentido=saida | no_radiador
+fan fr2 = r2 | rotulo=R2 | montagem=topo | sentido=saida | no_radiador
+fan fr3 = r3 | rotulo=R3 | montagem=topo | sentido=saida | no_radiador
+montagem radiador = topo | componente=radiador | aprovado_por=Teste | aprovado_em=2026-12-01
+opcao topo | titulo="A. Radiador no topo" | situacao=consta_na_ficha | resumo="A página da Redragon lista radiador de 360 mm no topo." | ponto="Fans do radiador soprando para fora." | fonte=redragon-wideload-pro-ficha

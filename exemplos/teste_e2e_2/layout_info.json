@@ -1,0 +1,49 @@
+{
+  "avisos": [
+    {
+      "codigo": "FONTE_ATRAS_APROX",
+      "mensagem": "Câmara dupla: a fonte fica atrás da bandeja da placa-mãe e foi desenhada tracejada na câmara traseira. A posição é aproximada (nenhum fabricante publica o desenho interno).",
+      "refs": []
+    },
+    {
+      "codigo": "FAN_LATERAL_APROX",
+      "mensagem": "Fans da lateral: o fabricante só diz quantos cabem; a posição (metade da frente da área útil) foi desenhada de forma aproximada.",
+      "refs": []
+    }
+  ],
+  "defeitos": [],
+  "escala_gabinete": "1:2",
+  "folhas": 3,
+  "formato_de_seguranca": false,
+  "formatos": {
+    "gabinete.energia": {
+      "arranjo": 0,
+      "cabos": 7,
+      "cruzamentos_com_salto": 0,
+      "formato": "completo",
+      "tentativas": [
+        0
+      ]
+    },
+    "gabinete.led": {
+      "arranjo": 0,
+      "cabos": 4,
+      "cruzamentos_com_salto": 0,
+      "formato": "completo",
+      "tentativas": [
+        0
+      ]
+    },
+    "placa": {
+      "aprox": false,
+      "arte": true,
+      "chamadas": 13,
+      "esc": 0.5,
+      "formato": "completo"
+    }
+  },
+  "verificador": {
+    "completo": "ok",
+    "rapido": "ok"
+  }
+}

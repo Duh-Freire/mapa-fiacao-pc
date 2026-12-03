@@ -1,0 +1,97 @@
+{
+  "iluminacao": "argb",
+  "marca": "Rise Mode",
+  "modelo": "RM-WCB-04-ARGB bomba",
+  "nome": "Bomba Rise Mode RM-WCB-04-ARGB (logo ARGB)",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "motor",
+      "nome": "Energia (3 pinos)",
+      "papel": "plugue",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "fan_3pin_dc"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "argb",
+      "nome": "ARGB da logo (3 pinos)",
+      "papel": "plugue",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "argb-3pin-5v",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "argb_passagem",
+      "nome": "ARGB passagem",
+      "papel": "passagem",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "argb-3pin-5v",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Padrão de mercado do ARGB de 3 pinos (5 V, dados, terra; 'VDG'). Citado como padrão; sem URL nem página (nenhum manual aberto na Fase 1).",
+      "id": "argb-3pin-5v",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-11-22",
+      "descricao": "Observação do usuário: mapa de fiação Sky Two (HTML) e vídeo IMG_5262, 22/11/2026. Fonte das ligações e dos nomes de porta; nomes CPU_FAN1 e SYS_FAN1 conforme informado, a conferir na placa.",
+      "id": "obs-mapa-sky-two",
+      "pagina": null,
+      "tipo": "observacao_usuario",
+      "url": null
+    }
+  ],
+  "tipo": "bomba"
+}

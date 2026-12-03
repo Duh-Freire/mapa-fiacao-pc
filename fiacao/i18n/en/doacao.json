@@ -1,0 +1,15 @@
+{
+  "config/doacao.json ilegível: {exc}": "config/doacao.json is unreadable: {exc}",
+  "Pix: use só chave aleatória (formato 1234abcd-...); CPF, e-mail ou telefone expõem dado pessoal.": "Pix: use a random key only (format 1234abcd-...); a CPF, e-mail or phone key exposes personal data.",
+  "GitHub Sponsors: nome de usuário inválido: {u}": "GitHub Sponsors: invalid username: {u}",
+  "Pix (chave aleatória): {chave}": "Pix (Brazil, random key): {chave}",
+  "Se este projeto te ajudou, considere apoiar o desenvolvimento (voluntário, qualquer valor):": "If this project helped you, consider supporting its development (voluntary, any amount):",
+  "repo_github: use DONO/NOME (ex.: fulano/mapa-fiacao-pc): {r}": "repo_github: use OWNER/NAME (e.g. someone/mapa-fiacao-pc): {r}",
+  "Pix copia e cola: {codigo}": "Pix copy-and-paste code: {codigo}",
+  "GitHub Sponsors (apoio pelo GitHub, com cartão): {url}": "GitHub Sponsors (support through GitHub, by card): {url}",
+  "  (QR Code: python -m fiacao doacao · desligar este aviso: FIACAO_SEM_DOACAO=1)": "  (QR Code: python -m fiacao doacao · turn this notice off: FIACAO_SEM_DOACAO=1)",
+  "Nenhum canal de doação configurado (config/doacao.json).": "No donation channel configured (config/doacao.json).",
+  "QR Code do Pix (aponte a câmera do app do banco):": "Pix QR Code (point your bank app's camera at it):",
+  "mostra como apoiar o projeto (Pix com QR Code e GitHub Sponsors)": "shows how to support the project (Pix with QR Code and GitHub Sponsors)",
+  "não desenha o QR Code no terminal": "do not draw the QR Code in the terminal"
+}

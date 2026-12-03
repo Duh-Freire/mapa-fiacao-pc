@@ -1,0 +1,82 @@
+{
+  "dimensoes_mm": {
+    "altura": 120,
+    "fonte": "msi-g5060-8v2c",
+    "largura": 197,
+    "nota": "comprimento × altura × espessura (a página dá 197 x 120 x 41 mm)",
+    "profundidade": 41
+  },
+  "marca": "MSI",
+  "modelo": "RTX 5060 8G VENTUS 2X OC",
+  "nome": "Placa de vídeo MSI GeForce RTX 5060 8G VENTUS 2X OC",
+  "nome_curto": "RTX 5060",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "pcie_x16",
+      "nome": "Encaixe PCIe x16",
+      "papel": "plugue",
+      "protocolo": "nenhum",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_slot_x16"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-g5060-8v2c",
+        "texto": "Um cabo PCIe 6+2 da fonte, com as duas partes juntas."
+      },
+      "id": "pcie_8pin",
+      "nome": "Energia 8 pinos",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    }
+  ],
+  "potencia_recomendada_w": {
+    "fonte": "msi-g5060-8v2c",
+    "valor": 550
+  },
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Especificação oficial da MSI GeForce RTX 5060 8G VENTUS 2X OC (G5060-8V2C), lida no navegador: PCI Express Gen 5 x16 (usa x8), 145 W, conector de energia 8-pin x1, fonte recomendada de 550 W, placa de 197 x 120 x 41 mm.",
+      "id": "msi-g5060-8v2c",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-VENTUS-2X-OC/Specification"
+    }
+  ],
+  "tipo": "placa_video"
+}

@@ -1,0 +1,554 @@
+{
+  "dimensoes_mm": {
+    "altura": 240,
+    "fonte": "gb-b650mgw-1302-p9",
+    "largura": 225,
+    "nota": "Micro ATX 24,0 cm × 22,5 cm; no desenho a borda de 24,0 cm (a dos conectores traseiros) fica na vertical"
+  },
+  "form_factor": "mATX",
+  "ilustracao": {
+    "arquivo": "catalog/arte/gigabyte_b650m-gaming-wifi.svg",
+    "contorno": [
+      49.8,
+      106.6,
+      344.0,
+      419.7
+    ],
+    "fonte": "gb-b650mgw-1302-p4",
+    "sha256": "e15546a5ffc80e93582503eb98548644b5c296873976594bb14a7f56f62d3133"
+  },
+  "marca": "Gigabyte",
+  "modelo": "B650M GAMING WIFI",
+  "nome": "Placa-mãe Gigabyte B650M GAMING WIFI",
+  "pontos_ref": {
+    "socket_cpu": {
+      "referencia": "centro do socket AM5 (meio do quadro interno) no desenho do manual, p. 4",
+      "x": 123.7,
+      "y": 81.4
+    }
+  },
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 215.16,
+        "y": 78.78
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-b650mgw-1302-p18",
+        "texto": "Encaixa de um jeito só; confira que ficou firme."
+      },
+      "id": "atx",
+      "nome": "ATX",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx_24pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 48.42,
+        "y": 6.34
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-b650mgw-1302-p18",
+        "texto": "Junte as duas metades 4+4. Sem esse cabo o PC não liga."
+      },
+      "id": "atx_12v",
+      "nome": "ATX_12V",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "eps_cpu_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 147.84,
+        "y": 5.87
+      },
+      "corrente_max_a": {
+        "fonte": "gb-b650mgw-1302-p19",
+        "status": "verificado",
+        "valor": 2
+      },
+      "id": "cpu_fan",
+      "nome": "CPU_FAN",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 176.97,
+        "y": 232.07
+      },
+      "corrente_max_a": {
+        "fonte": "gb-b650mgw-1302-p19",
+        "status": "verificado",
+        "valor": 2
+      },
+      "id": "sys_fan1",
+      "nome": "SYS_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 214.65,
+        "y": 117.69
+      },
+      "corrente_max_a": {
+        "fonte": "gb-b650mgw-1302-p19",
+        "status": "verificado",
+        "valor": 2
+      },
+      "id": "sys_fan2",
+      "nome": "SYS_FAN2",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 45.89,
+        "y": 233.96
+      },
+      "corrente_max_a": {
+        "fonte": "gb-b650mgw-1302-p20",
+        "status": "verificado",
+        "valor": 5
+      },
+      "guia": {
+        "fonte": "gb-b650mgw-1302-p20",
+        "texto": "Seta do plugue no pino 1 (5 V). Até 1000 LEDs."
+      },
+      "id": "d_led",
+      "nome": "D_LED",
+      "papel": "header",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "gb-b650mgw-1302-p20",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 153.25,
+        "y": 233.96
+      },
+      "corrente_max_a": {
+        "fonte": "gb-b650mgw-1302-p20",
+        "status": "verificado",
+        "valor": 5
+      },
+      "guia": {
+        "fonte": "gb-b650mgw-1302-p20",
+        "texto": "Seta do plugue no pino 1 (5 V). Até 1000 LEDs."
+      },
+      "id": "d_led2",
+      "nome": "D_LED2",
+      "papel": "header",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "gb-b650mgw-1302-p20",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 60.41,
+        "y": 233.96
+      },
+      "corrente_max_a": {
+        "fonte": "gb-b650mgw-1302-p20",
+        "status": "verificado",
+        "valor": 2
+      },
+      "guia": {
+        "fonte": "gb-b650mgw-1302-p20",
+        "texto": "Fita 12V/G/R/B (não endereçável), até 2 m. Seta do plugue no pino 1 (12 V)."
+      },
+      "id": "led_c",
+      "nome": "LED_C",
+      "papel": "header",
+      "protocolo": "rgb_12v",
+      "tensao_v": {
+        "fonte": "gb-b650mgw-1302-p20",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "rgb_4pin_12v"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 23.14,
+        "y": 233.03
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-b650mgw-1302-p21",
+        "texto": "Cabo \"HD AUDIO\" do painel frontal."
+      },
+      "id": "f_audio",
+      "nome": "F_AUDIO",
+      "papel": "header",
+      "protocolo": "audio",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "audio_hd"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 198.85,
+        "y": 232.91
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-b650mgw-1302-p22",
+        "texto": "Power, reset e LEDs do gabinete. Os fios têm + e −: siga o desenho do manual."
+      },
+      "id": "f_panel",
+      "nome": "F_PANEL",
+      "papel": "header",
+      "protocolo": "contato",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "f_panel"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 219.79,
+        "y": 204.99
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-b650mgw-1302-p23",
+        "texto": "Cabo grosso de 19 pinos; a posição 20 não tem pino e serve de guia."
+      },
+      "id": "f_u32",
+      "nome": "F_U32",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 117.09,
+        "y": 233.03
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-b650mgw-1302-p23",
+        "texto": "As 2 portas USB 2.0 do painel num conector só; a posição 9 não tem pino e serve de guia."
+      },
+      "id": "f_usb1",
+      "nome": "F_USB1",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 132.02,
+        "y": 233.03
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-b650mgw-1302-p23",
+        "texto": "As 2 portas USB 2.0 do painel num conector só; a posição 9 não tem pino e serve de guia."
+      },
+      "id": "f_usb2",
+      "nome": "F_USB2",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do slot PCIEX16 no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); medido no vetor do manual em 01/12/2026",
+        "x": 85.92,
+        "y": 183.43
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-b650mgw-1302-p8",
+        "texto": "Slot comprido de cima (PCIEX16, do processador)."
+      },
+      "id": "pciex16",
+      "nome": "PCIEX16",
+      "papel": "header",
+      "protocolo": "nenhum",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_slot_x16"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual B650M GAMING WIFI6E / B650M GAMING WIFI Rev. 1302, p. 4: vista superior da placa (desenho vetorial usado na ilustração e nas coordenadas).",
+      "id": "gb-b650mgw-1302-p4",
+      "pagina": "4",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b650m_gaming_wifi_1302_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1302, p. 8: 1 slot PCIEX16 do processador e 1 PCIEX1; conectores internos (1 de 8 pinos ATX 12V, 1 fan de CPU, 2 de sistema, 2 ARGB e 1 RGB).",
+      "id": "gb-b650mgw-1302-p8",
+      "pagina": "8",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b650m_gaming_wifi_1302_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1302, p. 9: Micro ATX de 24,0 cm × 22,5 cm.",
+      "id": "gb-b650mgw-1302-p9",
+      "pagina": "9",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b650m_gaming_wifi_1302_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1302, p. 18: ATX de 24 pinos e ATX_12V de 8 pinos; sem o 12 V o PC não liga.",
+      "id": "gb-b650mgw-1302-p18",
+      "pagina": "18",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b650m_gaming_wifi_1302_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1302, p. 19: CPU_FAN e SYS_FAN1~2 de 4 pinos, máx. 2 A / 24 W cada.",
+      "id": "gb-b650mgw-1302-p19",
+      "pagina": "19",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b650m_gaming_wifi_1302_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1302, p. 20: D_LED/D_LED2 ARGB 5 V, até 5 A e 1000 LEDs; LED_C RGB 12V/G/R/B, até 2 A e 2 m.",
+      "id": "gb-b650mgw-1302-p20",
+      "pagina": "20",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b650m_gaming_wifi_1302_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1302, p. 21: F_AUDIO, áudio do painel frontal (HD Audio).",
+      "id": "gb-b650mgw-1302-p21",
+      "pagina": "21",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b650m_gaming_wifi_1302_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1302, p. 22: F_PANEL (power, reset, LEDs, alto-falante e sensor de abertura).",
+      "id": "gb-b650mgw-1302-p22",
+      "pagina": "22",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b650m_gaming_wifi_1302_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1302, p. 23: F_USB1/F_USB2 (USB 2.0) e F_U32 (USB 3.2 Gen 1, 19 pinos).",
+      "id": "gb-b650mgw-1302-p23",
+      "pagina": "23",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b650m_gaming_wifi_1302_e.pdf"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    }
+  ],
+  "tipo": "placa_mae"
+}

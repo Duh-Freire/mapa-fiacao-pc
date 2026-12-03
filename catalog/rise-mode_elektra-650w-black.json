@@ -1,0 +1,226 @@
+{
+  "dimensoes_mm": {
+    "altura": 86,
+    "fonte": "risemode-elk-650-b",
+    "largura": 150,
+    "nota": "8,6 × 15 × 14 cm (A × L × P) na página oficial",
+    "profundidade": 140
+  },
+  "marca": "Rise Mode",
+  "modelo": "Elektra 650W Black RM-PSU-ELK-650-B",
+  "nome": "Fonte Rise Mode Elektra 650W Black (RM-PSU-ELK-650-B)",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "atx24",
+      "nome": "24 pinos",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx_24pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "cpu_eps",
+      "nome": "CPU 4+4",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "eps_cpu_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "risemode-elk-650-b",
+        "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+      },
+      "id": "pcie1",
+      "nome": "PCIe 6+2 (1)",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "risemode-elk-650-b",
+        "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+      },
+      "id": "pcie2",
+      "nome": "PCIe 6+2 (2)",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "risemode-elk-650-b",
+        "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+      },
+      "id": "pcie3",
+      "nome": "PCIe 6+2 (3)",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "molex1",
+      "nome": "Molex 1",
+      "papel": "header",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "molex_4pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "molex2",
+      "nome": "Molex 2",
+      "papel": "header",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "molex_4pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "molex3",
+      "nome": "Molex 3",
+      "papel": "header",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "molex_4pin"
+    }
+  ],
+  "potencia_w": {
+    "fonte": "risemode-elk-650-b",
+    "valor": 650
+  },
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página oficial da Fonte Elektra 650W Black (RM-PSU-ELK-650-B), lida em 01/12/2026: 650 W, 80 Plus Bronze, PFC ativo; 1 × 24 pinos, 1 × 4+4 pinos, 3 × PCIe 6+2, 3 × Molex 4 pinos, 6 × SATA; fan de 120 mm; 8,6 × 15 × 14 cm (A × L × P). Não diz se é modular (a linha tem versões 'Full Modular' à parte) nem a corrente por trilho.",
+      "id": "risemode-elk-650-b",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://risemode.com/p/fonte-elektra-650w-black"
+    }
+  ],
+  "tipo": "fonte"
+}

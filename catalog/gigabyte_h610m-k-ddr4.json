@@ -1,0 +1,394 @@
+{
+  "dimensoes_mm": {
+    "altura": 226,
+    "fonte": "gb-h610mk-p9",
+    "largura": 185,
+    "nota": "Micro ATX 22,6 cm × 18,5 cm; no desenho a borda de 22,6 cm (a dos conectores traseiros) fica na vertical"
+  },
+  "form_factor": "mATX",
+  "ilustracao": {
+    "arquivo": "catalog/arte/gigabyte_h610m-k-ddr4.svg",
+    "contorno": [
+      65.2,
+      101.7,
+      319.0,
+      409.7
+    ],
+    "fonte": "gb-h610mk-p4",
+    "sha256": "8e210a273553b8a8871f35877d5ef6c1b03e9359a704d00bee8921038b2f6ea0"
+  },
+  "marca": "Gigabyte",
+  "modelo": "H610M K DDR4",
+  "nome": "Placa-mãe Gigabyte H610M K DDR4",
+  "pontos_ref": {
+    "socket_cpu": {
+      "referencia": "centro da abertura do socket LGA1700 no desenho do manual, p. 4",
+      "x": 90.1,
+      "y": 82.1
+    }
+  },
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf) em 01/12/2026 e conferido na tela de revisão",
+        "x": 176.12,
+        "y": 56.32
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-h610mk-p18",
+        "texto": "Cabo de 24 pinos da fonte. Encaixa de um jeito só."
+      },
+      "id": "atx",
+      "nome": "ATX",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx_24pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf) em 01/12/2026 e conferido na tela de revisão",
+        "x": 22.07,
+        "y": 30.01
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-h610mk-p18",
+        "texto": "Plugue CPU de 8 pinos (4+4 juntos). Sem ele o computador não liga."
+      },
+      "id": "atx_12v_2x4",
+      "nome": "ATX_12V_2X4",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "eps_cpu_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf) em 01/12/2026 e conferido na tela de revisão",
+        "x": 130.58,
+        "y": 6.9
+      },
+      "corrente_max_a": {
+        "fonte": "gb-h610mk-p19",
+        "status": "verificado",
+        "valor": 2
+      },
+      "id": "cpu_fan",
+      "nome": "CPU_FAN",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); medido à mão no vetor do manual em 01/12/2026 (o extrator associou o rótulo a outra forma)",
+        "x": 8.51,
+        "y": 29.7
+      },
+      "corrente_max_a": {
+        "fonte": "gb-h610mk-p19",
+        "status": "verificado",
+        "valor": 2
+      },
+      "guia": {
+        "fonte": "gb-h610mk-p19",
+        "texto": "Header vertical ao lado do conector de 8 pinos do processador."
+      },
+      "id": "sys_fan1",
+      "nome": "SYS_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf) em 01/12/2026 e conferido na tela de revisão",
+        "x": 169.51,
+        "y": 220.06
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-h610mk-p21",
+        "texto": "Power, reset e LEDs do gabinete. Os fios de LED têm + e −: siga o desenho do manual."
+      },
+      "id": "f_panel",
+      "nome": "F_PANEL",
+      "papel": "header",
+      "protocolo": "contato",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "f_panel"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); medido à mão no vetor do manual em 01/12/2026 (o extrator associou o rótulo a outra forma)",
+        "x": 23.54,
+        "y": 219.78
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-h610mk-p22",
+        "texto": "Cabo \"HD AUDIO\" do painel frontal."
+      },
+      "id": "f_audio",
+      "nome": "F_AUDIO",
+      "papel": "header",
+      "protocolo": "audio",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "audio_hd"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf) em 01/12/2026 e conferido na tela de revisão",
+        "x": 176.69,
+        "y": 142.44
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-h610mk-p22",
+        "texto": "Cabo grosso de 19 pinos (USB 3.2 Gen 1) do painel frontal."
+      },
+      "id": "f_u32",
+      "nome": "F_U32",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf) em 01/12/2026 e conferido na tela de revisão",
+        "x": 75.96,
+        "y": 220.72
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-h610mk-p23",
+        "texto": "Duas portas USB 2.0 do painel num conector só."
+      },
+      "id": "f_usb1",
+      "nome": "F_USB1",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do slot PCIEX16 no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); medido à mão no vetor do manual em 01/12/2026",
+        "x": 83.81,
+        "y": 162.68
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-h610mk-p7",
+        "texto": "Slot comprido (PCIe 4.0 x16 do processador)."
+      },
+      "id": "pciex16",
+      "nome": "PCIEX16",
+      "papel": "header",
+      "protocolo": "nenhum",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_slot_x16"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1001, p. 4: layout da placa (desenho vetorial usado na ilustração e nas coordenadas).",
+      "id": "gb-h610mk-p4",
+      "pagina": "4",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_h610m-k-ddr4_1001_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1001, p. 7: 1 slot PCI Express x16 do processador (PCIe 4.0, x16) e 1 slot x1 do chipset.",
+      "id": "gb-h610mk-p7",
+      "pagina": "7",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_h610m-k-ddr4_1001_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1001, p. 9: Micro ATX, 22,6 cm × 18,5 cm.",
+      "id": "gb-h610mk-p9",
+      "pagina": "9",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_h610m-k-ddr4_1001_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1001, p. 18: ATX de 24 pinos e ATX_12V_2X4 de 8 pinos; sem o 12 V o computador não liga.",
+      "id": "gb-h610mk-p18",
+      "pagina": "18",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_h610m-k-ddr4_1001_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1001, p. 19: CPU_FAN e SYS_FAN1 de 4 pinos, máx. 2 A / 24 W cada.",
+      "id": "gb-h610mk-p19",
+      "pagina": "19",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_h610m-k-ddr4_1001_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1001, p. 21: F_PANEL (power, reset, LEDs, alto-falante e sensor de abertura).",
+      "id": "gb-h610mk-p21",
+      "pagina": "21",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_h610m-k-ddr4_1001_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1001, p. 22: F_AUDIO (áudio HD do painel) e F_U32 (USB 3.2 Gen 1, 19 pinos).",
+      "id": "gb-h610mk-p22",
+      "pagina": "22",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_h610m-k-ddr4_1001_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1001, p. 23: F_USB1 (USB 2.0/1.1, 2×5, pino 9 sem pino).",
+      "id": "gb-h610mk-p23",
+      "pagina": "23",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_h610m-k-ddr4_1001_e.pdf"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    }
+  ],
+  "tipo": "placa_mae"
+}

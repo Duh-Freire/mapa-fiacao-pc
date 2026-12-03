@@ -1,0 +1,46 @@
+{
+  "marca": "Rise Mode",
+  "modelo": "Water Cooler All Black 360mm RM-WC-AB-360 bomba",
+  "nome": "Bomba do Water Cooler All Black 360mm (RM-WC-AB-360)",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "risemode-wc-ab-360",
+        "texto": "Conector não publicado pela Rise Mode: confira na peça se é de 3 ou 4 pinos antes de ligar."
+      },
+      "id": "motor",
+      "nome": "Energia da bomba (conector não publicado)",
+      "papel": "plugue",
+      "protocolo": "nenhum",
+      "tensao_v": {
+        "fonte": "risemode-wc-ab-360",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "outro"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página oficial do Water Cooler All Black 360mm (RM-WC-AB-360), lida em 01/12/2026: radiador de 360 mm, 3 fans de 120 × 120 × 25 mm, 1200–2000 RPM; tensão 12 V; TDP 270 W; 5,5 × 12 × 39,5 cm. Não publica o tipo de conector da bomba nem dos fans (3 ou 4 pinos), nem corrente, nem iluminação. Sem manual na página.",
+      "id": "risemode-wc-ab-360",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://risemode.com/p/water-cooler-all-black-360mm"
+    }
+  ],
+  "tipo": "bomba"
+}

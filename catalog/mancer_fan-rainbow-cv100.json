@@ -1,0 +1,82 @@
+{
+  "dimensoes_mm": {
+    "altura": 120,
+    "fonte": "mancer-cv100-peb-ficha",
+    "largura": 120,
+    "profundidade": 25
+  },
+  "iluminacao": "argb",
+  "marca": "Mancer",
+  "modelo": "Fan Rainbow 120 (CV100)",
+  "nome": "Fan Rainbow 120 × 25 mm do Mancer CV100",
+  "nome_curto": "Fan",
+  "portas": [
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": "mancer-cv100-peb-ficha",
+        "status": "verificado",
+        "valor": 0.28
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "motor",
+      "nome": "Motor (3 pinos)",
+      "papel": "plugue",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "fan_3pin_dc"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": "mancer-cv100-peb-ficha",
+        "status": "verificado",
+        "valor": 0.27
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "argb",
+      "nome": "ARGB (3 pinos)",
+      "papel": "plugue",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "obs-montador-cv100-peb",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-11-29",
+      "descricao": "Ficha oficial do Gabinete Gamer Mancer CV100 Purple Edition (MCR-CV100-PEB) em mancer.com.br, lida em 29/11/2026: 270 (largura) × 370 (altura) × 340 mm (a ficha chama o 340 de 'Comprimento'; usado como profundidade, frente a trás: conferir); placas M-ITX e M-ATX; fans: lateral 2 × 120, traseira 1 × 120, superior 2 × 120, inferior 2 × 120; radiador superior até 240 e traseiro 120; placa de vídeo até 320 mm; cooler até 160 mm; painel com 1 × USB 3.0, 2 × USB 2.0 e áudio HD; vem com 3 fans 120 × 120 × 25 mm Rainbow (ventoinha 0,28 A; LED até 0,27 A). A ficha não diz que é câmara dupla, não informa a fonte (comprimento máximo) nem o conector de power/reset.",
+      "id": "mancer-cv100-peb-ficha",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://mancer.com.br/p/gabinete-gamer-mancer-cv100-purple-edition-mid-tower-lateral-de-vidro-com-3-fans-preto-mcr-cv100-peb/"
+    },
+    {
+      "data_acesso": "2026-11-29",
+      "descricao": "Observação do montador (o usuário), 29/11/2026: gabinete de câmara dupla (a fonte fica atrás da bandeja da placa-mãe); os 3 fans de fábrica ficam 2 na lateral (entrada de ar) e 1 na traseira (saída); motor em header de fan de 3 pinos e LED ARGB de 3 pinos, 5 V.",
+      "id": "obs-montador-cv100-peb",
+      "pagina": null,
+      "tipo": "observacao_usuario",
+      "url": null
+    }
+  ],
+  "tamanho_mm": 120,
+  "tipo": "fan"
+}

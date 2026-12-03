@@ -1,0 +1,138 @@
+{
+  "dimensoes_mm": {
+    "altura": 120,
+    "fonte": "husky-freezy-p12",
+    "largura": 120
+  },
+  "iluminacao": "argb",
+  "marca": "Husky",
+  "modelo": "Freezy fan",
+  "nome": "Fan do Water Cooler Husky Freezy",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "husky-freezy-p15",
+        "texto": "Os fans vão juntos pelo cabo Y do kit num só header CPU_FAN de 4 pinos."
+      },
+      "id": "motor",
+      "nome": "Motor (4 pinos)",
+      "papel": "plugue",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "motor_passagem",
+      "nome": "Cabo Y do kit: saída para o outro fan",
+      "papel": "passagem",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "argb",
+      "nome": "ARGB (3 pinos, 5 V)",
+      "papel": "plugue",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "husky-freezy-p12",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "argb_passagem",
+      "nome": "ARGB passagem (divisor)",
+      "papel": "passagem",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "husky-freezy-p12",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual do usuário Water Cooler Husky Freezy (HWT100 | HWT200 | HWT300; link na página da KaBuM), p. 12-13: o ARGB vai na \"saída 5V RGB\" da placa-mãe; o cabo sai da bomba e segue em cadeia pelos fans com divisores em Y; uma ventoinha no radiador de 120 mm, duas no de 240 mm e três no de 360 mm (logo, fans de 120 mm; o manual não dá a espessura).",
+      "id": "husky-freezy-p12",
+      "pagina": "12-13",
+      "tipo": "manual",
+      "url": "https://drive.google.com/file/d/1mfr6wr5hVzEz9faTlORaHii5dq8OnZjl/view"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Husky Freezy, p. 15: fans ligados por cabo Y (1, 2 ou 3 ramos conforme o tamanho) num só plugue de 4 pinos no header CPU_FAN/BOMBA (4 PINOS).",
+      "id": "husky-freezy-p15",
+      "pagina": "15",
+      "tipo": "manual",
+      "url": "https://drive.google.com/file/d/1mfr6wr5hVzEz9faTlORaHii5dq8OnZjl/view"
+    }
+  ],
+  "tamanho_mm": 120,
+  "tipo": "fan"
+}

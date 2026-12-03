@@ -1,0 +1,361 @@
+{
+  "bios_rules": [
+    {
+      "bios_versoes": [
+        "1.0"
+      ],
+      "caminho_menu": [
+        "Hardware Monitor",
+        "SYS_FAN1"
+      ],
+      "componente": "placa",
+      "configuracao": "Modo",
+      "fonte": "pesq-bios-teste",
+      "id": "bios-001",
+      "motivo": "Bomba de 3 pinos num header de fan (fixture de teste: dado sintético, não é de peça real).",
+      "status": "conferir_no_primeiro_boot",
+      "valor": "PWM"
+    }
+  ],
+  "build": {
+    "data": "2026-11-26",
+    "id": "coleta-1b",
+    "nome": "Teste sintético: coleta assistida (Fase 1b)",
+    "observacoes": "Fixture de teste da Fase 1b. Peças, URLs (example.invalid) e valores são sintéticos e não valem para hardware real."
+  },
+  "chains": [],
+  "components": [
+    {
+      "catalogo": "manual",
+      "firmware": null,
+      "id": "bomba",
+      "marca": "Teste",
+      "modelo": "Bomba sintética",
+      "nome": "Bomba de teste (fixture)",
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "Energia (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "dc",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "fan_3pin_dc"
+        }
+      ],
+      "revisao": null,
+      "tipo": "bomba"
+    },
+    {
+      "catalogo": "manual",
+      "firmware": null,
+      "id": "fan",
+      "marca": "Teste",
+      "modelo": "Fan sintético",
+      "nome": "Fan de teste (fixture)",
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "Motor (4 pinos)",
+          "papel": "plugue",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "pesq-fan-teste",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "tipo": "fan"
+    },
+    {
+      "catalogo": "manual",
+      "firmware": null,
+      "id": "fita",
+      "marca": "Teste",
+      "modelo": "Fita sintética",
+      "nome": "Fita ARGB de teste (fixture)",
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "argb_3pin_5v"
+        }
+      ],
+      "revisao": null,
+      "tipo": "outro"
+    },
+    {
+      "catalogo": "manual",
+      "firmware": {
+        "tipo": "bios",
+        "versao": "desconhecida"
+      },
+      "id": "placa",
+      "marca": "Teste",
+      "modelo": "Placa sintética",
+      "nome": "Placa-mãe de teste (fixture)",
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb1",
+          "nome": "ARGB1",
+          "papel": "header",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb2",
+          "nome": "ARGB2",
+          "papel": "header",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "cpu_fan1",
+          "nome": "CPU_FAN1",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "pesq-placa-teste",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "pump_fan1",
+          "nome": "PUMP_FAN1",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "pesq-placa-teste",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "sys_fan1",
+          "nome": "SYS_FAN1",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "pesq-placa-teste",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "revisao_candidatas": [
+        "A",
+        "B"
+      ],
+      "tipo": "placa_mae"
+    }
+  ],
+  "connections": [
+    {
+      "cabo": "Motor do fan de teste",
+      "destino": {
+        "componente": "placa",
+        "porta": "cpu_fan1"
+      },
+      "id": "lig-001",
+      "nota": "Tipo de conector lido na foto conector_fan_teste.jpg (confiança média): confira com o fan na mão.",
+      "origem": {
+        "componente": "fan",
+        "porta": "motor"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "Energia da bomba de teste",
+      "destino": {
+        "componente": "placa",
+        "porta": "sys_fan1"
+      },
+      "id": "lig-002",
+      "origem": {
+        "componente": "bomba",
+        "porta": "motor"
+      },
+      "status": "pendente"
+    },
+    {
+      "cabo": "Fita ARGB de teste",
+      "destino": {
+        "componente": "placa",
+        "porta": "argb1"
+      },
+      "id": "lig-003",
+      "origem": {
+        "componente": "fita",
+        "porta": "argb"
+      },
+      "status": "pendente"
+    }
+  ],
+  "schema_version": "1.1",
+  "sources": [
+    {
+      "arquivo": "conector_fan_teste.jpg",
+      "confianca": "media",
+      "data_acesso": "2026-11-26",
+      "descricao": "Foto do conector do fan, lida pelo assistente (fixture de teste: dado sintético, não é de peça real)",
+      "id": "foto-conector-teste",
+      "pagina": null,
+      "tipo": "foto_usuario",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Anúncio de loja usado só para achar o nome do modelo (fixture de teste: dado sintético, não é de peça real)",
+      "id": "loja-teste",
+      "pagina": null,
+      "tipo": "referencia_loja",
+      "url": "https://example.invalid/loja/placa-teste"
+    },
+    {
+      "confirmado_em": null,
+      "confirmado_por": null,
+      "data_acesso": "2026-11-26",
+      "descricao": "Capítulo de BIOS do manual da placa de teste, ainda não confirmado (fixture de teste: dado sintético, não é de peça real)",
+      "id": "pesq-bios-teste",
+      "pagina": "40",
+      "tipo": "pesquisa_fabricante",
+      "url": "https://example.invalid/placa-teste/manual.pdf#bios"
+    },
+    {
+      "confirmado_em": "2026-11-26",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-11-26",
+      "descricao": "Ficha do fan de teste (fixture de teste: dado sintético, não é de peça real)",
+      "id": "pesq-fan-teste",
+      "pagina": "3",
+      "tipo": "pesquisa_fabricante",
+      "url": "https://example.invalid/fan-teste/ficha"
+    },
+    {
+      "confirmado_em": "2026-11-26",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-11-26",
+      "descricao": "Manual da placa de teste (fixture de teste: dado sintético, não é de peça real)",
+      "id": "pesq-placa-teste",
+      "pagina": "12",
+      "tipo": "pesquisa_fabricante",
+      "url": "https://example.invalid/placa-teste/manual.pdf"
+    }
+  ]
+}

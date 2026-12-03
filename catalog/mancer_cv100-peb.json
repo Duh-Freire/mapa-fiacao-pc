@@ -1,0 +1,218 @@
+{
+  "arquitetura": "camara_dupla",
+  "arquitetura_fonte": "obs-montador-cv100-peb",
+  "cooler_max_mm": {
+    "fonte": "mancer-cv100-peb-ficha",
+    "valor": 160
+  },
+  "dimensoes_mm": {
+    "altura": 370,
+    "fonte": "mancer-cv100-peb-ficha",
+    "largura": 270,
+    "nota": "a ficha chama 340 mm de 'Comprimento'; usado como profundidade (frente a trás), conferir",
+    "profundidade": 340
+  },
+  "fotos": [
+    {
+      "arquivo": "dados_locais/fotos/mancer_cv100-peb/montado.jpg",
+      "fonte": "mancer-cv100-peb-fotos",
+      "legenda": "Gabinete montado de fábrica (frente e lateral de vidro): os 2 fans da lateral ficam perto da frente, um em cima do outro; o T1 na traseira, em cima.",
+      "sha256": "8f51b639d46f1b24625b2b14494e1ebd832e5469b0cffa5f3e45fadd4ca62dc9",
+      "url": "https://mancer.com.br/wp-content/uploads/2024/10/mcr-cv100-peb165212125.jpg",
+      "vista": "isometrica"
+    },
+    {
+      "arquivo": "dados_locais/fotos/mancer_cv100-peb/lado-vidro.jpg",
+      "fonte": "mancer-cv100-peb-fotos",
+      "legenda": "Pelo lado do vidro, sem a tampa: a bandeja da placa-mãe à esquerda (traseira) e os 2 fans da lateral à direita (frente), presos na parede do fundo. Uma placa micro-ATX passa da bandeja e cobre parte desses fans.",
+      "sha256": "27a287d63ee38b6e0b5133dede9e9934e8a0adf94f246f4b454bd9aa5e48de61",
+      "url": "https://mancer.com.br/wp-content/uploads/2024/10/mcr-cv100-peb165212124.jpg",
+      "vista": "lateral_esquerda"
+    },
+    {
+      "arquivo": "dados_locais/fotos/mancer_cv100-peb/lado-direito.jpg",
+      "fonte": "mancer-cv100-peb-fotos",
+      "legenda": "Pelo lado direito, sem a tampa: os 2 fans da lateral no suporte perto da frente; atrás da bandeja ficam o suporte de SSD e o espaço da fonte.",
+      "sha256": "afb2d6547e46be9aeb83df542156ceb75177889fd5abf9951036e6cbaa4b33ad",
+      "url": "https://mancer.com.br/wp-content/uploads/2024/10/mcr-cv100-peb16521212.jpg",
+      "vista": "lateral_direita"
+    },
+    {
+      "arquivo": "dados_locais/fotos/mancer_cv100-peb/traseira.jpg",
+      "fonte": "mancer-cv100-peb-fotos",
+      "legenda": "Traseira: fan T1 em cima (à direita), as tampas dos slots embaixo e a abertura da fonte na câmara de trás (à esquerda).",
+      "sha256": "80a381191058c8b678154079807bf6307110ce40510d82ac2526aa9b23ad02d4",
+      "url": "https://mancer.com.br/wp-content/uploads/2024/10/mcr-cv100-peb165212121.jpg",
+      "vista": "traseira"
+    }
+  ],
+  "gpu_max_mm": {
+    "fonte": "mancer-cv100-peb-ficha",
+    "valor": 320
+  },
+  "marca": "Mancer",
+  "modelo": "CV100 Purple Edition PEB",
+  "montagens": [
+    {
+      "fonte": "mancer-cv100-peb-ficha",
+      "id": "lateral",
+      "local": "lateral",
+      "posicao": {
+        "fonte": "mancer-cv100-peb-fotos",
+        "frente_mm": 90,
+        "parede": "oposta_ao_vidro",
+        "precisao_mm": 10
+      },
+      "quantidade": 2,
+      "radiador": [],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "mancer-cv100-peb-ficha",
+      "id": "traseira",
+      "local": "traseira",
+      "quantidade": 1,
+      "radiador": [
+        120
+      ],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "mancer-cv100-peb-ficha",
+      "id": "topo",
+      "local": "topo",
+      "quantidade": 2,
+      "radiador": [
+        240
+      ],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "mancer-cv100-peb-ficha",
+      "id": "inferior",
+      "local": "inferior",
+      "quantidade": 2,
+      "radiador": [],
+      "tamanhos_fan": [
+        120
+      ]
+    }
+  ],
+  "nome": "Gabinete Mancer CV100 Purple Edition (MCR-CV100-PEB)",
+  "nome_curto": "CV100",
+  "painel_frontal": {
+    "fonte": "mancer-cv100-peb-ficha",
+    "portas": [
+      "painel_audio",
+      "painel_usb2",
+      "painel_usb3"
+    ]
+  },
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_usb3",
+      "nome": "USB 3.0 (painel)",
+      "papel": "plugue",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_usb2",
+      "nome": "USB 2.0 (painel, 2 portas)",
+      "papel": "plugue",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_audio",
+      "nome": "HD AUDIO",
+      "papel": "plugue",
+      "protocolo": "audio",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "audio_hd"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-11-29",
+      "descricao": "Ficha oficial do Gabinete Gamer Mancer CV100 Purple Edition (MCR-CV100-PEB) em mancer.com.br, lida em 29/11/2026: 270 (largura) × 370 (altura) × 340 mm (a ficha chama o 340 de 'Comprimento'; usado como profundidade, frente a trás: conferir); placas M-ITX e M-ATX; fans: lateral 2 × 120, traseira 1 × 120, superior 2 × 120, inferior 2 × 120; radiador superior até 240 e traseiro 120; placa de vídeo até 320 mm; cooler até 160 mm; painel com 1 × USB 3.0, 2 × USB 2.0 e áudio HD; vem com 3 fans 120 × 120 × 25 mm Rainbow (ventoinha 0,28 A; LED até 0,27 A). A ficha não diz que é câmara dupla, não informa a fonte (comprimento máximo) nem o conector de power/reset.",
+      "id": "mancer-cv100-peb-ficha",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://mancer.com.br/p/gabinete-gamer-mancer-cv100-purple-edition-mid-tower-lateral-de-vidro-com-3-fans-preto-mcr-cv100-peb/"
+    },
+    {
+      "data_acesso": "2026-11-29",
+      "descricao": "Observação do montador (o usuário), 29/11/2026: gabinete de câmara dupla (a fonte fica atrás da bandeja da placa-mãe); os 3 fans de fábrica ficam 2 na lateral (entrada de ar) e 1 na traseira (saída); motor em header de fan de 3 pinos e LED ARGB de 3 pinos, 5 V.",
+      "id": "obs-montador-cv100-peb",
+      "pagina": null,
+      "tipo": "observacao_usuario",
+      "url": null
+    },
+    {
+      "confirmado_em": null,
+      "confirmado_por": null,
+      "data_acesso": "2026-11-30",
+      "descricao": "Fotos oficiais do produto na página da Mancer, vistas no navegador em 30/11/2026 (nada baixado): sem a tampa do vidro, os 2 fans da lateral aparecem de frente, um em cima do outro, no terço da frente, presos na parede oposta ao vidro (atrás da bandeja, que termina antes deles) e soprando para o lado do vidro. Centro da coluna medido na foto a cerca de 90 mm do painel da frente (±10 mm, foto em perspectiva). A ficha técnica não traz essa posição.",
+      "id": "mancer-cv100-peb-fotos",
+      "pagina": null,
+      "tipo": "pesquisa_fabricante",
+      "url": "https://mancer.com.br/p/gabinete-gamer-mancer-cv100-purple-edition-mid-tower-frontal-e-lateral-de-vidro-com-3-fans-rainbow-preto-mcr-cv100-peb/"
+    }
+  ],
+  "tipo": "gabinete"
+}

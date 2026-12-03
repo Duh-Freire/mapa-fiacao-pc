@@ -1,0 +1,1888 @@
+{
+  "aceite": {
+    "data_hora": "2026-12-01T07:28:45-03:00",
+    "itens_confirmados": [
+      "gb-1201-p14",
+      "gb-1201-p15",
+      "gb-1201-p16",
+      "gb-1201-p32",
+      "msi-a650bn-datasheet",
+      "risemode-ggmn-fb-foto"
+    ],
+    "itens_corrigidos": [],
+    "itens_nao_verificados": [
+      "bomba.argb.consumo_a",
+      "bomba.motor.consumo_a",
+      "l1.argb.consumo_a",
+      "l1.motor.consumo_a",
+      "l2.argb.consumo_a",
+      "l2.motor.consumo_a",
+      "mb.cpu_fan.corrente_max_a",
+      "mb.sys_fan1.corrente_max_a",
+      "mb.sys_fan2.corrente_max_a",
+      "r1.argb.consumo_a",
+      "r1.motor.consumo_a",
+      "r2.argb.consumo_a",
+      "r2.motor.consumo_a"
+    ],
+    "papel": "usuario_final",
+    "responsavel": "Montador",
+    "sha256": "7ffe0064602e901840648668cac398552982d380e009b3ea17083b208ace5b0c",
+    "texto_termo": "TERMO DE CONFERÊNCIA DO MAPA DE FIAÇÃO\n\nEu, o responsável identificado neste termo, declaro que:\n1. Conferi os dados deste mapa com as peças que tenho em mãos e com os manuais e páginas citados nas fontes.\n2. Entendo que os itens listados como \"não verificados\" não têm fonte e devem ser conferidos por mim antes de ligar o PC.\n3. Os dados que corrigi estão listados como corrigidos e passam a valer como observação minha.\n4. Entendo que este mapa precisa ser revisado antes de ligar o PC e que ele não substitui os manuais da placa, da fonte e das demais peças.\n5. Sei que, se qualquer dado for alterado depois deste termo, o código de verificação (SHA-256) deixa de bater e o mapa passa a mostrar \"dados alterados após o aceite\"."
+  },
+  "bios_rules": [
+    {
+      "bios_versoes": [
+        "manual Rev. 1201"
+      ],
+      "caminho_menu": [
+        "Smart Fan 5",
+        "SYS_FAN1",
+        "Fan Control Mode"
+      ],
+      "componente": "mb",
+      "configuracao": "Fan Control Mode",
+      "fonte": "gb-1201-p32",
+      "id": "bios-001",
+      "motivo": "Bomba de 3 pinos no SYS_FAN1: o manual recomenda Voltage para fan de 3 pinos.",
+      "status": "conferir_no_primeiro_boot",
+      "valor": "Voltage"
+    }
+  ],
+  "build": {
+    "data": "2026-11-30",
+    "id": "pc-real-b550m-ggmn",
+    "nome": "PC real: B550M AORUS ELITE + Galaxy Glass M Mini + RM-WCB-04-ARGB",
+    "observacoes": "PC desmontado: ligações planejadas (a fazer na montagem). Sem placa de vídeo: o monitor vai na saída de vídeo da placa-mãe (processador com vídeo integrado). SSD NVMe no slot M.2, sem cabo. A placa tem 3 headers de fan: CPU_FAN (2 fans do radiador pelo cabo Y do kit), SYS_FAN1 (bomba) e SYS_FAN2 (2 Magneto encaixados). O conector de power, reset e LEDs do gabinete não está publicado: conferir na peça."
+  },
+  "chains": [
+    {
+      "dispositivos": [
+        "r1",
+        "r2",
+        "bomba"
+      ],
+      "id": "ch-dled1",
+      "saida": {
+        "componente": "mb",
+        "porta": "d_led1"
+      }
+    }
+  ],
+  "components": [
+    {
+      "catalogo": "encontrado",
+      "firmware": null,
+      "id": "bomba",
+      "iluminacao": "argb",
+      "marca": "Rise Mode",
+      "modelo": "Water Cooler Black 240mm ARGB RM-WCB-04-ARGB bomba",
+      "nome": "Bomba Rise Mode (logo ARGB)",
+      "nome_curto": "bomba",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB da logo (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb_passagem",
+          "nome": "ARGB passagem",
+          "papel": "passagem",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "Energia (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "dc",
+          "tensao_v": {
+            "fonte": "risemode-rm-wcb-04-argb",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_3pin_dc"
+        }
+      ],
+      "revisao": null,
+      "tipo": "bomba"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 86,
+        "fonte": "padrao-atx-fonte",
+        "largura": 150,
+        "nota": "padrão ATX, conferir",
+        "profundidade": 140
+      },
+      "firmware": null,
+      "id": "fonte",
+      "marca": "MSI",
+      "modelo": "MAG A650BN",
+      "modular": false,
+      "nome": "Fonte MSI MAG A650BN",
+      "nome_curto": "A650BN",
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "atx24",
+          "nome": "24 pinos",
+          "papel": "plugue",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "atx_24pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "cpu_eps",
+          "nome": "CPU 4+4",
+          "papel": "plugue",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "eps_cpu_8pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "molex1",
+          "nome": "Molex 1",
+          "papel": "header",
+          "protocolo": "dc",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "molex_4pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "molex2",
+          "nome": "Molex 2",
+          "papel": "header",
+          "protocolo": "dc",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "molex_4pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "msi-a650bn-datasheet",
+            "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+          },
+          "id": "pcie1",
+          "nome": "PCIe 6+2 (1)",
+          "papel": "plugue",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "pcie_8pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "msi-a650bn-datasheet",
+            "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+          },
+          "id": "pcie2",
+          "nome": "PCIe 6+2 (2)",
+          "papel": "plugue",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "pcie_8pin"
+        }
+      ],
+      "potencia_w": {
+        "fonte": "msi-a650bn-datasheet",
+        "valor": 650
+      },
+      "revisao": null,
+      "tipo": "fonte"
+    },
+    {
+      "arquitetura": "camara_dupla",
+      "arquitetura_fonte": "risemode-ggmn-fb-foto",
+      "catalogo": "encontrado",
+      "firmware": null,
+      "fotos": [
+        {
+          "arquivo": "dados_locais/fotos/rise-mode_galaxy-glass-m-mini/montado.webp",
+          "fonte": "risemode-ggmn-fb-foto",
+          "legenda": "Foto oficial com fans de exemplo (o gabinete vem sem fans): 2 no topo, 2 na lateral perto da frente, 2 no piso e 1 na traseira.",
+          "sha256": "407299fb7fffc2430d230ec764aa909ece83a2e7ffe4de94571f7382fe1d5622",
+          "url": "https://risemode.com/uploads/1a354c6339c221b6/RM-GA-GGMN-FB.webp",
+          "vista": "isometrica"
+        },
+        {
+          "arquivo": "dados_locais/fotos/rise-mode_galaxy-glass-m-mini/lado-vidro.jpg",
+          "fonte": "kabum-ggmn-fb",
+          "legenda": "Pelo lado do vidro: a bandeja da placa-mãe ao centro, os 2 fans da lateral à direita (frente), fans no topo e no piso (galeria da loja).",
+          "sha256": "f298cf2fa2376640514046b563a9a8ea605e109ab41b81b0e0901aac37b738df",
+          "url": "https://images.kabum.com.br/produtos/fotos/485726/gabinete-gamer-rise-mode-galaxy-glass-m-mini-m-atx-lateral-e-frontal-em-vidro-temperado-preto-rm-ga-ggmn-fb_1752856897_gg.jpg",
+          "vista": "lateral_esquerda"
+        },
+        {
+          "arquivo": "dados_locais/fotos/rise-mode_galaxy-glass-m-mini/lado-direito.jpg",
+          "fonte": "kabum-ggmn-fb",
+          "legenda": "Lateral direita de chapa, com grades de ventilação na câmara de trás, onde fica a fonte (galeria da loja).",
+          "sha256": "9f6e82c4658dfdc4671044ef584571504ede5f11413bcd3e958f55e4d4189765",
+          "url": "https://images.kabum.com.br/produtos/fotos/485726/gabinete-gamer-rise-mode-galaxy-glass-m-mini-m-atx-lateral-e-frontal-em-vidro-temperado-preto-rm-ga-ggmn-fb_1752856898_gg.jpg",
+          "vista": "lateral_direita"
+        }
+      ],
+      "id": "gab",
+      "marca": "Rise Mode",
+      "modelo": "Galaxy Glass M Mini Black RM-GA-GGMN-FB",
+      "montagens": [
+        {
+          "fonte": "risemode-ggmn-fb-foto",
+          "id": "topo",
+          "local": "topo",
+          "quantidade": 2,
+          "radiador": [],
+          "tamanhos_fan": [
+            120
+          ]
+        },
+        {
+          "fonte": "risemode-ggmn-fb-foto",
+          "id": "lateral",
+          "local": "lateral",
+          "posicao": {
+            "fonte": "risemode-ggmn-fb-foto",
+            "parede": "oposta_ao_vidro"
+          },
+          "quantidade": 2,
+          "radiador": [],
+          "tamanhos_fan": [
+            120
+          ]
+        },
+        {
+          "fonte": "risemode-ggmn-fb-foto",
+          "id": "inferior",
+          "local": "inferior",
+          "quantidade": 2,
+          "radiador": [],
+          "tamanhos_fan": [
+            120
+          ]
+        },
+        {
+          "fonte": "risemode-ggmn-fb-foto",
+          "id": "traseira",
+          "local": "traseira",
+          "quantidade": 1,
+          "radiador": [],
+          "tamanhos_fan": [
+            120
+          ]
+        }
+      ],
+      "nome": "Gabinete Rise Mode Galaxy Glass M Mini Black (RM-GA-GGMN-FB)",
+      "nome_curto": "Galaxy Glass",
+      "painel_frontal": {
+        "fonte": "risemode-ggmn-fb",
+        "portas": [
+          "painel_audio",
+          "painel_usb2",
+          "painel_usb3"
+        ]
+      },
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "painel_audio",
+          "nome": "HD AUDIO",
+          "papel": "plugue",
+          "protocolo": "audio",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "audio_hd"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "painel_usb2",
+          "nome": "USB 2.0 (painel, 2 portas)",
+          "papel": "plugue",
+          "protocolo": "usb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "usb2_9pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "painel_usb3",
+          "nome": "USB 3.0 (painel)",
+          "papel": "plugue",
+          "protocolo": "usb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "usb3_19pin"
+        }
+      ],
+      "revisao": null,
+      "tipo": "gabinete"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 120,
+        "fonte": "risemode-magneto-pro-black",
+        "largura": 120,
+        "profundidade": 25
+      },
+      "firmware": null,
+      "id": "l1",
+      "iluminacao": "argb",
+      "marca": "Rise Mode",
+      "modelo": "Magneto Pro Black ARGB RM-MAPRO-ARGB-B fan",
+      "nome": "Fan L1 (lateral, com o cabo A)",
+      "nome_curto": "L1",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB do cabo A (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb_passagem",
+          "nome": "Encaixe lateral (ARGB para o fan seguinte)",
+          "papel": "passagem",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "PWM do cabo A (4 pinos)",
+          "papel": "plugue",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor_passagem",
+          "nome": "Encaixe lateral (PWM para o fan seguinte)",
+          "papel": "passagem",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "tamanho_mm": 120,
+      "tipo": "fan"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 120,
+        "fonte": "risemode-magneto-pro-black",
+        "largura": 120,
+        "profundidade": 25
+      },
+      "firmware": null,
+      "id": "l2",
+      "iluminacao": "argb",
+      "marca": "Rise Mode",
+      "modelo": "Magneto Pro Black ARGB RM-MAPRO-ARGB-B fan",
+      "nome": "Fan L2 (lateral, encaixado no L1)",
+      "nome_curto": "L2",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB do cabo A (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb_passagem",
+          "nome": "Encaixe lateral (ARGB para o fan seguinte)",
+          "papel": "passagem",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "PWM do cabo A (4 pinos)",
+          "papel": "plugue",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor_passagem",
+          "nome": "Encaixe lateral (PWM para o fan seguinte)",
+          "papel": "passagem",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "tamanho_mm": 120,
+      "tipo": "fan"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 244,
+        "fonte": "gb-1201-p9",
+        "largura": 244,
+        "nota": "Micro ATX 24,4 cm × 24,4 cm"
+      },
+      "firmware": {
+        "tipo": "bios",
+        "versao": "desconhecida"
+      },
+      "form_factor": "mATX",
+      "id": "mb",
+      "ilustracao": {
+        "arquivo": "catalog/arte/gigabyte_b550m-aorus-elite.svg",
+        "contorno": [
+          87.3,
+          132.0,
+          496.8,
+          541.1
+        ],
+        "fonte": "gb-1201-p4",
+        "sha256": "f3566caa875aec790bd9cbf38ad21236aec9a0c25c6910789f8bf000f950e9a9"
+      },
+      "marca": "Gigabyte",
+      "modelo": "B550M AORUS ELITE",
+      "nome": "Placa-mãe Gigabyte B550M AORUS ELITE",
+      "nome_curto": "placa-mãe",
+      "pontos_ref": {
+        "socket_cpu": {
+          "referencia": "centro do socket do processador no desenho do manual, p. 4",
+          "x": 115.4,
+          "y": 77.5
+        }
+      },
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf) em 28/11/2026",
+            "x": 234.1,
+            "y": 75.8
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "gb-1201-p14",
+            "texto": "Encaixa de um jeito só; empurre até a trava estalar."
+          },
+          "id": "atx",
+          "nome": "ATX",
+          "obrigatorio_ocupado": true,
+          "papel": "header",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "atx_24pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa)",
+            "x": 50.3,
+            "y": 10.5
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "gb-1201-p14",
+            "texto": "Junte as duas metades 4+4. Sem esse cabo o PC não liga."
+          },
+          "id": "atx_12v",
+          "nome": "ATX_12V",
+          "obrigatorio_ocupado": true,
+          "papel": "header",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "eps_cpu_8pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa)",
+            "x": 152.4,
+            "y": 11.9
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "cpu_fan",
+          "nome": "CPU_FAN",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa)",
+            "x": 66.4,
+            "y": 236.7
+          },
+          "corrente_max_a": {
+            "fonte": "gb-1201-p15",
+            "status": "verificado",
+            "valor": 5
+          },
+          "guia": {
+            "fonte": "gb-1201-p15",
+            "texto": "Seta do plugue no pino 1 (5 V). Até 1000 LEDs."
+          },
+          "id": "d_led1",
+          "nome": "D_LED1",
+          "papel": "header",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "gb-1201-p15",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa)",
+            "x": 237.3,
+            "y": 40.2
+          },
+          "corrente_max_a": {
+            "fonte": "gb-1201-p15",
+            "status": "verificado",
+            "valor": 5
+          },
+          "guia": {
+            "fonte": "gb-1201-p15",
+            "texto": "Seta do plugue no pino 1 (5 V). Até 1000 LEDs."
+          },
+          "id": "d_led2",
+          "nome": "D_LED2",
+          "papel": "header",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "gb-1201-p15",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa)",
+            "x": 22.8,
+            "y": 236.1
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "gb-1201-p17",
+            "texto": "Conector \"HD AUDIO\"; a posição 8 não tem pino e serve de guia."
+          },
+          "id": "f_audio",
+          "nome": "F_AUDIO",
+          "papel": "header",
+          "protocolo": "audio",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "audio_hd"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa)",
+            "x": 178.8,
+            "y": 237.9
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "gb-1201-p18",
+            "texto": "Power, reset e LEDs do gabinete. Os fios têm + e −: siga o desenho do manual."
+          },
+          "id": "f_panel",
+          "nome": "F_PANEL",
+          "papel": "header",
+          "protocolo": "contato",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "f_panel"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf) em 28/11/2026",
+            "x": 150.4,
+            "y": 237.2
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "gb-1201-p18",
+            "texto": "Cabo grosso de 19 pinos; a posição 20 não tem pino e serve de guia."
+          },
+          "id": "f_u32",
+          "nome": "F_U32",
+          "papel": "header",
+          "protocolo": "usb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "usb3_19pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa)",
+            "x": 120.0,
+            "y": 235.8
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "gb-1201-p19",
+            "texto": "As 2 portas USB 2.0 do painel num conector só; a posição 9 não tem pino e serve de guia."
+          },
+          "id": "f_usb1",
+          "nome": "F_USB1",
+          "papel": "header",
+          "protocolo": "usb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "usb2_9pin"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa)",
+            "x": 50.8,
+            "y": 236.6
+          },
+          "corrente_max_a": {
+            "fonte": "gb-1201-p16",
+            "status": "verificado",
+            "valor": 2
+          },
+          "id": "led_c1",
+          "nome": "LED_C1",
+          "papel": "header",
+          "protocolo": "rgb_12v",
+          "tensao_v": {
+            "fonte": "gb-1201-p16",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "rgb_4pin_12v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa)",
+            "x": 230.7,
+            "y": 40.2
+          },
+          "corrente_max_a": {
+            "fonte": "gb-1201-p16",
+            "status": "verificado",
+            "valor": 2
+          },
+          "id": "led_c2",
+          "nome": "LED_C2",
+          "papel": "header",
+          "protocolo": "rgb_12v",
+          "tensao_v": {
+            "fonte": "gb-1201-p16",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "rgb_4pin_12v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa)",
+            "x": 59.3,
+            "y": 141.6
+          },
+          "corrente_max_a": {
+            "fonte": "gb-1201-p15",
+            "status": "verificado",
+            "valor": 2
+          },
+          "id": "led_cpu",
+          "nome": "LED_CPU",
+          "papel": "header",
+          "protocolo": "rgb_12v",
+          "tensao_v": {
+            "fonte": "gb-1201-p15",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "rgb_4pin_12v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa)",
+            "x": 88.6,
+            "y": 180.4
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "gb-1201-p4",
+            "texto": "Slot de cima, o mais perto do processador."
+          },
+          "id": "pciex16",
+          "nome": "PCIEX16",
+          "papel": "header",
+          "protocolo": "nenhum",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "pcie_slot_x16"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa)",
+            "x": 43.4,
+            "y": 140.9
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "sys_fan1",
+          "nome": "SYS_FAN1",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa)",
+            "x": 199.8,
+            "y": 237.9
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "sys_fan2",
+          "nome": "SYS_FAN2",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "revisao_candidatas": [
+        "1.0",
+        "1.1",
+        "1.2"
+      ],
+      "tipo": "placa_mae"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 120,
+        "fonte": "risemode-rm-wcb-04-argb",
+        "largura": 120,
+        "profundidade": 25
+      },
+      "firmware": null,
+      "id": "r1",
+      "iluminacao": "argb",
+      "marca": "Rise Mode",
+      "modelo": "Water Cooler Black 240mm ARGB RM-WCB-04-ARGB fan",
+      "nome": "Fan R1 do radiador",
+      "nome_curto": "R1",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb_passagem",
+          "nome": "ARGB passagem",
+          "papel": "passagem",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "Motor (4 pinos)",
+          "papel": "plugue",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor_passagem",
+          "nome": "Cabo Y do kit (acessório H): saída para o outro fan",
+          "papel": "passagem",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "tamanho_mm": 120,
+      "tipo": "fan"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 120,
+        "fonte": "risemode-rm-wcb-04-argb",
+        "largura": 120,
+        "profundidade": 25
+      },
+      "firmware": null,
+      "id": "r2",
+      "iluminacao": "argb",
+      "marca": "Rise Mode",
+      "modelo": "Water Cooler Black 240mm ARGB RM-WCB-04-ARGB fan",
+      "nome": "Fan R2 do radiador",
+      "nome_curto": "R2",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb_passagem",
+          "nome": "ARGB passagem",
+          "papel": "passagem",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "Motor (4 pinos)",
+          "papel": "plugue",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor_passagem",
+          "nome": "Cabo Y do kit (acessório H): saída para o outro fan",
+          "papel": "passagem",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "tamanho_mm": 120,
+      "tipo": "fan"
+    },
+    {
+      "catalogo": "encontrado",
+      "firmware": null,
+      "id": "radiador",
+      "marca": "Rise Mode",
+      "modelo": "Water Cooler Black 240mm ARGB RM-WCB-04-ARGB radiador",
+      "nome": "Radiador do Water Cooler Black 240mm ARGB (RM-WCB-04-ARGB, medida não informada)",
+      "nome_curto": "radiador",
+      "portas": [],
+      "revisao": null,
+      "tipo": "radiador"
+    }
+  ],
+  "connections": [
+    {
+      "cabo": "Fans do radiador pelo cabo Y do kit (4 pinos)",
+      "destino": {
+        "componente": "mb",
+        "porta": "cpu_fan"
+      },
+      "id": "lig-001",
+      "nota": "Como no manual do water cooler: os 2 fans juntos no CPU_FAN. Precisa ter fan aqui, senão o BIOS acusa falha de ventoinha.",
+      "origem": {
+        "componente": "r1",
+        "porta": "motor"
+      },
+      "status": "planejada"
+    },
+    {
+      "cabo": "Fan R2 no outro ramo do cabo Y",
+      "destino": {
+        "componente": "r1",
+        "porta": "motor_passagem"
+      },
+      "id": "lig-002",
+      "origem": {
+        "componente": "r2",
+        "porta": "motor"
+      },
+      "status": "planejada"
+    },
+    {
+      "cabo": "Energia da bomba (3 pinos)",
+      "destino": {
+        "componente": "mb",
+        "porta": "sys_fan1"
+      },
+      "id": "lig-003",
+      "nota": "Bomba de 3 pinos: no BIOS, SYS_FAN1 em modo Voltage.",
+      "origem": {
+        "componente": "bomba",
+        "porta": "motor"
+      },
+      "status": "planejada"
+    },
+    {
+      "cabo": "ARGB do water cooler (3 pinos, 5 V)",
+      "destino": {
+        "componente": "mb",
+        "porta": "d_led1"
+      },
+      "id": "lig-004",
+      "nota": "D_LED é 5 V. Nunca use LED_C nem LED_CPU (12 V): queima os LEDs.",
+      "origem": {
+        "componente": "r1",
+        "porta": "argb"
+      },
+      "status": "planejada"
+    },
+    {
+      "cabo": "ARGB do fan R2",
+      "destino": {
+        "componente": "r1",
+        "porta": "argb_passagem"
+      },
+      "id": "lig-005",
+      "nota": "Encaixado na passagem do R1.",
+      "origem": {
+        "componente": "r2",
+        "porta": "argb"
+      },
+      "status": "planejada"
+    },
+    {
+      "cabo": "ARGB da logo da bomba",
+      "destino": {
+        "componente": "r2",
+        "porta": "argb_passagem"
+      },
+      "id": "lig-006",
+      "nota": "Encaixado na passagem do R2.",
+      "origem": {
+        "componente": "bomba",
+        "porta": "argb"
+      },
+      "status": "planejada"
+    },
+    {
+      "cabo": "PWM do cabo A do Magneto Pro (4 pinos)",
+      "destino": {
+        "componente": "mb",
+        "porta": "sys_fan2"
+      },
+      "id": "lig-007",
+      "nota": "O cabo A sai do encaixe lateral do L1. O manual permite até 4 fans por cabo.",
+      "origem": {
+        "componente": "l1",
+        "porta": "motor"
+      },
+      "status": "planejada"
+    },
+    {
+      "cabo": "L2 encaixado no L1 (PWM)",
+      "destino": {
+        "componente": "l1",
+        "porta": "motor_passagem"
+      },
+      "id": "lig-008",
+      "nota": "Encaixe lateral: sem cabo.",
+      "origem": {
+        "componente": "l2",
+        "porta": "motor"
+      },
+      "status": "planejada"
+    },
+    {
+      "cabo": "ARGB do cabo A do Magneto Pro (3 pinos, 5 V)",
+      "destino": {
+        "componente": "mb",
+        "porta": "d_led2"
+      },
+      "id": "lig-009",
+      "nota": "D_LED2 é 5 V. Nunca use LED_C nem LED_CPU (12 V).",
+      "origem": {
+        "componente": "l1",
+        "porta": "argb"
+      },
+      "status": "planejada"
+    },
+    {
+      "cabo": "L2 encaixado no L1 (ARGB)",
+      "destino": {
+        "componente": "l1",
+        "porta": "argb_passagem"
+      },
+      "id": "lig-010",
+      "nota": "Encaixe lateral: sem cabo.",
+      "origem": {
+        "componente": "l2",
+        "porta": "argb"
+      },
+      "status": "planejada"
+    },
+    {
+      "cabo": "24 pinos",
+      "destino": {
+        "componente": "mb",
+        "porta": "atx"
+      },
+      "id": "lig-011",
+      "origem": {
+        "componente": "fonte",
+        "porta": "atx24"
+      },
+      "status": "planejada"
+    },
+    {
+      "cabo": "CPU 4+4 pinos (as duas metades juntas)",
+      "destino": {
+        "componente": "mb",
+        "porta": "atx_12v"
+      },
+      "id": "lig-012",
+      "origem": {
+        "componente": "fonte",
+        "porta": "cpu_eps"
+      },
+      "status": "planejada"
+    },
+    {
+      "cabo": "USB 3.0 (19 pinos)",
+      "destino": {
+        "componente": "mb",
+        "porta": "f_u32"
+      },
+      "id": "lig-013",
+      "origem": {
+        "componente": "gab",
+        "porta": "painel_usb3"
+      },
+      "status": "planejada"
+    },
+    {
+      "cabo": "USB 2.0 (2 portas, 9 pinos)",
+      "destino": {
+        "componente": "mb",
+        "porta": "f_usb1"
+      },
+      "id": "lig-014",
+      "origem": {
+        "componente": "gab",
+        "porta": "painel_usb2"
+      },
+      "status": "planejada"
+    },
+    {
+      "cabo": "HD AUDIO",
+      "destino": {
+        "componente": "mb",
+        "porta": "f_audio"
+      },
+      "id": "lig-015",
+      "origem": {
+        "componente": "gab",
+        "porta": "painel_audio"
+      },
+      "status": "planejada"
+    }
+  ],
+  "montagem": {
+    "fans": [
+      {
+        "componente": "l1",
+        "id": "fl1",
+        "montagem": "lateral",
+        "rotulo": "L1",
+        "sentido": "entrada"
+      },
+      {
+        "componente": "l2",
+        "id": "fl2",
+        "montagem": "lateral",
+        "rotulo": "L2",
+        "sentido": "entrada"
+      },
+      {
+        "componente": "r1",
+        "id": "fr1",
+        "montagem": "topo",
+        "no_radiador": true,
+        "rotulo": "R1",
+        "sentido": "saida"
+      },
+      {
+        "componente": "r2",
+        "id": "fr2",
+        "montagem": "topo",
+        "no_radiador": true,
+        "rotulo": "R2",
+        "sentido": "saida"
+      }
+    ],
+    "radiador": {
+      "aprovado_em": "2026-11-30",
+      "aprovado_por": "Montador",
+      "componente": "radiador",
+      "montagem": "topo",
+      "opcoes_avaliadas": [
+        {
+          "fonte": "risemode-ggmn-fb-foto",
+          "montagem": "topo",
+          "nota_fonte": "Foto oficial conferida pelo montador em 30/11/2026.",
+          "pontos": [
+            "R1 e R2 no topo jogam o ar quente para fora.",
+            "Os 2 Magneto Pro da lateral puxam ar frio; a traseira fica sem fan.",
+            "Antes de fixar, confira na peça: furação de 240 mm no topo e folga entre o radiador com os fans e a memória e os dissipadores da placa."
+          ],
+          "resumo": "Escolha do montador. A página da Rise Mode não diz que tamanho de radiador cabe em cada posição; a foto oficial mostra 2 vagas de 120 mm lado a lado no topo.",
+          "situacao": "nao_consta_na_ficha",
+          "titulo": "A. Radiador no topo"
+        }
+      ]
+    }
+  },
+  "schema_version": "1.2",
+  "sources": [
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Padrão de mercado do ARGB de 3 pinos (5 V, dados, terra; 'VDG'). Citado como padrão; sem URL nem página (nenhum manual aberto na Fase 1).",
+      "id": "argb-3pin-5v",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "confirmado_em": "2026-11-26",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-11-26",
+      "descricao": "Manual B550M AORUS ELITE Rev. 1201: CPU_FAN/SYS_FAN1/SYS_FAN2, todos de 4 pinos; sem limite de corrente.",
+      "id": "gb-1201-p14",
+      "pagina": "14",
+      "tipo": "pesquisa_fabricante",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b550m-aorus-elite_e_1201.pdf"
+    },
+    {
+      "confirmado_em": "2026-11-26",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-11-26",
+      "descricao": "Manual Rev. 1201: D_LED1/D_LED2 ARGB 5 V, até 5 A e 1000 LEDs; LED_CPU RGB 12 V, até 2 A.",
+      "id": "gb-1201-p15",
+      "pagina": "15",
+      "tipo": "pesquisa_fabricante",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b550m-aorus-elite_e_1201.pdf"
+    },
+    {
+      "confirmado_em": "2026-11-26",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-11-26",
+      "descricao": "Manual Rev. 1201: LED_C1/LED_C2 RGB 12 V (12V/G/R/B), até 2 A.",
+      "id": "gb-1201-p16",
+      "pagina": "16",
+      "tipo": "pesquisa_fabricante",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b550m-aorus-elite_e_1201.pdf"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Manual Rev. 1201, p. 17: conector de áudio do painel frontal (HD AUDIO).",
+      "id": "gb-1201-p17",
+      "pagina": "17",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b550m-aorus-elite_e_1201.pdf"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Manual Rev. 1201, p. 18: F_PANEL e USB 3.0 do painel frontal.",
+      "id": "gb-1201-p18",
+      "pagina": "18",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b550m-aorus-elite_e_1201.pdf"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Manual Rev. 1201, p. 19: USB 2.0 do painel frontal.",
+      "id": "gb-1201-p19",
+      "pagina": "19",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b550m-aorus-elite_e_1201.pdf"
+    },
+    {
+      "confirmado_em": "2026-11-26",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-11-26",
+      "descricao": "Manual Rev. 1201: Smart Fan 5 > Fan Control Mode; Voltage recomendado para fan de 3 pinos.",
+      "id": "gb-1201-p32",
+      "pagina": "32",
+      "tipo": "pesquisa_fabricante",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b550m-aorus-elite_e_1201.pdf"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Manual Rev. 1201, p. 4: vista superior da placa (desenho vetorial usado na ilustração e nas coordenadas).",
+      "id": "gb-1201-p4",
+      "pagina": "4",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b550m-aorus-elite_e_1201.pdf"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Manual Rev. 1201, p. 9: placa Micro ATX de 24,4 cm × 24,4 cm.",
+      "id": "gb-1201-p9",
+      "pagina": "9",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b550m-aorus-elite_e_1201.pdf"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-11-30",
+      "descricao": "Anúncio da KaBuM! (loja), lido em 30/11/2026: 348 × 280 × 377 mm, placa de vídeo até 330 mm e air cooler até 157 mm; outro anúncio da mesma loja (produto 688003) diz 360 × 275 × 358 mm, 340 mm e 155 mm, e lista radiador de 240 mm no topo, no piso e na lateral. Loja e números que se contradizem: não valem como medida. Fotos da galeria usadas só para reconhecer as vistas (lateral pelo vidro e lateral direita).",
+      "id": "kabum-ggmn-fb",
+      "pagina": null,
+      "tipo": "referencia_loja",
+      "url": "https://www.kabum.com.br/produto/485726/gabinete-gamer-rise-mode-galaxy-glass-m-mini-m-atx-lateral-e-frontal-em-vidro-temperado-sem-fans-preto-rm-ga-ggmn-fb"
+    },
+    {
+      "confirmado_em": "2026-11-26",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-11-26",
+      "descricao": "Datasheet MSI MAG A650BN: não modular; 5 SATA, 2 Molex (periférico 4 pinos); +12 V 54 A; +5 V 20 A. Sem limite por conector.",
+      "id": "msi-a650bn-datasheet",
+      "pagina": "1",
+      "tipo": "pesquisa_fabricante",
+      "url": "https://storage-asset.msi.com/datasheet/power-supply/global/MAG-A650BN.pdf"
+    },
+    {
+      "data_acesso": "2026-11-27",
+      "descricao": "Medida padrão de fonte ATX: 150 × 86 × 140 mm. Padrão de mercado: conferir a medida da peça (a profundidade da A650BN não foi lida no datasheet).",
+      "id": "padrao-atx-fonte",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-11-30",
+      "descricao": "Página oficial do Gabinete Galaxy Glass M Mini Black (RM-GA-GGMN-FB), lida em 30/11/2026: placas M-ATX e ITX; suporte para 7 fans (não inclusos); painel frontal com 2 × USB 2.0, 1 × USB 3.0 e áudio HD (entrada e saída); 4 slots de expansão; baias 1 × 3,5\" e 2 × 2,5\"; fonte ATX (não inclusa). A página não traz as medidas do gabinete, as vagas por posição, o suporte a radiador, a posição da fonte nem o conector de power/reset, e o site não tem manual deste gabinete.",
+      "id": "risemode-ggmn-fb",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://risemode.com/p/gabinete-galaxy-glass-m-mini-black"
+    },
+    {
+      "confirmado_em": "2026-11-30",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-11-30",
+      "descricao": "Foto oficial do produto (a única da página), lida em 30/11/2026 e conferida pelo montador: 2 vagas de fan de 120 mm no topo, 2 na lateral (coluna no terço da frente, na parede oposta ao vidro, atrás da bandeja), 2 no piso e 1 na traseira, somando os 7 da ficha; piso com fans e sem cobertura de fonte: a fonte fica atrás da bandeja (câmara dupla). A foto não mostra o tamanho de radiador aceito em cada posição.",
+      "id": "risemode-ggmn-fb-foto",
+      "pagina": null,
+      "tipo": "pesquisa_fabricante",
+      "url": "https://risemode.com/uploads/1a354c6339c221b6/RM-GA-GGMN-FB.webp"
+    },
+    {
+      "data_acesso": "2026-11-30",
+      "descricao": "Página oficial do Kit Fan Magneto Pro Black ARGB (RM-MAPRO-ARGB-B), lida em 30/11/2026: 3 fans de 120 × 120 × 25 mm; conexão do fan 4 pinos PWM; LED '5v motherboard', com controle; fans que se encaixam um no outro ('Uni Fan', um cabo só para PWM e ARGB); 800–2000 RPM. Não informa corrente nem potência.",
+      "id": "risemode-magneto-pro-black",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://risemode.com/p/kit-fan-magneto-pro-black-argb"
+    },
+    {
+      "data_acesso": "2026-11-30",
+      "descricao": "Manual do Kit Fan Magneto Pro: o cabo A (1 no kit) sai do encaixe lateral do fan e se divide em PWM de 4 pinos (header de fan) e ARGB de 3 pinos 5 V (header ARGB); a controladora B (opcional) é alimentada pelo SATA da fonte. Aviso: 1 conector ou 1 controladora liga no máximo 4 fans. Não informa corrente.",
+      "id": "risemode-magneto-pro-manual",
+      "pagina": "1-3",
+      "tipo": "manual",
+      "url": "https://risemode.com/uploads/92bbbe6fa68a5c7e/Manual-Magneto-Pro.pdf"
+    },
+    {
+      "data_acesso": "2026-11-30",
+      "descricao": "Página oficial do Water Cooler Black 240mm ARGB (RM-WCB-04-ARGB), lida em 30/11/2026: tensão 12 V; fan 4 pinos (CPU_FAN); LED 3 pinos (5V-D-0-G), '5v motherboard'; bomba 3 pinos (AIO_PUMP); 2 fans de 120 × 120 × 25 mm. Não informa corrente.",
+      "id": "risemode-rm-wcb-04-argb",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://risemode.com/p/water-cooler-black-240mm-argb"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "dimensoes_mm": {
+    "altura": 120,
+    "fonte": "risemode-rm-wcb-04-argb",
+    "largura": 120,
+    "profundidade": 25
+  },
+  "iluminacao": "argb",
+  "marca": "Rise Mode",
+  "modelo": "Water Cooler Black 240mm ARGB RM-WCB-04-ARGB fan",
+  "nome": "Fan do Water Cooler Black 240mm ARGB (RM-WCB-04-ARGB)",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "motor",
+      "nome": "Motor (4 pinos)",
+      "papel": "plugue",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "argb",
+      "nome": "ARGB (3 pinos)",
+      "papel": "plugue",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "argb-3pin-5v",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "argb_passagem",
+      "nome": "ARGB passagem",
+      "papel": "passagem",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "argb-3pin-5v",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "motor_passagem",
+      "nome": "Cabo Y do kit (acessório H): saída para o outro fan",
+      "papel": "passagem",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "fan_4pin_pwm"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Padrão de mercado do ARGB de 3 pinos (5 V, dados, terra; 'VDG'). Citado como padrão; sem URL nem página (nenhum manual aberto na Fase 1).",
+      "id": "argb-3pin-5v",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-11-30",
+      "descricao": "Página oficial do Water Cooler Black 240mm ARGB (RM-WCB-04-ARGB), lida em 30/11/2026: tensão 12 V; fan 4 pinos (CPU_FAN); LED 3 pinos (5V-D-0-G), '5v motherboard'; bomba 3 pinos (AIO_PUMP); 2 fans de 120 × 120 × 25 mm. Não informa corrente.",
+      "id": "risemode-rm-wcb-04-argb",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://risemode.com/p/water-cooler-black-240mm-argb"
+    }
+  ],
+  "tamanho_mm": 120,
+  "tipo": "fan"
+}

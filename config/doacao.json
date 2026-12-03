@@ -1,0 +1,8 @@
+{
+  "_leia": "Canais de doação. Pix: só chave aleatória (nunca CPF, e-mail ou telefone). pix_nome_no_qr e pix_cidade_no_qr são só rótulos do QR Code (o app do banco mostra o nome cadastrado da chave antes de confirmar). github_sponsors: nome de usuário, depois de o GitHub aprovar o perfil. repo_github: DONO/NOME do repositório publicado (faz o botão Sponsor levar ao Pix). Depois de mudar: python tools/preparar_doacao.py",
+  "pix_chave_aleatoria": "f71668dc-17bb-43cd-b728-947b10d94a25",
+  "pix_nome_no_qr": "MAPA FIACAO PC",
+  "pix_cidade_no_qr": "BRASIL",
+  "github_sponsors": "",
+  "repo_github": "Duh-Freire/mapa-fiacao-pc"
+}

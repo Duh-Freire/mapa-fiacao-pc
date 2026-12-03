@@ -1,0 +1,478 @@
+{
+  "dimensoes_mm": {
+    "altura": 244,
+    "fonte": "asus-e16798-pviii",
+    "largura": 244,
+    "nota": "mATX 24,4 cm × 24,4 cm"
+  },
+  "form_factor": "mATX",
+  "ilustracao": {
+    "arquivo": "catalog/arte/asus_tuf-gaming-a520m-plus.svg",
+    "contorno": [
+      130.8,
+      278.8,
+      316.8,
+      465.4
+    ],
+    "fonte": "asus-e16798-p1-1",
+    "sha256": "78d20b76f3b844ace8d5b37bc4ad03ebd45632b83da580de76fa39d7c3c884d5"
+  },
+  "marca": "ASUS",
+  "modelo": "TUF GAMING A520M-PLUS",
+  "nome": "Placa-mãe ASUS TUF GAMING A520M-PLUS",
+  "pontos_ref": {
+    "socket_cpu": {
+      "referencia": "centro do processador (quadrado interno do socket AM4) no desenho do manual, p. 1-1",
+      "x": 127.1,
+      "y": 93.3
+    }
+  },
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 01/12/2026",
+        "x": 232.46,
+        "y": 97.06
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asus-e16798-p1-2",
+        "texto": "Encaixa de um jeito só; empurre até o plugue entrar por inteiro."
+      },
+      "id": "eatxpwr",
+      "nome": "EATXPWR",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx_24pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 01/12/2026",
+        "x": 50.47,
+        "y": 7.93
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asus-e16798-p1-2",
+        "texto": "Ligue o plugue de 8 pinos do processador (as duas metades do 4+4 juntas)."
+      },
+      "id": "eatx12v",
+      "nome": "EATX12V",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "eps_cpu_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 01/12/2026",
+        "x": 173.62,
+        "y": 26.06
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asus-e16798-p1-2",
+        "texto": "Fan de 4 pinos. O manual não publica a corrente máxima deste header: confira o consumo do fan."
+      },
+      "id": "cpu_fan",
+      "nome": "CPU_FAN",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 01/12/2026",
+        "x": 65.23,
+        "y": 143.15
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asus-e16798-p1-2",
+        "texto": "Fan de 4 pinos. O manual não publica a corrente máxima deste header: confira o consumo do fan."
+      },
+      "id": "cha_fan1",
+      "nome": "CHA_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 01/12/2026",
+        "x": 173.62,
+        "y": 17.31
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asus-e16798-p1-2",
+        "texto": "Fan de 4 pinos. O manual não publica a corrente máxima deste header: confira o consumo do fan."
+      },
+      "id": "cha_fan2",
+      "nome": "CHA_FAN2",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 01/12/2026",
+        "x": 178.45,
+        "y": 4.3
+      },
+      "corrente_max_a": {
+        "fonte": "asus-e16798-p1-3",
+        "status": "verificado",
+        "valor": 3
+      },
+      "guia": {
+        "fonte": "asus-e16798-p1-3",
+        "texto": "Fita 12V/G/R/B (não endereçável), até 3 m. Não há header ARGB de 5 V nesta placa."
+      },
+      "id": "rgb_header",
+      "nome": "RGB_HEADER",
+      "papel": "header",
+      "protocolo": "rgb_12v",
+      "tensao_v": {
+        "fonte": "asus-e16798-p1-3",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "rgb_4pin_12v"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 01/12/2026",
+        "x": 46.6,
+        "y": 239.31
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asus-e16798-p1-4",
+        "texto": "Cabo \"HD AUDIO\" do painel frontal."
+      },
+      "id": "aafp",
+      "nome": "AAFP",
+      "papel": "header",
+      "protocolo": "audio",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "audio_hd"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 01/12/2026",
+        "x": 146.33,
+        "y": 238.17
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asus-e16798-p1-4",
+        "texto": "Power, reset e LEDs do gabinete (System Panel 20-5 pinos). Os fios de LED têm + e −: siga o desenho do manual."
+      },
+      "id": "panel",
+      "nome": "PANEL",
+      "papel": "header",
+      "protocolo": "contato",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "f_panel"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 01/12/2026",
+        "x": 236.34,
+        "y": 146.1
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asus-e16798-p1-3",
+        "texto": "Cabo grosso de 19 pinos (USB 3.2 Gen 1) do painel frontal."
+      },
+      "id": "u32g1_12",
+      "nome": "U32G1_12",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 01/12/2026",
+        "x": 107.04,
+        "y": 238.17
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asus-e16798-p1-3",
+        "texto": "Duas portas USB 2.0 do painel num conector só."
+      },
+      "id": "usb12",
+      "nome": "USB12",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 01/12/2026",
+        "x": 123.75,
+        "y": 238.17
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asus-e16798-p1-3",
+        "texto": "Header USB 2.0 de uma porta só (a segunda posição não tem sinal)."
+      },
+      "id": "usb3",
+      "nome": "USB3",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 1-1 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo numerado) em 01/12/2026",
+        "x": 87.1,
+        "y": 181.67
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asus-e16798-pvi",
+        "texto": "Slot comprido (PCIe 3.0 x16)."
+      },
+      "id": "pciex16",
+      "nome": "PCIEX16",
+      "papel": "header",
+      "protocolo": "nenhum",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_slot_x16"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual E16798 (1ª edição, jun/2020), p. vi: 1 slot PCIe 3.0 x16 e 2 PCIe 3.0 x1.",
+      "id": "asus-e16798-pvi",
+      "pagina": "vi (PDF p. 6)",
+      "tipo": "manual",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/TUF_GAMING_A520M-PLUS/E16798_TUF_GAMING_A520M-PLUS_UM_WEB.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual E16798, p. viii: formato mATX 9,6 in × 9,6 in (24,4 cm × 24,4 cm); System Panel 20-5 pinos; Aura RGB header.",
+      "id": "asus-e16798-pviii",
+      "pagina": "viii (PDF p. 8)",
+      "tipo": "manual",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/TUF_GAMING_A520M-PLUS/E16798_TUF_GAMING_A520M-PLUS_UM_WEB.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual E16798, p. 1-1: vista superior da placa (desenho vetorial usado na ilustração e nas coordenadas), cota de 24,4 cm × 24,4 cm.",
+      "id": "asus-e16798-p1-1",
+      "pagina": "1-1 (PDF p. 9)",
+      "tipo": "manual",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/TUF_GAMING_A520M-PLUS/E16798_TUF_GAMING_A520M-PLUS_UM_WEB.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual E16798, p. 1-2: headers de fan de 4 pinos (sem tabela de corrente); ligar o plugue de 8 pinos do processador; plugues de energia encaixam num sentido só.",
+      "id": "asus-e16798-p1-2",
+      "pagina": "1-2 (PDF p. 10)",
+      "tipo": "manual",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/TUF_GAMING_A520M-PLUS/E16798_TUF_GAMING_A520M-PLUS_UM_WEB.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual E16798, p. 1-3: USB 3.2 Gen 1 e USB 2.0 do painel (USB12 com 2 portas, USB3 com 1 porta); Aura RGB 12V/G/R/B até 3 A (12 V) e 3 m.",
+      "id": "asus-e16798-p1-3",
+      "pagina": "1-3 (PDF p. 11)",
+      "tipo": "manual",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/TUF_GAMING_A520M-PLUS/E16798_TUF_GAMING_A520M-PLUS_UM_WEB.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual E16798, p. 1-4: áudio do painel frontal (AAFP) e System Panel 20-5 pinos (PLED, HDD_LED, SPEAKER, PWRSW, RESET).",
+      "id": "asus-e16798-p1-4",
+      "pagina": "1-4 (PDF p. 12)",
+      "tipo": "manual",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/TUF_GAMING_A520M-PLUS/E16798_TUF_GAMING_A520M-PLUS_UM_WEB.pdf"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    }
+  ],
+  "tipo": "placa_mae"
+}

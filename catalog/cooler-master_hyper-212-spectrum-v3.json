@@ -1,0 +1,86 @@
+{
+  "dimensoes_mm": {
+    "altura": 152,
+    "fonte": "cm-hyper212-spectrum-v3",
+    "largura": 124,
+    "nota": "largura = 124 mm (C); altura = do processador ao topo; profundidade = 73 mm (L), com o fan",
+    "profundidade": 73
+  },
+  "iluminacao": "argb",
+  "marca": "Cooler Master",
+  "modelo": "Hyper 212 Spectrum V3",
+  "nome": "Air cooler Cooler Master Hyper 212 Spectrum V3",
+  "nome_curto": "Hyper 212",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": "cm-hyper212-spectrum-v3",
+        "status": "verificado",
+        "valor": 0.26
+      },
+      "corrente_max_a": {
+        "fonte": "cm-hyper212-spectrum-v3",
+        "status": "verificado",
+        "valor": 0.37
+      },
+      "id": "fan",
+      "nome": "Fan do cooler (4 pinos PWM)",
+      "papel": "plugue",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "cm-hyper212-spectrum-v3",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "cm-hyper212-spectrum-v3",
+        "texto": "A página diz só \"Addressable RGB\": confira na peça que o plugue é de 3 pinos (5V/D/G) antes de ligar no header ARGB de 5 V."
+      },
+      "id": "argb",
+      "nome": "ARGB do fan (3 pinos, 5 V)",
+      "papel": "plugue",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "argb-3pin-5v",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Padrão de mercado do ARGB de 3 pinos (5 V, dados, terra; 'VDG'). Citado como padrão; sem URL nem página (nenhum manual aberto na Fase 1).",
+      "id": "argb-3pin-5v",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página oficial do Hyper 212 Spectrum V3 (RR-S4NA-17PA-R1), lida em 01/12/2026: 124 × 73 × 152 mm (C × L × A); 1 fan de 120 × 120 × 25 mm, conector 4-Pin (PWM), 12 VDC, corrente nominal 0,26 A, corrente de segurança 0,37 A, 3,12 W; iluminação 'Addressable RGB', compatível com Asus Aura, ASRock RGB, Gigabyte e MSI. A página não diz o conector do ARGB.",
+      "id": "cm-hyper212-spectrum-v3",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.coolermaster.com/en-global/products/hyper-212-spectrum-v3.html"
+    }
+  ],
+  "tipo": "cooler_ar"
+}

@@ -1,0 +1,192 @@
+{
+  "arquitetura": "camara_dupla",
+  "arquitetura_fonte": "kalkan-midgard-lite-klk00090",
+  "cooler_max_mm": {
+    "fonte": "kalkan-midgard-lite-klk00090",
+    "valor": 160
+  },
+  "dimensoes_mm": {
+    "altura": 330,
+    "fonte": "kalkan-midgard-lite-klk00090",
+    "largura": 276,
+    "nota": "a ficha dá '340 x 276 x 330 mm' sem dizer a ordem; pela foto (mais fundo que alto) 340 é a profundidade e 330 a altura: conferir",
+    "profundidade": 340
+  },
+  "fotos": [
+    {
+      "fonte": "kalkan-midgard-lite-klk00090-fotos",
+      "legenda": "Foto oficial com peças de exemplo (vem sem fans).",
+      "url": "https://images.kabum.com.br/produtos/fotos/986294/gabinete-gamer-kalkan-midgard-lite-m-atx-frontal-e-lateral-em-vidro-temperado-sem-fans-preto-klk00090_1775128598_gg.jpg",
+      "vista": "isometrica"
+    },
+    {
+      "fonte": "kalkan-midgard-lite-klk00090-fotos",
+      "legenda": "Gabinete vazio pelo lado do vidro: a grade dos fans da lateral fica na parede do fundo, perto da frente.",
+      "url": "https://images.kabum.com.br/produtos/fotos/986294/gabinete-gamer-kalkan-midgard-lite-m-atx-frontal-e-lateral-em-vidro-temperado-sem-fans-preto-klk00090_1775128599_gg.jpg",
+      "vista": "lateral_esquerda"
+    }
+  ],
+  "gpu_max_mm": {
+    "fonte": "kalkan-midgard-lite-klk00090",
+    "valor": 320
+  },
+  "marca": "Kalkan",
+  "modelo": "Midgard Lite KLK00090",
+  "montagens": [
+    {
+      "fonte": "kalkan-midgard-lite-klk00090",
+      "id": "topo",
+      "local": "topo",
+      "quantidade": 2,
+      "radiador": [
+        240,
+        280
+      ],
+      "tamanhos_fan": [
+        120,
+        140
+      ]
+    },
+    {
+      "fonte": "kalkan-midgard-lite-klk00090",
+      "id": "lateral",
+      "local": "lateral",
+      "posicao": {
+        "fonte": "kalkan-midgard-lite-klk00090-fotos",
+        "parede": "oposta_ao_vidro"
+      },
+      "quantidade": 2,
+      "radiador": [],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "kalkan-midgard-lite-klk00090",
+      "id": "inferior",
+      "local": "inferior",
+      "quantidade": 2,
+      "radiador": [],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "kalkan-midgard-lite-klk00090",
+      "id": "traseira",
+      "local": "traseira",
+      "quantidade": 1,
+      "radiador": [
+        120
+      ],
+      "tamanhos_fan": [
+        120
+      ]
+    }
+  ],
+  "nome": "Gabinete Kalkan Midgard Lite (KLK00090), aquário micro-ATX, sem fans",
+  "nome_curto": "Midgard Lite",
+  "painel_frontal": {
+    "fonte": "kalkan-midgard-lite-klk00090",
+    "portas": [
+      "painel_audio",
+      "painel_usb2",
+      "painel_usb3"
+    ]
+  },
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_usb3",
+      "nome": "USB 3.0 (painel)",
+      "papel": "plugue",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_usb2",
+      "nome": "USB 2.0 (painel)",
+      "papel": "plugue",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_audio",
+      "nome": "HD AUDIO",
+      "papel": "plugue",
+      "protocolo": "audio",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "audio_hd"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "confirmado_em": "2026-12-02",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-12-01",
+      "descricao": "A Kalkan não tem site próprio: a ficha técnica só é publicada na página do produto na KaBuM, lida no navegador em 01/12/2026. Registrada como pesquisa (não como página do fabricante) até a marca ser confirmada. Gabinete Kalkan Midgard Lite KLK00090: aquário Micro-ATX com câmara dupla (a fonte ATX fica num compartimento atrás da bandeja da placa-mãe); placas Micro-ATX e Mini-ITX; painel com 1 USB 3.0, 1 USB 2.0 e fone/microfone 3,5 mm; fans: topo 2 × 120 ou 2 × 140, lateral 2 × 120, inferior 2 × 120, traseira 1 × 120 (não inclusos); watercooler no topo até 240 ou 280 mm e traseira 120 mm; placa de vídeo até 320 mm; air cooler até 160 mm; dimensões aproximadas 340 x 276 x 330 mm (ordem não informada). Há a versão Wind (KLK00091) com 3 fans RGB, não cadastrada.",
+      "id": "kalkan-midgard-lite-klk00090",
+      "pagina": null,
+      "tipo": "pesquisa_fabricante",
+      "url": "https://www.kabum.com.br/produto/986294/gabinete-gamer-kalkan-midgard-lite-m-atx-frontal-e-lateral-em-vidro-temperado-sem-fans-preto-klk00090"
+    },
+    {
+      "confirmado_em": "2026-12-02",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-12-01",
+      "descricao": "Fotos oficiais da galeria, vistas no navegador em 01/12/2026 (nada baixado): a vaga dos fans da lateral fica na parede do fundo, perto da frente; não há foto de lado que permita medir a distância até o painel.",
+      "id": "kalkan-midgard-lite-klk00090-fotos",
+      "pagina": null,
+      "tipo": "pesquisa_fabricante",
+      "url": "https://www.kabum.com.br/produto/986294/gabinete-gamer-kalkan-midgard-lite-m-atx-frontal-e-lateral-em-vidro-temperado-sem-fans-preto-klk00090"
+    }
+  ],
+  "tipo": "gabinete"
+}

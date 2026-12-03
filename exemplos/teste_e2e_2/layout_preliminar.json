@@ -1,0 +1,49 @@
+{
+  "avisos": [
+    {
+      "codigo": "FONTE_ATRAS_APROX",
+      "mensagem": "Câmara dupla: a fonte fica atrás da bandeja da placa-mãe e foi desenhada tracejada na câmara traseira. A posição é aproximada (nenhum fabricante publica o desenho interno).",
+      "refs": []
+    },
+    {
+      "codigo": "FAN_LATERAL_PRELIMINAR",
+      "mensagem": "Fans da lateral: centro da coluna a 90 mm do painel da frente (±10 mm); ficam na parede oposta ao vidro, atrás da bandeja, e sopram para o lado do vidro (fonte: mancer-cv100-peb-fotos). Posição PRELIMINAR, medida nas fotos do fabricante: confirme na peça.",
+      "refs": []
+    }
+  ],
+  "defeitos": [],
+  "escala_gabinete": "1:2",
+  "folhas": 3,
+  "formato_de_seguranca": false,
+  "formatos": {
+    "gabinete.energia": {
+      "arranjo": 0,
+      "cabos": 7,
+      "cruzamentos_com_salto": 0,
+      "formato": "completo",
+      "tentativas": [
+        0
+      ]
+    },
+    "gabinete.led": {
+      "arranjo": 0,
+      "cabos": 4,
+      "cruzamentos_com_salto": 0,
+      "formato": "completo",
+      "tentativas": [
+        0
+      ]
+    },
+    "placa": {
+      "aprox": false,
+      "arte": true,
+      "chamadas": 13,
+      "esc": 0.5,
+      "formato": "completo"
+    }
+  },
+  "verificador": {
+    "completo": "ok",
+    "rapido": "ok"
+  }
+}

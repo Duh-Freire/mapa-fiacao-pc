@@ -1,0 +1,73 @@
+{
+  "marca": "MSI",
+  "modelo": "B560M PRO-E",
+  "nome": "Placa-mãe MSI B560M PRO-E",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "cpu_fan1",
+      "nome": "CPU_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "sys_fan1",
+      "nome": "SYS_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-11-22",
+      "descricao": "Observação do usuário: mapa de fiação Sky Two (HTML) e vídeo IMG_5262, 22/11/2026. Fonte das ligações e dos nomes de porta; nomes CPU_FAN1 e SYS_FAN1 conforme informado, a conferir na placa.",
+      "id": "obs-mapa-sky-two",
+      "pagina": null,
+      "tipo": "observacao_usuario",
+      "url": null
+    }
+  ],
+  "tipo": "placa_mae"
+}

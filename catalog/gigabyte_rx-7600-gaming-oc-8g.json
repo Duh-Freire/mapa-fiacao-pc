@@ -1,0 +1,88 @@
+{
+ "dimensoes_mm": {
+  "altura": 115,
+  "fonte": "gigabyte-gv-r76gaming-oc-8gd",
+  "largura": 282,
+  "nota": "comprimento × altura × espessura",
+  "profundidade": 50
+ },
+ "marca": "Gigabyte",
+ "modelo": "RX 7600 GAMING OC 8G",
+ "nome": "Placa de vídeo Gigabyte Radeon RX 7600 GAMING OC 8G",
+ "nome_curto": "RX 7600",
+ "portas": [
+  {
+   "chaveado": true,
+   "consumo_a": {
+    "fonte": null,
+    "status": "nao_verificado",
+    "valor": null
+   },
+   "corrente_max_a": {
+    "fonte": null,
+    "status": "nao_verificado",
+    "valor": null
+   },
+   "id": "pcie_x16",
+   "nome": "Encaixe PCIe x16",
+   "papel": "plugue",
+   "protocolo": "nenhum",
+   "tensao_v": {
+    "fonte": null,
+    "status": "nao_verificado",
+    "valor": null
+   },
+   "tipo": "pcie_slot_x16"
+  },
+  {
+   "chaveado": true,
+   "consumo_a": {
+    "fonte": null,
+    "status": "nao_verificado",
+    "valor": null
+   },
+   "corrente_max_a": {
+    "fonte": null,
+    "status": "nao_verificado",
+    "valor": null
+   },
+   "guia": {
+    "fonte": "gigabyte-gv-r76gaming-oc-8gd",
+    "texto": "Um cabo PCIe 6+2 da fonte, com as duas partes juntas."
+   },
+   "id": "pcie_8pin",
+   "nome": "Energia 8 pinos",
+   "obrigatorio_ocupado": true,
+   "papel": "header",
+   "protocolo": "energia",
+   "tensao_v": {
+    "fonte": null,
+    "status": "nao_verificado",
+    "valor": null
+   },
+   "tipo": "pcie_8pin"
+  }
+ ],
+ "potencia_recomendada_w": {
+  "fonte": "gigabyte-gv-r76gaming-oc-8gd",
+  "valor": 550
+ },
+ "revisao": null,
+ "revisao_candidatas": [
+  "1.0",
+  "1.1"
+ ],
+ "sources": [
+  {
+   "confirmado_em": "2026-11-29",
+   "confirmado_por": "usuario",
+   "data_acesso": "2026-11-29",
+   "descricao": "Especificações oficiais da Gigabyte Radeon RX 7600 GAMING OC 8G (GV-R76GAMING OC-8GD, rev. 1.0/1.1), lidas no navegador (o site bloqueia leitura automática): 282 × 115 × 50 mm, 1 conector de 8 pinos, fonte recomendada de 550 W.",
+   "id": "gigabyte-gv-r76gaming-oc-8gd",
+   "pagina": null,
+   "tipo": "pesquisa_fabricante",
+   "url": "https://www.gigabyte.com/us/Graphics-Card/GV-R76GAMING-OC-8GD-rev-10-11/sp"
+  }
+ ],
+ "tipo": "placa_video"
+}

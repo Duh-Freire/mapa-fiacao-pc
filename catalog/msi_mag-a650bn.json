@@ -1,0 +1,187 @@
+{
+  "dimensoes_mm": {
+    "altura": 86,
+    "fonte": "padrao-atx-fonte",
+    "largura": 150,
+    "nota": "padrão ATX, conferir",
+    "profundidade": 140
+  },
+  "marca": "MSI",
+  "modelo": "MAG A650BN",
+  "modular": false,
+  "nome": "Fonte MSI MAG A650BN",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "atx24",
+      "nome": "24 pinos",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx_24pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "cpu_eps",
+      "nome": "CPU 4+4",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "eps_cpu_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "molex1",
+      "nome": "Molex 1",
+      "papel": "header",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "molex_4pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "molex2",
+      "nome": "Molex 2",
+      "papel": "header",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "molex_4pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a650bn-datasheet",
+        "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+      },
+      "id": "pcie1",
+      "nome": "PCIe 6+2 (1)",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a650bn-datasheet",
+        "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+      },
+      "id": "pcie2",
+      "nome": "PCIe 6+2 (2)",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    }
+  ],
+  "potencia_w": {
+    "fonte": "msi-a650bn-datasheet",
+    "valor": 650
+  },
+  "revisao": null,
+  "sources": [
+    {
+      "confirmado_em": "2026-11-26",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-11-26",
+      "descricao": "Datasheet MSI MAG A650BN: não modular; 5 SATA, 2 Molex (periférico 4 pinos); +12 V 54 A; +5 V 20 A. Sem limite por conector.",
+      "id": "msi-a650bn-datasheet",
+      "pagina": "1",
+      "tipo": "pesquisa_fabricante",
+      "url": "https://storage-asset.msi.com/datasheet/power-supply/global/MAG-A650BN.pdf"
+    },
+    {
+      "data_acesso": "2026-11-27",
+      "descricao": "Medida padrão de fonte ATX: 150 × 86 × 140 mm. Padrão de mercado: conferir a medida da peça (a profundidade da A650BN não foi lida no datasheet).",
+      "id": "padrao-atx-fonte",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    }
+  ],
+  "tipo": "fonte"
+}

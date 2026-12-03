@@ -1,0 +1,42 @@
+{
+  "marca": "Gamemax",
+  "modelo": "GP 750",
+  "nome": "Fonte Gamemax GP 750",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "sata1",
+      "nome": "Cabo SATA",
+      "papel": "header",
+      "protocolo": "sata",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "sata_power"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-11-22",
+      "descricao": "Observação do usuário: mapa de fiação Sky Two (HTML) e vídeo IMG_5262, 22/11/2026. Fonte das ligações e dos nomes de porta; nomes CPU_FAN1 e SYS_FAN1 conforme informado, a conferir na placa.",
+      "id": "obs-mapa-sky-two",
+      "pagina": null,
+      "tipo": "observacao_usuario",
+      "url": null
+    }
+  ],
+  "tipo": "fonte"
+}

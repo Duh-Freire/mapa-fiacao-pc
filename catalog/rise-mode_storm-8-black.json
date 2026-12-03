@@ -1,0 +1,71 @@
+{
+  "dimensoes_mm": {
+    "altura": 154,
+    "fonte": "risemode-storm8-b",
+    "largura": 120,
+    "nota": "15,4 × 12 × 12,5 cm (A × L × P) na página oficial; altura = do processador ao topo, conferir",
+    "profundidade": 125
+  },
+  "iluminacao": "nenhuma",
+  "marca": "Rise Mode",
+  "modelo": "Storm 8 Black RM-ACST-B",
+  "nome": "Air cooler Rise Mode Storm 8 Black (RM-ACST-B)",
+  "nome_curto": "Storm 8",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "risemode-storm8-manual",
+        "texto": "O manual (p. 1) liga o cooler por um plugue de 4 pinos no CPU_FAN."
+      },
+      "id": "fan",
+      "nome": "Fans do cooler (4 pinos PWM)",
+      "papel": "plugue",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página oficial do Air Cooler Storm 8 Black (RM-ACST-B), lida em 01/12/2026: air cooler de torre, 8 heatpipes de cobre, 2 fans de 120 mm, 800–1600 RPM; conector do fan 4 pinos PWM; sem iluminação na ficha (a versão ARGB é outro modelo, RM-ACST-ARGB-B); TDP 180 W (a mesma ficha também diz 'até 280 W'); 15,4 × 12 × 12,5 cm (A × L × P). Não informa corrente nem quantos cabos saem dos fans. Manual em PDF na página (não baixado).",
+      "id": "risemode-storm8-b",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://risemode.com/p/storm-8-black"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual do Air Storm 8 (inglês, página única), passo 6 nas instruções Intel e AMD: \"Connect the fan 4-pin socket to the CPU FAN socket\" (o desenho mostra um plugue de 4 pinos). Não informa corrente, consumo nem TDP.",
+      "id": "risemode-storm8-manual",
+      "pagina": "1",
+      "tipo": "manual",
+      "url": "https://risemode.com/uploads/9e7b87c195248cf9/Rise%20Mode%20Storm%208%20Black%20-%20Manual.pdf"
+    }
+  ],
+  "tipo": "cooler_ar"
+}

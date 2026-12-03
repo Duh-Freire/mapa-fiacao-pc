@@ -1,0 +1,189 @@
+{
+  "arquitetura": "camara_dupla",
+  "arquitetura_fonte": "risemode-ggmn-fb-foto",
+  "fotos": [
+    {
+      "arquivo": "dados_locais/fotos/rise-mode_galaxy-glass-m-mini/montado.webp",
+      "fonte": "risemode-ggmn-fb-foto",
+      "legenda": "Foto oficial com fans de exemplo (o gabinete vem sem fans): 2 no topo, 2 na lateral perto da frente, 2 no piso e 1 na traseira.",
+      "sha256": "407299fb7fffc2430d230ec764aa909ece83a2e7ffe4de94571f7382fe1d5622",
+      "url": "https://risemode.com/uploads/1a354c6339c221b6/RM-GA-GGMN-FB.webp",
+      "vista": "isometrica"
+    },
+    {
+      "arquivo": "dados_locais/fotos/rise-mode_galaxy-glass-m-mini/lado-vidro.jpg",
+      "fonte": "kabum-ggmn-fb",
+      "legenda": "Pelo lado do vidro: a bandeja da placa-mãe ao centro, os 2 fans da lateral à direita (frente), fans no topo e no piso (galeria da loja).",
+      "sha256": "f298cf2fa2376640514046b563a9a8ea605e109ab41b81b0e0901aac37b738df",
+      "url": "https://images.kabum.com.br/produtos/fotos/485726/gabinete-gamer-rise-mode-galaxy-glass-m-mini-m-atx-lateral-e-frontal-em-vidro-temperado-preto-rm-ga-ggmn-fb_1752856897_gg.jpg",
+      "vista": "lateral_esquerda"
+    },
+    {
+      "arquivo": "dados_locais/fotos/rise-mode_galaxy-glass-m-mini/lado-direito.jpg",
+      "fonte": "kabum-ggmn-fb",
+      "legenda": "Lateral direita de chapa, com grades de ventilação na câmara de trás, onde fica a fonte (galeria da loja).",
+      "sha256": "9f6e82c4658dfdc4671044ef584571504ede5f11413bcd3e958f55e4d4189765",
+      "url": "https://images.kabum.com.br/produtos/fotos/485726/gabinete-gamer-rise-mode-galaxy-glass-m-mini-m-atx-lateral-e-frontal-em-vidro-temperado-preto-rm-ga-ggmn-fb_1752856898_gg.jpg",
+      "vista": "lateral_direita"
+    }
+  ],
+  "marca": "Rise Mode",
+  "modelo": "Galaxy Glass M Mini Black RM-GA-GGMN-FB",
+  "montagens": [
+    {
+      "fonte": "risemode-ggmn-fb-foto",
+      "id": "topo",
+      "local": "topo",
+      "quantidade": 2,
+      "radiador": [],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "risemode-ggmn-fb-foto",
+      "id": "lateral",
+      "local": "lateral",
+      "posicao": {
+        "fonte": "risemode-ggmn-fb-foto",
+        "parede": "oposta_ao_vidro"
+      },
+      "quantidade": 2,
+      "radiador": [],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "risemode-ggmn-fb-foto",
+      "id": "inferior",
+      "local": "inferior",
+      "quantidade": 2,
+      "radiador": [],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "risemode-ggmn-fb-foto",
+      "id": "traseira",
+      "local": "traseira",
+      "quantidade": 1,
+      "radiador": [],
+      "tamanhos_fan": [
+        120
+      ]
+    }
+  ],
+  "nome": "Gabinete Rise Mode Galaxy Glass M Mini Black (RM-GA-GGMN-FB)",
+  "nome_curto": "Galaxy Glass",
+  "painel_frontal": {
+    "fonte": "risemode-ggmn-fb",
+    "portas": [
+      "painel_audio",
+      "painel_usb2",
+      "painel_usb3"
+    ]
+  },
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_usb3",
+      "nome": "USB 3.0 (painel)",
+      "papel": "plugue",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_usb2",
+      "nome": "USB 2.0 (painel, 2 portas)",
+      "papel": "plugue",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_audio",
+      "nome": "HD AUDIO",
+      "papel": "plugue",
+      "protocolo": "audio",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "audio_hd"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-11-30",
+      "descricao": "Página oficial do Gabinete Galaxy Glass M Mini Black (RM-GA-GGMN-FB), lida em 30/11/2026: placas M-ATX e ITX; suporte para 7 fans (não inclusos); painel frontal com 2 × USB 2.0, 1 × USB 3.0 e áudio HD (entrada e saída); 4 slots de expansão; baias 1 × 3,5\" e 2 × 2,5\"; fonte ATX (não inclusa). A página não traz as medidas do gabinete, as vagas por posição, o suporte a radiador, a posição da fonte nem o conector de power/reset, e o site não tem manual deste gabinete.",
+      "id": "risemode-ggmn-fb",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://risemode.com/p/gabinete-galaxy-glass-m-mini-black"
+    },
+    {
+      "confirmado_em": "2026-11-30",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-11-30",
+      "descricao": "Foto oficial do produto (a única da página), lida em 30/11/2026 e conferida pelo montador: 2 vagas de fan de 120 mm no topo, 2 na lateral (coluna no terço da frente, na parede oposta ao vidro, atrás da bandeja), 2 no piso e 1 na traseira, somando os 7 da ficha; piso com fans e sem cobertura de fonte: a fonte fica atrás da bandeja (câmara dupla). A foto não mostra o tamanho de radiador aceito em cada posição.",
+      "id": "risemode-ggmn-fb-foto",
+      "pagina": null,
+      "tipo": "pesquisa_fabricante",
+      "url": "https://risemode.com/uploads/1a354c6339c221b6/RM-GA-GGMN-FB.webp"
+    },
+    {
+      "data_acesso": "2026-11-30",
+      "descricao": "Anúncio da KaBuM! (loja), lido em 30/11/2026: 348 × 280 × 377 mm, placa de vídeo até 330 mm e air cooler até 157 mm; outro anúncio da mesma loja (produto 688003) diz 360 × 275 × 358 mm, 340 mm e 155 mm, e lista radiador de 240 mm no topo, no piso e na lateral. Loja e números que se contradizem: não valem como medida. Fotos da galeria usadas só para reconhecer as vistas (lateral pelo vidro e lateral direita).",
+      "id": "kabum-ggmn-fb",
+      "pagina": null,
+      "tipo": "referencia_loja",
+      "url": "https://www.kabum.com.br/produto/485726/gabinete-gamer-rise-mode-galaxy-glass-m-mini-m-atx-lateral-e-frontal-em-vidro-temperado-sem-fans-preto-rm-ga-ggmn-fb"
+    }
+  ],
+  "tipo": "gabinete"
+}

@@ -1,0 +1,74 @@
+{
+  "iluminacao": "argb",
+  "marca": "MSI",
+  "modelo": "MAG CORELIQUID A12 bomba",
+  "nome": "Bomba do MSI MAG CORELIQUID A12",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": "msi-a12-spec",
+        "status": "verificado",
+        "valor": 0.33
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a12-spec",
+        "texto": "Ligue no header PUMP_FAN (ou AIO_PUMP) da placa."
+      },
+      "id": "motor",
+      "nome": "Energia da bomba (3 pinos)",
+      "papel": "plugue",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "fan_3pin_dc"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a12-spec",
+        "texto": "ARGB de 5 V: nunca no header RGB de 12 V."
+      },
+      "id": "argb",
+      "nome": "ARGB do bloco (3 pinos, 5 V)",
+      "papel": "plugue",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "msi-a12-spec",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Páginas oficiais de especificação do MAG CORELIQUID A12 240 e 360, lidas em 01/12/2026 (iguais na bomba e no fan): bomba com conector 3-PIN Header e ARGB 5V 3-PIN Header, corrente nominal 0,21 A ± 0,042, corrente em carga 0,3 A (0,33 A máx.), 3,6 W (3,96 W máx.); fan com ARGB 5V 3-PIN Header e cabo PWM, 0,33 A máx., 3,96 W máx., 120 × 120 × 25 mm; radiador 277 × 120 × 27 mm (240, 2 fans) ou 397 × 120 × 27 mm (360, 3 fans). A página principal indica o header PUMP FAN para a bomba e CPU FAN para os fans.",
+      "id": "msi-a12-spec",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://us.msi.com/Liquid-Cooling/MAG-CORELIQUID-A12-240/Specification"
+    }
+  ],
+  "tipo": "bomba"
+}

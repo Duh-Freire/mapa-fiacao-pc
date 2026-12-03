@@ -1,0 +1,53 @@
+{
+ "dimensoes_mm": {
+  "altura": 155,
+  "fonte": "deepcool-ak400",
+  "largura": 127,
+  "nota": "largura = largura do fan; altura = do processador ao topo; profundidade = aletas + fan",
+  "profundidade": 97
+ },
+ "iluminacao": "nenhuma",
+ "marca": "DeepCool",
+ "modelo": "AK400",
+ "nome": "Air cooler DeepCool AK400",
+ "nome_curto": "AK400",
+ "portas": [
+  {
+   "chaveado": true,
+   "consumo_a": {
+    "fonte": "deepcool-ak400",
+    "status": "verificado",
+    "valor": 0.13
+   },
+   "corrente_max_a": {
+    "fonte": null,
+    "status": "nao_verificado",
+    "valor": null
+   },
+   "id": "fan",
+   "nome": "Fan do cooler (4 pinos PWM)",
+   "papel": "plugue",
+   "protocolo": "pwm",
+   "tensao_v": {
+    "fonte": "deepcool-ak400",
+    "status": "verificado",
+    "valor": 12
+   },
+   "tipo": "fan_4pin_pwm"
+  }
+ ],
+ "revisao": null,
+ "sources": [
+  {
+   "confirmado_em": "2026-11-29",
+   "confirmado_por": "usuario",
+   "data_acesso": "2026-11-29",
+   "descricao": "Página oficial do DeepCool AK400: 127 × 97 × 155 mm (L × P × A); 1 fan de 120 mm, PWM 4 pinos, 12 V, 0,13 A; sem iluminação. O manual (AK400.pdf) só tem desenhos de montagem.",
+   "id": "deepcool-ak400",
+   "pagina": null,
+   "tipo": "pesquisa_fabricante",
+   "url": "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK400-Performance-CPU-Cooler-1851-1700-AM5/2024/15222.shtml"
+  }
+ ],
+ "tipo": "cooler_ar"
+}

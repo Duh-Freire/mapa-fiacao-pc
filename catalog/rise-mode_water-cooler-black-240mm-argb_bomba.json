@@ -1,0 +1,97 @@
+{
+  "iluminacao": "argb",
+  "marca": "Rise Mode",
+  "modelo": "Water Cooler Black 240mm ARGB RM-WCB-04-ARGB bomba",
+  "nome": "Bomba do Water Cooler Black 240mm ARGB (RM-WCB-04-ARGB)",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "motor",
+      "nome": "Energia (3 pinos)",
+      "papel": "plugue",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": "risemode-rm-wcb-04-argb",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_3pin_dc"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "argb",
+      "nome": "ARGB da logo (3 pinos)",
+      "papel": "plugue",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "argb-3pin-5v",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "argb_passagem",
+      "nome": "ARGB passagem",
+      "papel": "passagem",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "argb-3pin-5v",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Padrão de mercado do ARGB de 3 pinos (5 V, dados, terra; 'VDG'). Citado como padrão; sem URL nem página (nenhum manual aberto na Fase 1).",
+      "id": "argb-3pin-5v",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-11-30",
+      "descricao": "Página oficial do Water Cooler Black 240mm ARGB (RM-WCB-04-ARGB), lida em 30/11/2026: tensão 12 V; fan 4 pinos (CPU_FAN); LED 3 pinos (5V-D-0-G), '5v motherboard'; bomba 3 pinos (AIO_PUMP); 2 fans de 120 × 120 × 25 mm. Não informa corrente.",
+      "id": "risemode-rm-wcb-04-argb",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://risemode.com/p/water-cooler-black-240mm-argb"
+    }
+  ],
+  "tipo": "bomba"
+}

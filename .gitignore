@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# --- Material de terceiros: fica na máquina, nunca vai para o GitHub ---
+# Manuais e fotos baixados dos fabricantes e lojas
+dados_locais/
+# Desenhos das placas tirados dos manuais (cada instalação gera o seu, do manual que o usuário baixa)
+catalog/arte/
+# Páginas do manual em SVG/HTML e mapas que embutem esses desenhos
+prototipo/vista_superior.svg
+prototipo/grade.html
+prototipo/mapa_prototipo.html
+prototipo/*.pdf
+# Mapas gerados que embutem a arte da placa ou fotos de loja e fabricante
+exemplos/teste_e2e/mapa_fiacao.html
+exemplos/teste_e2e_2/*.html
+exemplos/pc_real/*.html
+exemplos/*/*.pdf
+
+# Tempos da última rodada de tools/testar.py (ordenam a próxima)
+tests/.tempos.json
+prototipo/mapa_prototipo.*.tmp
+
+# Pacotes e lixo de sistema
+*.skill
+.DS_Store
+Thumbs.db

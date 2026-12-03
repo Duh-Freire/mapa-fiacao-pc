@@ -1,0 +1,1094 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/fiacao/build.schema.json",
+  "title": "Build de PC: componentes, portas, conexões, cadeias e regras de BIOS",
+  "description": "Versão 1.2 (Fase 2: layout em escala). Aceita schema_version 1.0, 1.1 e 1.2. Subconjunto usado: type, anyOf, properties, required, additionalProperties, enum, const, items, minItems, pattern, minimum, $ref para #/$defs. Regras entre campos (ids, referências, consistência de Valor, fontes das medidas, montagem) ficam em integrity.py, não aqui.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "build",
+    "sources",
+    "components",
+    "connections",
+    "chains",
+    "bios_rules"
+  ],
+  "properties": {
+    "schema_version": {
+      "enum": [
+        "1.0",
+        "1.1",
+        "1.2"
+      ]
+    },
+    "build": {
+      "$ref": "#/$defs/BuildInfo"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Source"
+      }
+    },
+    "components": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/Component"
+      }
+    },
+    "connections": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Connection"
+      }
+    },
+    "chains": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Chain"
+      }
+    },
+    "bios_rules": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/BiosRule"
+      }
+    },
+    "aceite": {
+      "$ref": "#/$defs/Aceite"
+    },
+    "montagem": {
+      "$ref": "#/$defs/Montagem"
+    }
+  },
+  "$defs": {
+    "Id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_.-]*$"
+    },
+    "Date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "BuildInfo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "nome",
+        "data"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "nome": {
+          "type": "string"
+        },
+        "data": {
+          "$ref": "#/$defs/Date"
+        },
+        "observacoes": {
+          "type": "string"
+        }
+      }
+    },
+    "Source": {
+      "description": "Origem de um dado. manual/pagina_fabricante exigem url; manual exige pagina. pesquisa_fabricante = achado pela pesquisa no site do fabricante (exige url) e só sustenta Valor verificado depois de confirmado_por=usuario. referencia_loja = loja/simulador/comparador (meupc, KaBuM!, Terabyte, Pichau, Versus): nunca sustenta Valor verificado. foto_usuario = leitura de foto (exige arquivo e confianca): identifica peça e tipo de conector, nunca sustenta corrente. teste_sintetico só em fixtures de teste.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "tipo",
+        "descricao",
+        "data_acesso"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "tipo": {
+          "enum": [
+            "manual",
+            "pagina_fabricante",
+            "pesquisa_fabricante",
+            "referencia_loja",
+            "etiqueta_fisica",
+            "observacao_usuario",
+            "foto_usuario",
+            "padrao_industria",
+            "teste_sintetico"
+          ]
+        },
+        "descricao": {
+          "type": "string"
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pagina": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "data_acesso": {
+          "$ref": "#/$defs/Date"
+        },
+        "confirmado_por": {
+          "enum": [
+            "usuario",
+            null
+          ]
+        },
+        "confirmado_em": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/Date"
+            }
+          ]
+        },
+        "arquivo": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "confianca": {
+          "enum": [
+            "alta",
+            "media",
+            "baixa",
+            null
+          ]
+        }
+      }
+    },
+    "Valor": {
+      "description": "Dado elétrico com rastreabilidade. verificado => valor e fonte não nulos. nao_verificado => valor null (nunca preencher por suposição).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "valor",
+        "status",
+        "fonte"
+      ],
+      "properties": {
+        "valor": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "status": {
+          "enum": [
+            "verificado",
+            "nao_verificado"
+          ]
+        },
+        "fonte": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "Firmware": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tipo",
+        "versao"
+      ],
+      "properties": {
+        "tipo": {
+          "enum": [
+            "bios",
+            "firmware"
+          ]
+        },
+        "versao": {
+          "type": "string",
+          "description": "\"desconhecida\" quando o PC ainda não ligou."
+        }
+      }
+    },
+    "Coordenadas": {
+      "description": "Posição na peça. Em placa-mãe e em placa de vídeo: milímetros a partir do canto superior esquerdo da placa (o mesmo lado da ilustração). Sem coordenada o conector só aparece na tabela, com aviso SEM_POSICAO.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "x",
+        "y"
+      ],
+      "properties": {
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "referencia": {
+          "type": "string"
+        }
+      }
+    },
+    "Component": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "tipo",
+        "marca",
+        "modelo",
+        "revisao",
+        "firmware",
+        "catalogo",
+        "portas"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "tipo": {
+          "enum": [
+            "placa_mae",
+            "controladora",
+            "fonte",
+            "fan",
+            "bomba",
+            "cooler_ar",
+            "botao",
+            "gabinete",
+            "placa_video",
+            "radiador",
+            "outro"
+          ]
+        },
+        "nome": {
+          "type": "string"
+        },
+        "marca": {
+          "type": "string"
+        },
+        "modelo": {
+          "type": "string"
+        },
+        "revisao": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "firmware": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/Firmware"
+            }
+          ]
+        },
+        "catalogo": {
+          "description": "encontrado: portas vieram do catálogo local (chave marca|modelo|revisao). nao_encontrado: sem manual, portas vazias ou só observadas pelo usuário.",
+          "enum": [
+            "encontrado",
+            "nao_encontrado",
+            "manual"
+          ]
+        },
+        "portas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Port"
+          }
+        },
+        "revisao_candidatas": {
+          "description": "Revisões que existem para o modelo, quando o usuário não sabe a sua.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "nome_curto": {
+          "description": "Rótulo curto para o desenho (ex.: R1).",
+          "type": "string"
+        },
+        "form_factor": {
+          "enum": [
+            "ATX",
+            "mATX",
+            "ITX"
+          ]
+        },
+        "ilustracao": {
+          "$ref": "#/$defs/Ilustracao"
+        },
+        "fotos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Foto"
+          }
+        },
+        "dimensoes_mm": {
+          "$ref": "#/$defs/Dimensoes"
+        },
+        "tamanho_mm": {
+          "description": "Fan: tamanho nominal (120, 140...). Exige dimensoes_mm (de onde vem a fonte).",
+          "type": "number",
+          "minimum": 0
+        },
+        "iluminacao": {
+          "enum": [
+            "argb",
+            "rgb_fixo",
+            "nenhuma"
+          ]
+        },
+        "arquitetura": {
+          "description": "Gabinete: convencional (padrão: fonte embaixo, com shroud ou não) ou camara_dupla ('aquário': fonte atrás da bandeja da placa-mãe, sem shroud). camara_dupla exige arquitetura_fonte.",
+          "enum": [
+            "convencional",
+            "camara_dupla"
+          ]
+        },
+        "arquitetura_fonte": {
+          "description": "Fonte (id em sources) de onde vem a arquitetura do gabinete.",
+          "$ref": "#/$defs/Id"
+        },
+        "montagens": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/MontagemGabinete"
+          }
+        },
+        "gpu_max_mm": {
+          "$ref": "#/$defs/Medida"
+        },
+        "cooler_max_mm": {
+          "$ref": "#/$defs/Medida"
+        },
+        "painel_frontal": {
+          "$ref": "#/$defs/PainelFrontal"
+        },
+        "potencia_w": {
+          "$ref": "#/$defs/Medida"
+        },
+        "potencia_recomendada_w": {
+          "$ref": "#/$defs/Medida"
+        },
+        "conectores_energia": {
+          "description": "Placa de vídeo: quantos conectores de energia da fonte ela tem (0 = só o slot PCIe), com fonte.",
+          "$ref": "#/$defs/Medida"
+        },
+        "modular": {
+          "type": "boolean"
+        },
+        "curadoria": {
+          "description": "Nível de confiança da entrada do acervo de onde vieram os dados (docs/ESTRATEGIA_GLOBAL.md 3.4). Ausente = semente ou peça curada (sem marca no mapa). divergente: montagens discordam e as portas do acervo não foram usadas.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["nivel", "montagens"],
+          "properties": {
+            "nivel": {"enum": ["pendente", "confirmado", "divergente"]},
+            "montagens": {"type": "integer", "minimum": 0}
+          }
+        },
+        "pontos_ref": {
+          "description": "Pontos de referência da placa (ex.: socket_cpu), em mm do canto superior esquerdo.",
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/Coordenadas"
+          }
+        }
+      }
+    },
+    "Port": {
+      "description": "papel: header = fornece (placa/controladora); plugue = consome (cabo do dispositivo); passagem = saída de daisy chain no próprio dispositivo; entrada_sinal = recebe sinal (ex.: PWM-IN, ARGB IN).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "nome",
+        "papel",
+        "tipo",
+        "protocolo",
+        "tensao_v",
+        "corrente_max_a",
+        "consumo_a",
+        "chaveado"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "nome": {
+          "type": "string"
+        },
+        "papel": {
+          "enum": [
+            "header",
+            "plugue",
+            "passagem",
+            "entrada_sinal"
+          ]
+        },
+        "tipo": {
+          "enum": [
+            "fan_4pin_pwm",
+            "fan_3pin_dc",
+            "argb_3pin_5v",
+            "rgb_4pin_12v",
+            "sata_power",
+            "botao_2pin",
+            "molex_4pin",
+            "atx_24pin",
+            "eps_cpu_8pin",
+            "atx12v_4pin",
+            "pcie_8pin",
+            "pcie_6pin",
+            "pcie_slot_x16",
+            "f_panel",
+            "usb3_19pin",
+            "usb2_9pin",
+            "audio_hd",
+            "outro"
+          ]
+        },
+        "protocolo": {
+          "enum": [
+            "pwm",
+            "dc",
+            "argb",
+            "rgb_12v",
+            "sata",
+            "contato",
+            "energia",
+            "usb",
+            "audio",
+            "nenhum"
+          ]
+        },
+        "tensao_v": {
+          "$ref": "#/$defs/Valor"
+        },
+        "corrente_max_a": {
+          "description": "Limite da porta (header/passagem). Para plugue use status nao_verificado e valor null se não se aplica.",
+          "$ref": "#/$defs/Valor"
+        },
+        "consumo_a": {
+          "description": "Consumo do dispositivo nesta porta (plugue). Para header use nao_verificado/null.",
+          "$ref": "#/$defs/Valor"
+        },
+        "chaveado": {
+          "description": "true se o conector só encaixa de um jeito (trava física). false => polaridade depende de seta e precisa ser conferida.",
+          "type": "boolean"
+        },
+        "obrigatorio_ocupado": {
+          "description": "Ex.: FAN1 branco da Montech, de onde o BIOS lê a rotação.",
+          "type": "boolean"
+        },
+        "coordenadas": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/Coordenadas"
+            }
+          ]
+        },
+        "guia": {
+          "$ref": "#/$defs/Guia"
+        }
+      }
+    },
+    "PortRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "componente",
+        "porta"
+      ],
+      "properties": {
+        "componente": {
+          "$ref": "#/$defs/Id"
+        },
+        "porta": {
+          "$ref": "#/$defs/Id"
+        }
+      }
+    },
+    "Connection": {
+      "description": "origem = lado que consome (plugue); destino = lado que fornece (header ou passagem). destino null só com status intencionalmente_desconectado.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "origem",
+        "destino",
+        "cabo",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "origem": {
+          "$ref": "#/$defs/PortRef"
+        },
+        "destino": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/PortRef"
+            }
+          ]
+        },
+        "cabo": {
+          "type": "string"
+        },
+        "status": {
+          "description": "feito = ligado no PC; planejada = ligação do mapa, a fazer na montagem (PC desmontado); pendente = falta decidir ou resolver algo; intencionalmente_desconectado = solto de propósito.",
+          "enum": [
+            "feito",
+            "planejada",
+            "pendente",
+            "intencionalmente_desconectado"
+          ]
+        },
+        "polaridade_conferida": {
+          "type": "boolean"
+        },
+        "nota": {
+          "type": "string"
+        }
+      }
+    },
+    "Chain": {
+      "description": "Daisy chain numa saída. dispositivos[0] liga na saida; dispositivos[i] liga na passagem de dispositivos[i-1]. Carga somada é calculada (não informada).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "saida",
+        "dispositivos"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "saida": {
+          "$ref": "#/$defs/PortRef"
+        },
+        "dispositivos": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/Id"
+          }
+        }
+      }
+    },
+    "BiosRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "componente",
+        "bios_versoes",
+        "caminho_menu",
+        "configuracao",
+        "valor",
+        "status",
+        "fonte"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "componente": {
+          "$ref": "#/$defs/Id"
+        },
+        "bios_versoes": {
+          "description": "Versões de BIOS em que o caminho/valor foi conferido.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "caminho_menu": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "configuracao": {
+          "type": "string"
+        },
+        "valor": {
+          "type": "string"
+        },
+        "motivo": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "aplicado",
+            "pendente",
+            "conferir_no_primeiro_boot"
+          ]
+        },
+        "fonte": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "Aceite": {
+      "description": "Termo de conferência. sha256 = hash do JSON canônico do build SEM o bloco aceite (chaves ordenadas, ensure_ascii=False, separadores (\",\", \":\"), UTF-8).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "responsavel",
+        "papel",
+        "data_hora",
+        "sha256",
+        "texto_termo",
+        "itens_confirmados",
+        "itens_corrigidos",
+        "itens_nao_verificados"
+      ],
+      "properties": {
+        "responsavel": {
+          "type": "string"
+        },
+        "papel": {
+          "enum": [
+            "montador",
+            "usuario_final"
+          ]
+        },
+        "data_hora": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?([+-][0-9]{2}:[0-9]{2}|Z)?$"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "texto_termo": {
+          "type": "string"
+        },
+        "itens_confirmados": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "itens_corrigidos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "itens_nao_verificados": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "Medida": {
+      "description": "Medida em mm (ou W) com fonte obrigatória: nunca inventar número; sem fonte, a medida fica ausente e o desenho mostra tracejado.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "valor",
+        "fonte"
+      ],
+      "properties": {
+        "valor": {
+          "type": "number",
+          "minimum": 0
+        },
+        "fonte": {
+          "$ref": "#/$defs/Id"
+        },
+        "nota": {
+          "type": "string"
+        }
+      }
+    },
+    "Dimensoes": {
+      "description": "Medidas externas em mm. largura x altura (x profundidade). Placa de vídeo: comprimento x altura x espessura. Gabinete: largura x altura x profundidade (frente a trás). Fonte (PSU): largura x altura x profundidade.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "largura",
+        "altura",
+        "fonte"
+      ],
+      "properties": {
+        "largura": {
+          "type": "number",
+          "minimum": 0
+        },
+        "altura": {
+          "type": "number",
+          "minimum": 0
+        },
+        "profundidade": {
+          "type": "number",
+          "minimum": 0
+        },
+        "fonte": {
+          "$ref": "#/$defs/Id"
+        },
+        "nota": {
+          "type": "string"
+        }
+      }
+    },
+    "Ilustracao": {
+      "description": "Desenho da peça (SVG de vetor do manual, feito por tools/pdf_vetor_svg.py). contorno = [x0, y0, x1, y1] da placa na arte. sha256 (opcional) trava o arquivo.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "arquivo",
+        "contorno",
+        "fonte"
+      ],
+      "properties": {
+        "arquivo": {
+          "type": "string",
+          "pattern": "^catalog/arte/[a-z0-9][a-z0-9_.-]*\\.svg$"
+        },
+        "contorno": {
+          "type": "array",
+          "minItems": 4,
+          "items": {
+            "type": "number"
+          }
+        },
+        "fonte": {
+          "$ref": "#/$defs/Id"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "Foto": {
+      "description": "Foto oficial do produto, para o usuário reconhecer as posições (seção 'Como fica montado'). url = imagem no site do fabricante; arquivo = cópia local fora do repositório público (dados_locais/), baixada com permissão do usuário; sem o arquivo o relatório traz só o link. sha256 trava a cópia.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "vista",
+        "legenda",
+        "fonte"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "vista": {
+          "description": "Padrão do relatório: isometrica (montado), lateral_esquerda, lateral_direita e traseira (fundo). detalhe = foto extra.",
+          "enum": [
+            "isometrica",
+            "lateral_esquerda",
+            "lateral_direita",
+            "traseira",
+            "detalhe"
+          ]
+        },
+        "arquivo": {
+          "type": "string",
+          "pattern": "^dados_locais/fotos/[a-z0-9][a-z0-9_./-]*\\.(jpg|jpeg|png|webp)$"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "legenda": {
+          "type": "string"
+        },
+        "fonte": {
+          "$ref": "#/$defs/Id"
+        }
+      }
+    },
+    "Guia": {
+      "description": "Dica de encaixe da porta, com a fonte (manual e página) de onde veio.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "texto"
+      ],
+      "properties": {
+        "texto": {
+          "type": "string"
+        },
+        "fonte": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/Id"
+            }
+          ]
+        }
+      }
+    },
+    "MontagemGabinete": {
+      "description": "Um lugar do gabinete onde cabem fans ou radiador (local: frente, topo, traseira, shroud, lateral ou inferior): quantidade de vagas, tamanhos de fan e de radiador aceitos (ficha do fabricante).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "local",
+        "fonte"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "local": {
+          "enum": [
+            "frente",
+            "topo",
+            "traseira",
+            "shroud",
+            "lateral",
+            "inferior"
+          ]
+        },
+        "quantidade": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "tamanhos_fan": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "radiador": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "fonte": {
+          "$ref": "#/$defs/Id"
+        },
+        "posicao": {
+          "description": "Onde fica a vaga (hoje só para local lateral), quando a ficha não diz e a posição foi medida em fotos ou desenhos do fabricante. frente_mm = distância do painel da frente ao centro da coluna de fans; parede = em qual lateral (oposta_ao_vidro: atrás da bandeja, soprando para o vidro). Fonte pesquisa_fabricante sem confirmado_por = preliminar.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fonte"
+          ],
+          "properties": {
+            "frente_mm": {
+              "type": "number",
+              "minimum": 0
+            },
+            "parede": {
+              "enum": [
+                "oposta_ao_vidro",
+                "vidro"
+              ]
+            },
+            "precisao_mm": {
+              "type": "number",
+              "minimum": 0
+            },
+            "fonte": {
+              "$ref": "#/$defs/Id"
+            }
+          }
+        }
+      }
+    },
+    "PainelFrontal": {
+      "description": "Portas do gabinete que saem do painel frontal (ids das portas do próprio componente).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "portas",
+        "fonte"
+      ],
+      "properties": {
+        "portas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Id"
+          }
+        },
+        "fonte": {
+          "$ref": "#/$defs/Id"
+        }
+      }
+    },
+    "OpcaoAvaliada": {
+      "description": "Uma alternativa avaliada para o radiador (ex.: topo ou frente), com pontos a favor e contra e a fonte.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "montagem",
+        "titulo",
+        "situacao"
+      ],
+      "properties": {
+        "montagem": {
+          "$ref": "#/$defs/Id"
+        },
+        "titulo": {
+          "type": "string"
+        },
+        "situacao": {
+          "enum": [
+            "recomendada",
+            "consta_na_ficha",
+            "nao_consta_na_ficha"
+          ]
+        },
+        "resumo": {
+          "type": "string"
+        },
+        "pontos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "fonte": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/Id"
+            }
+          ]
+        },
+        "nota_fonte": {
+          "type": "string"
+        }
+      }
+    },
+    "MontagemRadiador": {
+      "description": "Decisão aprovada pelo usuário: em qual montagem do gabinete vai o radiador. opcoes_avaliadas guarda as alternativas que ele viu.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "montagem",
+        "aprovado_por",
+        "aprovado_em"
+      ],
+      "properties": {
+        "componente": {
+          "$ref": "#/$defs/Id"
+        },
+        "montagem": {
+          "$ref": "#/$defs/Id"
+        },
+        "opcoes_avaliadas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/OpcaoAvaliada"
+          }
+        },
+        "aprovado_por": {
+          "type": "string"
+        },
+        "aprovado_em": {
+          "$ref": "#/$defs/Date"
+        }
+      }
+    },
+    "FanMontado": {
+      "description": "Um fan físico no gabinete. sentido: entrada (ar frio entra) ou saida (ar quente sai). tamanho_mm exige fonte. retirado: o fan de fábrica que sai do lugar (não é desenhado).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "componente",
+        "montagem"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "componente": {
+          "$ref": "#/$defs/Id"
+        },
+        "rotulo": {
+          "type": "string"
+        },
+        "montagem": {
+          "$ref": "#/$defs/Id"
+        },
+        "sentido": {
+          "enum": [
+            "entrada",
+            "saida"
+          ]
+        },
+        "tamanho_mm": {
+          "type": "number",
+          "minimum": 0
+        },
+        "fonte": {
+          "$ref": "#/$defs/Id"
+        },
+        "no_radiador": {
+          "type": "boolean"
+        },
+        "retirado": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Montagem": {
+      "description": "Decisão de montagem aprovada (radiador) e fans do gabinete com o sentido do ar.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "radiador": {
+          "$ref": "#/$defs/MontagemRadiador"
+        },
+        "fans": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FanMontado"
+          }
+        }
+      }
+    }
+  }
+}

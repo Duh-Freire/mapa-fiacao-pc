@@ -1,0 +1,190 @@
+{
+  "dimensoes_mm": {
+    "altura": 86,
+    "fonte": "msi-a600dn-datasheet",
+    "largura": 150,
+    "nota": "o lado de 150 mm é a largura ATX; o datasheet (p. 1) e a página escrevem 150 × 140 × 86 mm (DxWxH), ordem invertida em relação à A850GL",
+    "profundidade": 140
+  },
+  "marca": "MSI",
+  "modelo": "MAG A600DN",
+  "modular": false,
+  "nome": "Fonte MSI MAG A600DN",
+  "nome_curto": "A600DN",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "atx24",
+      "nome": "24 pinos",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx_24pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a600dn-datasheet",
+        "texto": "Plugue CPU 4+4: junte as duas metades para 8 pinos; em placa com CPU de 4 pinos, use uma metade."
+      },
+      "id": "cpu_eps",
+      "nome": "CPU 4+4",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "eps_cpu_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a600dn-datasheet",
+        "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+      },
+      "id": "pcie1",
+      "nome": "PCIe 6+2 (1)",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a600dn-datasheet",
+        "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+      },
+      "id": "pcie2",
+      "nome": "PCIe 6+2 (2)",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "molex1",
+      "nome": "Molex 1",
+      "papel": "header",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "molex_4pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "molex2",
+      "nome": "Molex 2",
+      "papel": "header",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "molex_4pin"
+    }
+  ],
+  "potencia_w": {
+    "fonte": "msi-a600dn-datasheet",
+    "valor": 600
+  },
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página oficial MSI MAG A600DN, aba Specification: 600 W, não modular, 80 PLUS Standard; 1 × ATX 24 pinos, 1 × EPS 4+4, 2 × PCI-E 6+2, 5 × SATA, 2 × periférico 4 pinos (Molex), 1 × FDD 4 pinos; dimensões \"150mm x 140mm x 86mm\" (DxWxH).",
+      "id": "msi-a600dn-spec",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.msi.com/Power-Supply/MAG-A600DN/Specification"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Datasheet MSI MAG A600DN (gerado em 05/03/2024), p. 1: 600 W, não modular; ATX 24 pinos 1, EPS (4+4 pin) 1, PCI-E (6+2 pin) 2, SATA 5, Molex 2, FDD 1; dimensões \"150mm x 140mm x 86mm\" (DxWxH); +12V1 25 A e +12V2 25 A, 576 W no +12 V. P. 2: tabela de conectores com as mesmas quantidades.",
+      "id": "msi-a600dn-datasheet",
+      "pagina": "1-2",
+      "tipo": "manual",
+      "url": "https://storage-asset.msi.com/datasheet/power-supply/global/MAG-A600DN.pdf"
+    }
+  ],
+  "tipo": "fonte"
+}

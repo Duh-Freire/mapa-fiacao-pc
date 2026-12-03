@@ -1,0 +1,61 @@
+# Teste ponta a ponta (27/11/2026): Gigabyte B550M AORUS ELITE + Montech X3 MESH + Rise Mode RM-WCB-04-ARGB
+# + fonte MSI MAG A650BN + placa de vídeo ASRock RX 6600 Challenger D. Alimenta o desenho em escala (schema 1.2).
+# Nenhum valor elétrico é escrito aqui: tensões e correntes vêm do catálogo (peças confirmadas pelo usuário
+# e assinadas no aceite de teste_e2e/build_aceito.json) ou ficam "não verificado". As medidas (mm) também vêm
+# do catálogo, cada uma com a sua fonte; o que não tem fonte (radiador, bomba) fica sem medida e é desenhado
+# tracejado. As fontes abaixo só documentam de onde vêm a regra de BIOS e as observações do usuário.
+
+build teste-e2e-b550m "Teste ponta a ponta: B550M AORUS ELITE + X3 MESH" 2026-11-26
+observacoes "PC desmontado: todas as ligações planejadas (pendentes). Dados da placa, fonte e gabinete confirmados pelo usuário em 26/11/2026. Decisão de montagem do radiador aprovada em 27/11/2026."
+
+# --- fontes que não vêm do catálogo ---
+fonte gb-1201-p32 = pesquisa_fabricante | descricao="Manual Rev. 1201: Smart Fan 5 > Fan Control Mode; Voltage recomendado para fan de 3 pinos." | url=https://download.gigabyte.com/FileList/Manual/mb_manual_b550m-aorus-elite_e_1201.pdf | pagina=32 | data=2026-11-26 | confirmado_por=usuario | confirmado_em=2026-11-26
+fonte montech-x3-mesh = pesquisa_fabricante | descricao="Página oficial X3 MESH: 6 fans RGB fixos ('RGB Molex', não endereçável), botão LED. Sem manual publicado." | url=https://www.montechpc.com/x3-mesh | data=2026-11-26 | confirmado_por=usuario | confirmado_em=2026-11-26
+fonte obs-usuario-e2e = observacao_usuario | descricao="Usuário (teste 26/11/2026): cabos dos fans do X3 MESH terminam num Molex, com o botão LED no mesmo chicote; placa rev. 1.0–1.2." | data=2026-11-26
+
+# --- componentes (placa, fonte, gabinete, placa de vídeo e chicote vêm do catálogo; BIOS ainda desconhecida) ---
+componente mb       = Gigabyte | B550M AORUS ELITE | rev=null | bios=desconhecida | nome_curto=placa-mãe
+componente gab      = Montech | X3 MESH | rev=null | nome_curto="X3 MESH"
+componente fonte    = MSI | MAG A650BN | rev=null | nome_curto=fonte
+componente gpu      = ASRock | RX 6600 Challenger D | rev=null | nome_curto="RX 6600 Challenger D"
+componente x3fans   = Montech | X3 MESH (chicote de fans) | rev=null | nome_curto="fans do X3"
+componente radiador = Rise Mode | RM-WCB-04-ARGB radiador | rev=null | nome_curto=radiador
+componente r1       = Rise Mode | RM-WCB-04-ARGB fan | rev=null | nome="Fan R1 do radiador" | nome_curto=R1
+componente r2       = Rise Mode | RM-WCB-04-ARGB fan | rev=null | nome="Fan R2 do radiador" | nome_curto=R2
+componente bomba    = Rise Mode | RM-WCB-04-ARGB bomba | rev=null | nome="Bomba Rise Mode (logo ARGB)" | nome_curto=bomba
+
+# --- ligações (PC desmontado: todas pendentes). A troca R1 -> SYS_FAN1 e R2 -> CPU_FAN vale para o desenho. ---
+ligar r1.motor -> mb.sys_fan1 | cabo="Motor do fan R1 (4 pinos)" | pendente | nota="Qualquer SYS_FAN livre serve."
+ligar r2.motor -> mb.cpu_fan | cabo="Motor do fan R2 (4 pinos)" | pendente | nota="Precisa ter fan aqui, senão o BIOS acusa falha de ventoinha."
+ligar bomba.motor -> mb.sys_fan2 | cabo="Energia da bomba (3 pinos)" | pendente | nota="Bomba de 3 pinos: no BIOS, SYS_FAN2 em modo Voltage."
+ligar r1.argb -> mb.d_led1 | cabo="ARGB do fan R1 (3 pinos, 5 V)" | pendente | nota="D_LED é 5 V. Nunca use LED_C nem LED_CPU (12 V): queima os LEDs."
+ligar r2.argb -> r1.argb_passagem | cabo="ARGB do fan R2" | pendente | nota="Encaixado na passagem do R1."
+ligar bomba.argb -> r2.argb_passagem | cabo="ARGB da logo da bomba" | pendente | nota="Encaixado na passagem do R2."
+ligar x3fans.molex -> fonte.molex1 | cabo="Molex do chicote dos fans do gabinete" | pendente | nota="LED RGB fixo, sem ligação na placa-mãe. O botão LED do topo vai no mesmo chicote."
+ligar fonte.atx24 -> mb.atx | cabo="24 pinos" | pendente
+ligar fonte.cpu_eps -> mb.atx_12v | cabo="CPU 4+4 pinos" | pendente
+ligar fonte.pcie1 -> gpu.pcie_8pin | cabo="PCIe 6+2, as duas partes juntas (1 × 8 pinos)" | pendente
+ligar gpu.pcie_x16 -> mb.pciex16 | cabo="Encaixe da placa de vídeo no slot" | pendente
+ligar gab.painel_f_panel -> mb.f_panel | cabo="Power, reset e LEDs do gabinete" | pendente
+ligar gab.painel_usb3 -> mb.f_u32 | cabo="USB 3.0 (19 pinos)" | pendente
+ligar gab.painel_usb2 -> mb.f_usb1 | cabo="USB 2.0 (2 portas, 9 pinos)" | pendente
+ligar gab.painel_audio -> mb.f_audio | cabo="HD AUDIO" | pendente
+
+cadeia ch-dled1 = mb.d_led1 : r1, r2, bomba
+
+bios mb | versoes=manual Rev. 1201 | menu=Smart Fan 5 > SYS_FAN2 > Fan Control Mode | config=Fan Control Mode | valor=Voltage | conferir_no_primeiro_boot | motivo="Bomba de 3 pinos no SYS_FAN2: o manual recomenda Voltage para fan de 3 pinos." | fonte=gb-1201-p32
+
+# --- decisão de montagem do radiador (aprovada pelo usuário em 27/11/2026; a opção frente foi avaliada) ---
+montagem radiador = topo | componente=radiador | aprovado_por=Teste | aprovado_em=2026-11-27
+opcao topo | titulo="A. Radiador no topo" | situacao=recomendada | resumo="Segue a ficha da Montech: o topo aceita radiador de 120/240 mm." | ponto="Os 3 fans de 140 mm da frente ficam como entrada de ar frio." | ponto="R1 e R2 no topo jogam o ar para fora; o fan traseiro também." | ponto="Os 2 fans de 120 mm do topo do X3 saem. Podem ir para o shroud (aceita 2 × 120 mm) ou ficar guardados." | ponto="Fluxo de ar (regra geral): entra 3 × 140 mm, sai 3 × 120 mm. Pressão levemente positiva: entra menos poeira." | ponto="A CPU recebe ar um pouco mais quente que na opção B, mas a placa de vídeo recebe ar frio da frente." | fonte=montech-x3-mesh-ficha | nota_fonte="Tabelas Radiator Support e Fan Support (acesso em 27/11/2026)."
+opcao frente | titulo="B. Radiador na frente" | situacao=nao_consta_na_ficha | resumo="Era a indicação inicial do usuário. A ficha da Montech não lista radiador na frente (só topo 120/240 e traseira 120)." | ponto="Os 3 fans de 140 mm da frente precisam sair; R1 e R2 viram a entrada de ar." | ponto="Os 2 fans de 120 mm do topo e o traseiro ficam como saída." | ponto="Fluxo de ar (regra geral): entra 2 × 120 mm, sai 3 × 120 mm. Pressão negativa: entra mais poeira pelas frestas." | ponto="A CPU recebe ar frio, mas o ar aquecido pelo radiador vai para a placa de vídeo e para os VRMs." | ponto="Só faça se conferir na peça: furação de 120 mm na frente, espessura do radiador com os fans e folga com a placa de vídeo (máx. 305 mm)." | fonte=montech-x3-mesh-ficha | nota_fonte="Mesma página. Regra geral = princípio de fluxo de ar, não medição desta montagem."
+
+# --- fans do gabinete e sentido do ar (opção aprovada: radiador no topo) ---
+fan fr1 = r1 | rotulo=R1 | montagem=topo | sentido=saida | no_radiador
+fan fr2 = r2 | rotulo=R2 | montagem=topo | sentido=saida | no_radiador
+fan ff1 = x3fans | rotulo=F1 | montagem=frente | sentido=entrada | tamanho=140 | fonte=montech-x3-mesh-ficha
+fan ff2 = x3fans | rotulo=F2 | montagem=frente | sentido=entrada | tamanho=140 | fonte=montech-x3-mesh-ficha
+fan ff3 = x3fans | rotulo=F3 | montagem=frente | sentido=entrada | tamanho=140 | fonte=montech-x3-mesh-ficha
+fan ft  = x3fans | rotulo=T | montagem=traseira | sentido=saida | tamanho=120 | fonte=montech-x3-mesh-ficha
+fan ft1 = x3fans | rotulo=T1 | montagem=topo | tamanho=120 | fonte=montech-x3-mesh-ficha | retirado
+fan ft2 = x3fans | rotulo=T2 | montagem=topo | tamanho=120 | fonte=montech-x3-mesh-ficha | retirado

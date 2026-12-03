@@ -1,0 +1,263 @@
+{
+  "bios_rules": [],
+  "build": {
+    "data": "2026-11-26",
+    "id": "sobrecarga-led",
+    "nome": "Teste sintético: sobrecarga de LED em cadeia",
+    "observacoes": "Fixture da regressão A3. Todos os números são sintéticos e não valem para hardware real."
+  },
+  "chains": [
+    {
+      "dispositivos": [
+        "led1",
+        "led2",
+        "led3"
+      ],
+      "id": "ch-teste",
+      "saida": {
+        "componente": "ctrl-teste",
+        "porta": "out1"
+      }
+    }
+  ],
+  "components": [
+    {
+      "catalogo": "manual",
+      "firmware": null,
+      "id": "ctrl-teste",
+      "marca": "Teste",
+      "modelo": "Controladora sintética",
+      "nome": "Controladora de teste",
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": "teste-sintetico",
+            "status": "verificado",
+            "valor": 10
+          },
+          "id": "out1",
+          "nome": "OUT1",
+          "papel": "header",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "teste-sintetico",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        }
+      ],
+      "revisao": null,
+      "tipo": "controladora"
+    },
+    {
+      "catalogo": "manual",
+      "firmware": null,
+      "id": "led1",
+      "marca": "Teste",
+      "modelo": "LED sintético",
+      "nome": "LED 1",
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": "teste-sintetico",
+            "status": "verificado",
+            "valor": 4
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "teste-sintetico",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": "teste-sintetico",
+            "status": "verificado",
+            "valor": 20
+          },
+          "id": "passagem",
+          "nome": "Passagem",
+          "papel": "passagem",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "teste-sintetico",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        }
+      ],
+      "revisao": null,
+      "tipo": "outro"
+    },
+    {
+      "catalogo": "manual",
+      "firmware": null,
+      "id": "led2",
+      "marca": "Teste",
+      "modelo": "LED sintético",
+      "nome": "LED 2",
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": "teste-sintetico",
+            "status": "verificado",
+            "valor": 4
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "teste-sintetico",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": "teste-sintetico",
+            "status": "verificado",
+            "valor": 20
+          },
+          "id": "passagem",
+          "nome": "Passagem",
+          "papel": "passagem",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "teste-sintetico",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        }
+      ],
+      "revisao": null,
+      "tipo": "outro"
+    },
+    {
+      "catalogo": "manual",
+      "firmware": null,
+      "id": "led3",
+      "marca": "Teste",
+      "modelo": "LED sintético",
+      "nome": "LED 3",
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": "teste-sintetico",
+            "status": "verificado",
+            "valor": 4
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "teste-sintetico",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        }
+      ],
+      "revisao": null,
+      "tipo": "outro"
+    }
+  ],
+  "connections": [
+    {
+      "cabo": "ARGB LED 1",
+      "destino": {
+        "componente": "ctrl-teste",
+        "porta": "out1"
+      },
+      "id": "lig-001",
+      "origem": {
+        "componente": "led1",
+        "porta": "argb"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "ARGB LED 2",
+      "destino": {
+        "componente": "led1",
+        "porta": "passagem"
+      },
+      "id": "lig-002",
+      "origem": {
+        "componente": "led2",
+        "porta": "argb"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "ARGB LED 3",
+      "destino": {
+        "componente": "led2",
+        "porta": "passagem"
+      },
+      "id": "lig-003",
+      "origem": {
+        "componente": "led3",
+        "porta": "argb"
+      },
+      "status": "feito"
+    }
+  ],
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Valores inventados só para testar a regra SOBRECARGA; não correspondem a nenhum componente real.",
+      "id": "teste-sintetico",
+      "pagina": null,
+      "tipo": "teste_sintetico",
+      "url": null
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+# Simulação com PC real (30/11/2026): PC novo que o montador vai montar.
+# Gigabyte B550M AORUS ELITE + gabinete Rise Mode Galaxy Glass M Mini Black (câmara dupla, sem fans de fábrica)
+# + fonte MSI MAG A650BN + water cooler Rise Mode RM-WCB-04-ARGB no topo + kit Rise Mode Magneto Pro Black ARGB
+# (2 fans na lateral; o 3º fan do kit sobra) + SSD NVMe no M.2 (sem cabo) + processador com vídeo integrado (sem
+# placa de vídeo). Nenhum valor elétrico ou medida é escrito aqui: tudo vem do catálogo, cada um com a sua fonte.
+# Respostas do montador (30/11/2026): fonte MAG A650BN; water cooler RM-WCB-04-ARGB com o radiador no topo; fans do
+# gabinete da Rise Mode (escolhido o Magneto Pro, 2 na lateral); fotos e conectores pesquisados na internet;
+# leitura da foto oficial do gabinete conferida.
+
+build pc-real-b550m-ggmn "PC real: B550M AORUS ELITE + Galaxy Glass M Mini + RM-WCB-04-ARGB" 2026-11-30
+observacoes "PC desmontado: ligações planejadas (a fazer na montagem). Sem placa de vídeo: o monitor vai na saída de vídeo da placa-mãe (processador com vídeo integrado). SSD NVMe no slot M.2, sem cabo. A placa tem 3 headers de fan: CPU_FAN (2 fans do radiador pelo cabo Y do kit), SYS_FAN1 (bomba) e SYS_FAN2 (2 Magneto encaixados). O conector de power, reset e LEDs do gabinete não está publicado: conferir na peça."
+
+# --- fonte que não vem do catálogo (regra de BIOS da bomba, confirmada na 1ª simulação) ---
+fonte gb-1201-p32 = pesquisa_fabricante | descricao="Manual Rev. 1201: Smart Fan 5 > Fan Control Mode; Voltage recomendado para fan de 3 pinos." | url=https://download.gigabyte.com/FileList/Manual/mb_manual_b550m-aorus-elite_e_1201.pdf | pagina=32 | data=2026-11-26 | confirmado_por=usuario | confirmado_em=2026-11-26
+
+componente mb       = Gigabyte | B550M AORUS ELITE | rev=null | bios=desconhecida | nome_curto=placa-mãe
+componente gab      = Rise Mode | Galaxy Glass M Mini Black RM-GA-GGMN-FB | rev=null | nome_curto="Galaxy Glass"
+componente fonte    = MSI | MAG A650BN | rev=null | nome_curto=A650BN
+componente radiador = Rise Mode | Water Cooler Black 240mm ARGB RM-WCB-04-ARGB radiador | rev=null | nome_curto=radiador
+componente r1       = Rise Mode | Water Cooler Black 240mm ARGB RM-WCB-04-ARGB fan | rev=null | nome="Fan R1 do radiador" | nome_curto=R1
+componente r2       = Rise Mode | Water Cooler Black 240mm ARGB RM-WCB-04-ARGB fan | rev=null | nome="Fan R2 do radiador" | nome_curto=R2
+componente bomba    = Rise Mode | Water Cooler Black 240mm ARGB RM-WCB-04-ARGB bomba | rev=null | nome="Bomba Rise Mode (logo ARGB)" | nome_curto=bomba
+componente l1       = Rise Mode | Magneto Pro Black ARGB RM-MAPRO-ARGB-B fan | rev=null | nome="Fan L1 (lateral, com o cabo A)" | nome_curto=L1
+componente l2       = Rise Mode | Magneto Pro Black ARGB RM-MAPRO-ARGB-B fan | rev=null | nome="Fan L2 (lateral, encaixado no L1)" | nome_curto=L2
+
+ligar r1.motor -> mb.cpu_fan | cabo="Fans do radiador pelo cabo Y do kit (4 pinos)" | planejada | nota="Como no manual do water cooler: os 2 fans juntos no CPU_FAN. Precisa ter fan aqui, senão o BIOS acusa falha de ventoinha."
+ligar r2.motor -> r1.motor_passagem | cabo="Fan R2 no outro ramo do cabo Y" | planejada
+ligar bomba.motor -> mb.sys_fan1 | cabo="Energia da bomba (3 pinos)" | planejada | nota="Bomba de 3 pinos: no BIOS, SYS_FAN1 em modo Voltage."
+ligar r1.argb -> mb.d_led1 | cabo="ARGB do water cooler (3 pinos, 5 V)" | planejada | nota="D_LED é 5 V. Nunca use LED_C nem LED_CPU (12 V): queima os LEDs."
+ligar r2.argb -> r1.argb_passagem | cabo="ARGB do fan R2" | planejada | nota="Encaixado na passagem do R1."
+ligar bomba.argb -> r2.argb_passagem | cabo="ARGB da logo da bomba" | planejada | nota="Encaixado na passagem do R2."
+ligar l1.motor -> mb.sys_fan2 | cabo="PWM do cabo A do Magneto Pro (4 pinos)" | planejada | nota="O cabo A sai do encaixe lateral do L1. O manual permite até 4 fans por cabo."
+ligar l2.motor -> l1.motor_passagem | cabo="L2 encaixado no L1 (PWM)" | planejada | nota="Encaixe lateral: sem cabo."
+ligar l1.argb -> mb.d_led2 | cabo="ARGB do cabo A do Magneto Pro (3 pinos, 5 V)" | planejada | nota="D_LED2 é 5 V. Nunca use LED_C nem LED_CPU (12 V)."
+ligar l2.argb -> l1.argb_passagem | cabo="L2 encaixado no L1 (ARGB)" | planejada | nota="Encaixe lateral: sem cabo."
+ligar fonte.atx24 -> mb.atx | cabo="24 pinos" | planejada
+ligar fonte.cpu_eps -> mb.atx_12v | cabo="CPU 4+4 pinos (as duas metades juntas)" | planejada
+ligar gab.painel_usb3 -> mb.f_u32 | cabo="USB 3.0 (19 pinos)" | planejada
+ligar gab.painel_usb2 -> mb.f_usb1 | cabo="USB 2.0 (2 portas, 9 pinos)" | planejada
+ligar gab.painel_audio -> mb.f_audio | cabo="HD AUDIO" | planejada
+
+cadeia ch-dled1 = mb.d_led1 : r1, r2, bomba
+
+bios mb | versoes=manual Rev. 1201 | menu=Smart Fan 5 > SYS_FAN1 > Fan Control Mode | config=Fan Control Mode | valor=Voltage | conferir_no_primeiro_boot | motivo="Bomba de 3 pinos no SYS_FAN1: o manual recomenda Voltage para fan de 3 pinos." | fonte=gb-1201-p32
+
+montagem radiador = topo | componente=radiador | aprovado_por=Montador | aprovado_em=2026-11-30
+opcao topo | titulo="A. Radiador no topo" | situacao=nao_consta_na_ficha | resumo="Escolha do montador. A página da Rise Mode não diz que tamanho de radiador cabe em cada posição; a foto oficial mostra 2 vagas de 120 mm lado a lado no topo." | ponto="R1 e R2 no topo jogam o ar quente para fora." | ponto="Os 2 Magneto Pro da lateral puxam ar frio; a traseira fica sem fan." | ponto="Antes de fixar, confira na peça: furação de 240 mm no topo e folga entre o radiador com os fans e a memória e os dissipadores da placa." | fonte=risemode-ggmn-fb-foto | nota_fonte="Foto oficial conferida pelo montador em 30/11/2026."
+
+fan fr1 = r1 | rotulo=R1 | montagem=topo | sentido=saida | no_radiador
+fan fr2 = r2 | rotulo=R2 | montagem=topo | sentido=saida | no_radiador
+fan fl1 = l1 | rotulo=L1 | montagem=lateral | sentido=entrada
+fan fl2 = l2 | rotulo=L2 | montagem=lateral | sentido=entrada

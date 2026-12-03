@@ -1,0 +1,406 @@
+{
+  "dimensoes_mm": {
+    "altura": 236,
+    "fonte": "msi-a520mapro-p5",
+    "largura": 200,
+    "nota": "mATX 23,6 cm × 20 cm; no desenho do manual a borda de 23,6 cm (a dos conectores traseiros) fica na vertical"
+  },
+  "form_factor": "mATX",
+  "ilustracao": {
+    "arquivo": "catalog/arte/msi_a520m-a-pro.svg",
+    "contorno": [
+      59.1,
+      98.8,
+      228.5,
+      298.8
+    ],
+    "fonte": "msi-a520mapro-p7",
+    "sha256": "4a9fafca724e2ead2744076abe2b387885257f4f80f504ec1dd96dbd5228ef9e"
+  },
+  "marca": "MSI",
+  "modelo": "B550M-A PRO",
+  "nome": "Placa-mãe MSI B550M-A PRO",
+  "pontos_ref": {
+    "socket_cpu": {
+      "referencia": "centro do processador no desenho do manual, p. 7 (início da cota de 50,89 mm até o slot de memória)",
+      "x": 112.3,
+      "y": 75.0
+    }
+  },
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 7 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 193.38,
+        "y": 108.09
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a520mapro-p12",
+        "texto": "Cabo de 24 pinos da fonte. Encaixa de um jeito só; confira que ficou firme."
+      },
+      "id": "atx_pwr1",
+      "nome": "ATX_PWR1",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx_24pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 7 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 47.01,
+        "y": 9.63
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a520mapro-p12",
+        "texto": "Conector do processador de 4 pinos: encaixe só uma metade do plugue CPU 4+4 da fonte; a outra metade fica solta."
+      },
+      "id": "cpu_pwr1",
+      "nome": "CPU_PWR1",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx12v_4pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 7 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 149.92,
+        "y": 7.61
+      },
+      "corrente_max_a": {
+        "fonte": "msi-a520mapro-p14",
+        "status": "verificado",
+        "valor": 1
+      },
+      "id": "cpu_fan1",
+      "nome": "CPU_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "msi-a520mapro-p14",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 7 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 43.45,
+        "y": 125.52
+      },
+      "corrente_max_a": {
+        "fonte": "msi-a520mapro-p14",
+        "status": "verificado",
+        "valor": 1
+      },
+      "id": "sys_fan1",
+      "nome": "SYS_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "msi-a520mapro-p14",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 7 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 17.85,
+        "y": 230.71
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a520mapro-p11",
+        "texto": "Cabo \"HD AUDIO\" do painel frontal."
+      },
+      "id": "jaud1",
+      "nome": "JAUD1",
+      "papel": "header",
+      "protocolo": "audio",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "audio_hd"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 7 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 186.15,
+        "y": 230.29
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a520mapro-p11",
+        "texto": "Power, reset e LEDs do gabinete (2×5, sem o pino 10). Os fios de LED têm + e −: siga o desenho do manual."
+      },
+      "id": "jfp1",
+      "nome": "JFP1",
+      "papel": "header",
+      "protocolo": "contato",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "f_panel"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 7 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 109.04,
+        "y": 230.37
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a520mapro-p13",
+        "texto": "Cabo grosso de 19 pinos (USB 3.2 Gen 1) do painel frontal."
+      },
+      "id": "jusb3",
+      "nome": "JUSB3",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 7 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 65.67,
+        "y": 230.71
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a520mapro-p13",
+        "texto": "Duas portas USB 2.0 do painel num conector só."
+      },
+      "id": "jusb1",
+      "nome": "JUSB1",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 7 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 82.2,
+        "y": 230.71
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a520mapro-p13",
+        "texto": "Duas portas USB 2.0 do painel num conector só."
+      },
+      "id": "jusb2",
+      "nome": "JUSB2",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do slot PCI_E2 no desenho do manual, p. 7 (mm do canto superior esquerdo da placa); medido no vetor do manual em 01/12/2026",
+        "x": 85.5,
+        "y": 183.01
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a520mapro-p3",
+        "texto": "Slot comprido PCI_E2 (PCIe 4.0 x16), abaixo do slot curto PCI_E1 (x1)."
+      },
+      "id": "pci_e2",
+      "nome": "PCI_E2",
+      "papel": "header",
+      "protocolo": "nenhum",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_slot_x16"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M-A PRO / A520M-A PRO (inglês), p. 3: especificações das duas placas, que dividem o manual e o desenho; 1 slot PCIe x16 (PCIe 4.0/3.0 na B550M-A PRO, 3.0 na A520M-A PRO) e 1 slot PCIe x1.",
+      "id": "msi-a520mapro-p3",
+      "pagina": "3",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550M-APRO_A520M-APRO100x150.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M-A PRO / A520M-A PRO, p. 5: formato mATX, 9,3 in × 7,9 in (23,6 cm × 20 cm).",
+      "id": "msi-a520mapro-p5",
+      "pagina": "5",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550M-APRO_A520M-APRO100x150.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M-A PRO / A520M-A PRO, p. 7: vista superior da placa (desenho vetorial usado na ilustração e nas coordenadas) e cota de 50,89 mm do centro do processador ao slot de memória mais próximo.",
+      "id": "msi-a520mapro-p7",
+      "pagina": "7",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550M-APRO_A520M-APRO100x150.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M-A PRO / A520M-A PRO, p. 11: painel frontal JFP1 (2×5, pino 10 sem pino; Power LED, HDD LED, Reset, Power Switch) e áudio frontal JAUD1.",
+      "id": "msi-a520mapro-p11",
+      "pagina": "11",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550M-APRO_A520M-APRO100x150.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M-A PRO / A520M-A PRO, p. 12: ATX_PWR1 de 24 pinos e CPU_PWR1 de 4 pinos (2× Ground, 2× +12V).",
+      "id": "msi-a520mapro-p12",
+      "pagina": "12",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550M-APRO_A520M-APRO100x150.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M-A PRO / A520M-A PRO, p. 13: JUSB3 (USB 3.2 Gen1, 20 posições, pino 20 sem pino) e JUSB1/JUSB2 (USB 2.0, 2×5, pino 9 sem pino).",
+      "id": "msi-a520mapro-p13",
+      "pagina": "13",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550M-APRO_A520M-APRO100x150.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M-A PRO / A520M-A PRO, p. 14: CPU_FAN1 e SYS_FAN1 em modo PWM, saída constante de 12 V, máximo de 1 A / 12 W cada.",
+      "id": "msi-a520mapro-p14",
+      "pagina": "14",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550M-APRO_A520M-APRO100x150.pdf"
+    }
+  ],
+  "tipo": "placa_mae"
+}

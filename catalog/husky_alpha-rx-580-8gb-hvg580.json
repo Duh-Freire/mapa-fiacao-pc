@@ -1,0 +1,82 @@
+{
+  "dimensoes_mm": {
+    "altura": 114,
+    "fonte": "husky-hvg580-kabum",
+    "largura": 226,
+    "nota": "comprimento × altura × espessura",
+    "profundidade": 44
+  },
+  "marca": "Husky",
+  "modelo": "Alpha RX 580 8GB HVG580",
+  "nome": "Placa de vídeo Husky Alpha AMD Radeon RX 580 8GB",
+  "nome_curto": "RX 580",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "husky-hvg580-kabum",
+        "texto": "Conector de 6 pinos: use só a parte de 6 pinos do cabo PCIe 6+2 da fonte (a de 2 pinos fica solta)."
+      },
+      "id": "pcie_6pin",
+      "nome": "Energia 6 pinos",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_6pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "husky-hvg580-kabum",
+        "texto": "Encaixe no slot PCIe x16 de cima; a energia vem também do conector de 6 pinos."
+      },
+      "id": "pcie_x16",
+      "nome": "Encaixe PCIe x16",
+      "papel": "plugue",
+      "protocolo": "nenhum",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_slot_x16"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página do produto na KaBuM (a Husky é marca da KaBuM, sem site próprio), lida no navegador: Husky Alpha RX 580 8GB GDDR5, modelo HVG580, PCI Express 3.0 x16, alimentação 6 pinos, dimensões 226 x 114 x 44 mm. A página não traz fonte recomendada.",
+      "id": "husky-hvg580-kabum",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.kabum.com.br/produto/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580"
+    }
+  ],
+  "tipo": "placa_video"
+}

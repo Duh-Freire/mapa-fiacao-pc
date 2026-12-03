@@ -1,0 +1,85 @@
+{
+  "dimensoes_mm": {
+    "altura": 120,
+    "fonte": "msi-a12-spec",
+    "largura": 120,
+    "profundidade": 25
+  },
+  "iluminacao": "argb",
+  "marca": "MSI",
+  "modelo": "MAG CORELIQUID A12 fan",
+  "nome": "Fan do MSI MAG CORELIQUID A12",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": "msi-a12-spec",
+        "status": "verificado",
+        "valor": 0.33
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-a12-spec",
+        "texto": "Fans do radiador no CPU_FAN."
+      },
+      "id": "motor",
+      "nome": "Motor (4 pinos PWM)",
+      "papel": "plugue",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "argb",
+      "nome": "ARGB (3 pinos, 5 V)",
+      "papel": "plugue",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "msi-a12-spec",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Páginas oficiais de especificação do MAG CORELIQUID A12 240 e 360, lidas em 01/12/2026 (iguais na bomba e no fan): bomba com conector 3-PIN Header e ARGB 5V 3-PIN Header, corrente nominal 0,21 A ± 0,042, corrente em carga 0,3 A (0,33 A máx.), 3,6 W (3,96 W máx.); fan com ARGB 5V 3-PIN Header e cabo PWM, 0,33 A máx., 3,96 W máx., 120 × 120 × 25 mm; radiador 277 × 120 × 27 mm (240, 2 fans) ou 397 × 120 × 27 mm (360, 3 fans). A página principal indica o header PUMP FAN para a bomba e CPU FAN para os fans.",
+      "id": "msi-a12-spec",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://us.msi.com/Liquid-Cooling/MAG-CORELIQUID-A12-240/Specification"
+    }
+  ],
+  "tamanho_mm": 120,
+  "tipo": "fan"
+}

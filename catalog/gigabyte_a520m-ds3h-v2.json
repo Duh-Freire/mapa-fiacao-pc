@@ -1,0 +1,397 @@
+{
+  "dimensoes_mm": {
+    "altura": 244,
+    "fonte": "gb-a520mds3hv2-1101-p8",
+    "largura": 244,
+    "nota": "Micro ATX 24,4 cm × 24,4 cm"
+  },
+  "form_factor": "mATX",
+  "ilustracao": {
+    "arquivo": "catalog/arte/gigabyte_a520m-ds3h-v2.svg",
+    "contorno": [
+      53.0,
+      109.5,
+      354.5,
+      410.8
+    ],
+    "fonte": "gb-a520mds3hv2-1101-p4",
+    "sha256": "b480be13ff10e460ccde9f40df7d35d6828f4cba7ef8177042d1e6d8ed4293d3"
+  },
+  "marca": "Gigabyte",
+  "modelo": "A520M DS3H V2",
+  "nome": "Placa-mãe Gigabyte A520M DS3H V2",
+  "pontos_ref": {
+    "socket_cpu": {
+      "referencia": "centro do socket AM4 (quadrado central) no desenho do manual, p. 4",
+      "x": 119.8,
+      "y": 74.3
+    }
+  },
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 234.08,
+        "y": 75.79
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-a520mds3hv2-1101-p15",
+        "texto": "Encaixa de um jeito só; confira que ficou firme."
+      },
+      "id": "atx",
+      "nome": "ATX",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx_24pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 49.67,
+        "y": 4.19
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-a520mds3hv2-1101-p15",
+        "texto": "Junte as duas metades 4+4. Sem esse cabo o PC não liga."
+      },
+      "id": "atx_12v",
+      "nome": "ATX_12V",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "eps_cpu_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 159.93,
+        "y": 148.21
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-a520mds3hv2-1101-p16",
+        "texto": "Fan de 4 pinos; o controle de velocidade precisa de fan com controle."
+      },
+      "id": "cpu_fan",
+      "nome": "CPU_FAN",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 65.06,
+        "y": 237.11
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "sys_fan1",
+      "nome": "SYS_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 22.7,
+        "y": 236.19
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-a520mds3hv2-1101-p17",
+        "texto": "Cabo \"HD AUDIO\"; a posição 8 não tem pino e serve de guia."
+      },
+      "id": "f_audio",
+      "nome": "F_AUDIO",
+      "papel": "header",
+      "protocolo": "audio",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "audio_hd"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 181.19,
+        "y": 238.17
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-a520mds3hv2-1101-p18",
+        "texto": "Power, reset e LEDs do gabinete. Os fios têm + e −: siga o desenho do manual."
+      },
+      "id": "f_panel",
+      "nome": "F_PANEL",
+      "papel": "header",
+      "protocolo": "contato",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "f_panel"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 150.35,
+        "y": 237.21
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-a520mds3hv2-1101-p19",
+        "texto": "Cabo grosso de 19 pinos; a posição 20 não tem pino e serve de guia."
+      },
+      "id": "f_u32",
+      "nome": "F_U32",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, estilo setas) em 01/12/2026",
+        "x": 121.72,
+        "y": 236.42
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-a520mds3hv2-1101-p19",
+        "texto": "As 2 portas USB 2.0 do painel num conector só; a posição 9 não tem pino e serve de guia."
+      },
+      "id": "f_usb1",
+      "nome": "F_USB1",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do slot PCIEX16 no desenho do manual, p. 4 (mm do canto superior esquerdo da placa); medido no vetor do manual em 01/12/2026",
+        "x": 85.57,
+        "y": 162.58
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-a520mds3hv2-1101-p6",
+        "texto": "Slot comprido de cima (PCIEX16, do processador)."
+      },
+      "id": "pciex16",
+      "nome": "PCIEX16",
+      "papel": "header",
+      "protocolo": "nenhum",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_slot_x16"
+    }
+  ],
+  "revisao": null,
+  "revisao_candidatas": [
+    "1.1"
+  ],
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual A520M DS3H V2 Rev. 1101, p. 4: vista superior da placa (desenho vetorial usado na ilustração e nas coordenadas).",
+      "id": "gb-a520mds3hv2-1101-p4",
+      "pagina": "4",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-ds3h-v2_1101_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1101, p. 6: 1 slot PCIe x16 do processador (PCIe 3.0) e 1 PCIe x1 do chipset.",
+      "id": "gb-a520mds3hv2-1101-p6",
+      "pagina": "6",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-ds3h-v2_1101_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1101, p. 8: Micro ATX de 24,4 cm × 24,4 cm.",
+      "id": "gb-a520mds3hv2-1101-p8",
+      "pagina": "8",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-ds3h-v2_1101_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1101, p. 15: ATX de 24 pinos e ATX_12V de 8 pinos; sem o 12 V o PC não liga.",
+      "id": "gb-a520mds3hv2-1101-p15",
+      "pagina": "15",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-ds3h-v2_1101_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1101, p. 16: CPU_FAN e SYS_FAN1 de 4 pinos; o manual não dá limite de corrente.",
+      "id": "gb-a520mds3hv2-1101-p16",
+      "pagina": "16",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-ds3h-v2_1101_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1101, p. 17: F_AUDIO, áudio do painel frontal (HD Audio), posição 8 sem pino.",
+      "id": "gb-a520mds3hv2-1101-p17",
+      "pagina": "17",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-ds3h-v2_1101_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1101, p. 18: F_PANEL (power, reset, LEDs, alto-falante e sensor de abertura).",
+      "id": "gb-a520mds3hv2-1101-p18",
+      "pagina": "18",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-ds3h-v2_1101_e.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Rev. 1101, p. 19: F_U32 (USB 3.2 Gen 1, 19 pinos) e F_USB1 (USB 2.0).",
+      "id": "gb-a520mds3hv2-1101-p19",
+      "pagina": "19",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-ds3h-v2_1101_e.pdf"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    }
+  ],
+  "tipo": "placa_mae"
+}

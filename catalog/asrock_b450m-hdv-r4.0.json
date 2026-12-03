@@ -1,0 +1,454 @@
+{
+  "dimensoes_mm": {
+    "altura": 230,
+    "fonte": "asr-b450mhdv-site",
+    "largura": 201,
+    "nota": "Micro ATX 23,0 cm × 20,1 cm; no desenho a borda de 23,0 cm (a dos conectores traseiros) fica na vertical"
+  },
+  "form_factor": "mATX",
+  "ilustracao": {
+    "arquivo": "catalog/arte/asrock_b450m-hdv-r4.0.svg",
+    "contorno": [
+      92.2,
+      133.1,
+      338.9,
+      416.1
+    ],
+    "fonte": "asr-b450mhdv-p6",
+    "sha256": "34a39645afa160d2b6056a79282a2da27f62c01cf4aca77558755804bdb9e4ed"
+  },
+  "marca": "ASRock",
+  "modelo": "B450M-HDV R4.0",
+  "nome": "Placa-mãe ASRock B450M-HDV R4.0",
+  "pontos_ref": {
+    "socket_cpu": {
+      "referencia": "centro do processador (quadrado central do SOCKET AM4) no desenho do manual, p. 6",
+      "x": 108.5,
+      "y": 89.9
+    }
+  },
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 6 (PDF p. 11) (mm do canto superior esquerdo da placa); medido à mão no vetor do manual em 01/12/2026, seguindo a linha guia numerada até o conector (o desenho não tem texto: rótulos e números vêm em contorno)",
+        "x": 191.13,
+        "y": 90.31
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asr-b450mhdv-p28",
+        "texto": "Cabo de 24 pinos da fonte. Encaixa de um jeito só."
+      },
+      "id": "atxpwr1",
+      "nome": "ATXPWR1",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx_24pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 6 (PDF p. 11) (mm do canto superior esquerdo da placa); medido à mão no vetor do manual em 01/12/2026, seguindo a linha guia numerada até o conector (o desenho não tem texto: rótulos e números vêm em contorno)",
+        "x": 34.46,
+        "y": 19.72
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asr-b450mhdv-p29",
+        "texto": "Conector do processador de 4 pinos: encaixe só uma metade do plugue CPU 4+4 da fonte."
+      },
+      "id": "atx12v1",
+      "nome": "ATX12V1",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx12v_4pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 6 (PDF p. 11) (mm do canto superior esquerdo da placa); medido à mão no vetor do manual em 01/12/2026, seguindo a linha guia numerada até o conector (o desenho não tem texto: rótulos e números vêm em contorno)",
+        "x": 148.71,
+        "y": 17.2
+      },
+      "corrente_max_a": {
+        "fonte": "asr-b450mhdv-p4",
+        "status": "verificado",
+        "valor": 1
+      },
+      "id": "cpu_fan1",
+      "nome": "CPU_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "asr-b450mhdv-p28",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 6 (PDF p. 11) (mm do canto superior esquerdo da placa); medido à mão no vetor do manual em 01/12/2026, seguindo a linha guia numerada até o conector (o desenho não tem texto: rótulos e números vêm em contorno)",
+        "x": 38.13,
+        "y": 150.33
+      },
+      "corrente_max_a": {
+        "fonte": "asr-b450mhdv-p4",
+        "status": "verificado",
+        "valor": 1
+      },
+      "id": "cha_fan1",
+      "nome": "CHA_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "asr-b450mhdv-p28",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 6 (PDF p. 11) (mm do canto superior esquerdo da placa); medido à mão no vetor do manual em 01/12/2026, seguindo a linha guia numerada até o conector (o desenho não tem texto: rótulos e números vêm em contorno)",
+        "x": 48.32,
+        "y": 222.54
+      },
+      "corrente_max_a": {
+        "fonte": "asr-b450mhdv-p4",
+        "status": "verificado",
+        "valor": 1
+      },
+      "guia": {
+        "fonte": "asr-b450mhdv-p28",
+        "texto": "Header de 3 pinos (controle por tensão): fan de 4 pinos gira, mas sem PWM."
+      },
+      "id": "cha_fan2",
+      "nome": "CHA_FAN2",
+      "papel": "header",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "fan_3pin_dc"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 6 (PDF p. 11) (mm do canto superior esquerdo da placa); medido à mão no vetor do manual em 01/12/2026, seguindo a linha guia numerada até o conector (o desenho não tem texto: rótulos e números vêm em contorno)",
+        "x": 185.1,
+        "y": 223.72
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asr-b450mhdv-p26",
+        "texto": "Power, reset e LEDs do gabinete (9 pinos). Os fios de LED têm + e −: siga o desenho do manual."
+      },
+      "id": "panel1",
+      "nome": "PANEL1",
+      "papel": "header",
+      "protocolo": "contato",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "f_panel"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 6 (PDF p. 11) (mm do canto superior esquerdo da placa); medido à mão no vetor do manual em 01/12/2026, seguindo a linha guia numerada até o conector (o desenho não tem texto: rótulos e números vêm em contorno)",
+        "x": 14.58,
+        "y": 221.32
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asr-b450mhdv-p27",
+        "texto": "Cabo \"HD AUDIO\" do painel frontal."
+      },
+      "id": "hd_audio1",
+      "nome": "HD_AUDIO1",
+      "papel": "header",
+      "protocolo": "audio",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "audio_hd"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 6 (PDF p. 11) (mm do canto superior esquerdo da placa); medido à mão no vetor do manual em 01/12/2026, seguindo a linha guia numerada até o conector (o desenho não tem texto: rótulos e números vêm em contorno)",
+        "x": 193.33,
+        "y": 144.03
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asr-b450mhdv-p27",
+        "texto": "Cabo grosso de 19 pinos (USB 3.2 Gen1) do painel frontal."
+      },
+      "id": "usb3_5_6",
+      "nome": "USB3_5_6",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 6 (PDF p. 11) (mm do canto superior esquerdo da placa); medido à mão no vetor do manual em 01/12/2026, seguindo a linha guia numerada até o conector (o desenho não tem texto: rótulos e números vêm em contorno)",
+        "x": 185.75,
+        "y": 170.12
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asr-b450mhdv-p27",
+        "texto": "Duas portas USB 2.0 do painel num conector só."
+      },
+      "id": "usb_3_4",
+      "nome": "USB_3_4",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 6 (PDF p. 11) (mm do canto superior esquerdo da placa); medido à mão no vetor do manual em 01/12/2026, seguindo a linha guia numerada até o conector (o desenho não tem texto: rótulos e números vêm em contorno)",
+        "x": 194.55,
+        "y": 170.16
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asr-b450mhdv-p27",
+        "texto": "Duas portas USB 2.0 do painel num conector só."
+      },
+      "id": "usb_5_6",
+      "nome": "USB_5_6",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 6 (PDF p. 11) (mm do canto superior esquerdo da placa); medido à mão no vetor do manual em 01/12/2026, seguindo a linha guia numerada até o conector (o desenho não tem texto: rótulos e números vêm em contorno)",
+        "x": 98.9,
+        "y": 183.2
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asr-b450mhdv-p24",
+        "texto": "Slot comprido PCIE2 (x16), abaixo do slot curto PCIE1 (x1)."
+      },
+      "id": "pcie2",
+      "nome": "PCIE2",
+      "papel": "header",
+      "protocolo": "nenhum",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_slot_x16"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual v1.1, p. 4: CPU_FAN de 4 pinos até 1 A (12 W); 2 conectores de fan do gabinete (1 de 3 pinos, 1 de 4 pinos), até 1 A (12 W).",
+      "id": "asr-b450mhdv-p4",
+      "pagina": "4 (PDF p. 9)",
+      "tipo": "manual",
+      "url": "https://download.asrock.com/Manual/B450M-HDV%20R4.0.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual v1.1, p. 6-7: layout da placa (desenho vetorial usado na ilustração e nas coordenadas) e lista numerada dos conectores.",
+      "id": "asr-b450mhdv-p6",
+      "pagina": "6-7 (PDF p. 11-12)",
+      "tipo": "manual",
+      "url": "https://download.asrock.com/Manual/B450M-HDV%20R4.0.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual v1.1, p. 24: PCIE2 é o slot PCIe 3.0 x16 (placa de vídeo); PCIE1 é x1.",
+      "id": "asr-b450mhdv-p24",
+      "pagina": "24 (PDF p. 29)",
+      "tipo": "manual",
+      "url": "https://download.asrock.com/Manual/B450M-HDV%20R4.0.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual v1.1, p. 26: PANEL1 de 9 pinos (PWRBTN, RESET, PLED, HDLED).",
+      "id": "asr-b450mhdv-p26",
+      "pagina": "26 (PDF p. 31)",
+      "tipo": "manual",
+      "url": "https://download.asrock.com/Manual/B450M-HDV%20R4.0.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual v1.1, p. 27: USB_3_4 e USB_5_6 (USB 2.0, 9 pinos), USB3_5_6 (USB 3.2 Gen1, 19 pinos) e HD_AUDIO1.",
+      "id": "asr-b450mhdv-p27",
+      "pagina": "27 (PDF p. 32)",
+      "tipo": "manual",
+      "url": "https://download.asrock.com/Manual/B450M-HDV%20R4.0.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual v1.1, p. 28: CHA_FAN1 de 4 pinos e CHA_FAN2 de 3 pinos; CPU_FAN1 de 4 pinos com +12V no pino 2; ATXPWR1 de 24 pinos.",
+      "id": "asr-b450mhdv-p28",
+      "pagina": "28 (PDF p. 33)",
+      "tipo": "manual",
+      "url": "https://download.asrock.com/Manual/B450M-HDV%20R4.0.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual v1.1, p. 29: ATX12V1 de 4 pinos.",
+      "id": "asr-b450mhdv-p29",
+      "pagina": "29 (PDF p. 34)",
+      "tipo": "manual",
+      "url": "https://download.asrock.com/Manual/B450M-HDV%20R4.0.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página oficial da ASRock B450M-HDV R4.0, aba Specification, aberta no navegador em 01/12/2026: \"Micro ATX Form Factor: 9.0-in x 7.9-in, 23.0 cm x 20.1 cm\" (o manual não traz a medida).",
+      "id": "asr-b450mhdv-site",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.asrock.com/mb/AMD/B450M-HDV%20R4.0/index.asp#Specification"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    }
+  ],
+  "tipo": "placa_mae"
+}

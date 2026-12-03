@@ -1,0 +1,686 @@
+{
+  "dimensoes_mm": {
+    "altura": 244,
+    "fonte": "msi-vdhwifi-p19",
+    "largura": 244,
+    "nota": "Micro-ATX 244 mm × 244 mm"
+  },
+  "form_factor": "mATX",
+  "ilustracao": {
+    "arquivo": "catalog/arte/msi_b550m-pro-vdh-wifi.svg",
+    "contorno": [
+      90.7,
+      143.4,
+      304.8,
+      356.8
+    ],
+    "fonte": "msi-vdhwifi-p26",
+    "sha256": "c9bc4c4bd7cc063248b987bcaac94670a700c877c51b4034955cb627f3cccfbe"
+  },
+  "marca": "MSI",
+  "modelo": "B550M PRO-VDH WIFI",
+  "nome": "Placa-mãe MSI B550M PRO-VDH WIFI",
+  "pontos_ref": {
+    "socket_cpu": {
+      "referencia": "ponta da linha guia \"Processor Socket\" no centro do processador, desenho do manual p. 26",
+      "x": 122.8,
+      "y": 72.4
+    }
+  },
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 237.54,
+        "y": 69.8
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p37",
+        "texto": "Cabo de 24 pinos da fonte. Encaixa de um jeito só; confira que ficou firme."
+      },
+      "id": "atx_pwr1",
+      "nome": "ATX_PWR1",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx_24pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 47.61,
+        "y": 6.51
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p37",
+        "texto": "Plugue CPU de 8 pinos (as duas metades do 4+4 juntas)."
+      },
+      "id": "cpu_pwr1",
+      "nome": "CPU_PWR1",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "eps_cpu_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 154.79,
+        "y": 5.19
+      },
+      "corrente_max_a": {
+        "fonte": "msi-vdhwifi-p41",
+        "status": "verificado",
+        "valor": 2
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p41",
+        "texto": "Modo automático: reconhece fan PWM ou DC. Até 2 A."
+      },
+      "id": "cpu_fan1",
+      "nome": "CPU_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 225.46,
+        "y": 5.19
+      },
+      "corrente_max_a": {
+        "fonte": "msi-vdhwifi-p41",
+        "status": "verificado",
+        "valor": 3
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p41",
+        "texto": "Header da bomba do water cooler, modo PWM, até 3 A."
+      },
+      "id": "pump_fan1",
+      "nome": "PUMP_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "msi-vdhwifi-p41",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 238.63,
+        "y": 22.51
+      },
+      "corrente_max_a": {
+        "fonte": "msi-vdhwifi-p41",
+        "status": "verificado",
+        "valor": 1
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p41",
+        "texto": "Sai de fábrica em modo DC (até 1 A). Fan PWM de 4 pinos também gira; para controle PWM, troque o modo no BIOS (Hardware Monitor)."
+      },
+      "id": "sys_fan1",
+      "nome": "SYS_FAN1",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 238.38,
+        "y": 109.4
+      },
+      "corrente_max_a": {
+        "fonte": "msi-vdhwifi-p41",
+        "status": "verificado",
+        "valor": 1
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p41",
+        "texto": "Sai de fábrica em modo DC (até 1 A). Fan PWM de 4 pinos também gira; para controle PWM, troque o modo no BIOS (Hardware Monitor)."
+      },
+      "id": "sys_fan2",
+      "nome": "SYS_FAN2",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 75.12,
+        "y": 238.34
+      },
+      "corrente_max_a": {
+        "fonte": "msi-vdhwifi-p41",
+        "status": "verificado",
+        "valor": 1
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p41",
+        "texto": "Sai de fábrica em modo DC (até 1 A). Fan PWM de 4 pinos também gira; para controle PWM, troque o modo no BIOS (Hardware Monitor)."
+      },
+      "id": "sys_fan3",
+      "nome": "SYS_FAN3",
+      "papel": "header",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 223.32,
+        "y": 239.24
+      },
+      "corrente_max_a": {
+        "fonte": "msi-vdhwifi-p45",
+        "status": "verificado",
+        "valor": 3
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p45",
+        "texto": "Fita ou fan ARGB de 5 V (+5V/Data/Ground), até 75 LEDs. Nunca no JRGB (12 V): queima os LEDs."
+      },
+      "id": "jrainbow1",
+      "nome": "JRAINBOW1",
+      "papel": "header",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "msi-vdhwifi-p44",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 215.05,
+        "y": 6.34
+      },
+      "corrente_max_a": {
+        "fonte": "msi-vdhwifi-p45",
+        "status": "verificado",
+        "valor": 3
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p45",
+        "texto": "Fita ou fan ARGB de 5 V (+5V/Data/Ground), até 75 LEDs. Nunca no JRGB (12 V): queima os LEDs."
+      },
+      "id": "jrainbow2",
+      "nome": "JRAINBOW2",
+      "papel": "header",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "msi-vdhwifi-p44",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 43.33,
+        "y": 238.8
+      },
+      "corrente_max_a": {
+        "fonte": "msi-vdhwifi-p43",
+        "status": "verificado",
+        "valor": 3
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p43",
+        "texto": "Fita 12V/G/R/B (não endereçável), até 2 m. O 12 V do cabo alinha com o 12 V da placa."
+      },
+      "id": "jrgb1",
+      "nome": "JRGB1",
+      "papel": "header",
+      "protocolo": "rgb_12v",
+      "tensao_v": {
+        "fonte": "msi-vdhwifi-p43",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "rgb_4pin_12v"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 61.11,
+        "y": 238.8
+      },
+      "corrente_max_a": {
+        "fonte": "msi-vdhwifi-p43",
+        "status": "verificado",
+        "valor": 3
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p43",
+        "texto": "Fita 12V/G/R/B (não endereçável), até 2 m. O 12 V do cabo alinha com o 12 V da placa."
+      },
+      "id": "jrgb2",
+      "nome": "JRGB2",
+      "papel": "header",
+      "protocolo": "rgb_12v",
+      "tensao_v": {
+        "fonte": "msi-vdhwifi-p43",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "rgb_4pin_12v"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 23.67,
+        "y": 238.8
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p35",
+        "texto": "Cabo \"HD AUDIO\" do painel frontal."
+      },
+      "id": "jaud1",
+      "nome": "JAUD1",
+      "papel": "header",
+      "protocolo": "audio",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "audio_hd"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 189.28,
+        "y": 239.32
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p36",
+        "texto": "Power, reset e LEDs do gabinete (2×5). Os fios de LED têm + e −: siga o desenho do manual."
+      },
+      "id": "jfp1",
+      "nome": "JFP1",
+      "papel": "header",
+      "protocolo": "contato",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "f_panel"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 237.37,
+        "y": 217.67
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p39",
+        "texto": "Cabo grosso de 19 pinos (USB 5 Gbps) do painel frontal."
+      },
+      "id": "jusb2",
+      "nome": "JUSB2",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 152.03,
+        "y": 238.7
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p40",
+        "texto": "Duas portas USB 2.0 do painel num conector só."
+      },
+      "id": "jusb3",
+      "nome": "JUSB3",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do conector no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 01/12/2026",
+        "x": 124.55,
+        "y": 238.49
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p40",
+        "texto": "Duas portas USB 2.0 do painel num conector só."
+      },
+      "id": "jusb4",
+      "nome": "JUSB4",
+      "papel": "header",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "coordenadas": {
+        "referencia": "centro do slot PCI_E1 no desenho do manual, p. 26 (mm do canto superior esquerdo da placa); medido no vetor do manual em 01/12/2026",
+        "x": 85.19,
+        "y": 161.94
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "msi-vdhwifi-p30",
+        "texto": "Slot comprido de cima (PCI_E1, x16 do processador)."
+      },
+      "id": "pci_e1",
+      "nome": "PCI_E1",
+      "papel": "header",
+      "protocolo": "nenhum",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_slot_x16"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M PRO-VDH WIFI / WIFI6 (inglês), p. 19: Micro-ATX, 9,6 in × 9,6 in (244 mm × 244 mm).",
+      "id": "msi-vdhwifi-p19",
+      "pagina": "19",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550MPRO-VDHWIFI_B550MPRO-VDHWIFI6_English.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M PRO-VDH WIFI, p. 26: vista superior da placa (Overview of Components), desenho vetorial usado na ilustração e nas coordenadas.",
+      "id": "msi-vdhwifi-p26",
+      "pagina": "26",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550MPRO-VDHWIFI_B550MPRO-VDHWIFI6_English.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M PRO-VDH WIFI, p. 30: PCI_E1 é o slot PCIe x16 (do processador); PCI_E2 e PCI_E3 são x1.",
+      "id": "msi-vdhwifi-p30",
+      "pagina": "30",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550MPRO-VDHWIFI_B550MPRO-VDHWIFI6_English.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M PRO-VDH WIFI, p. 35: JAUD1, áudio do painel frontal.",
+      "id": "msi-vdhwifi-p35",
+      "pagina": "35",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550MPRO-VDHWIFI_B550MPRO-VDHWIFI6_English.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M PRO-VDH WIFI, p. 36: JFP1 (power, reset, Power LED e HDD LED, 2×5) e JFP2 (buzzer e alto-falante).",
+      "id": "msi-vdhwifi-p36",
+      "pagina": "36",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550MPRO-VDHWIFI_B550MPRO-VDHWIFI6_English.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M PRO-VDH WIFI, p. 37: CPU_PWR1 de 8 pinos e ATX_PWR1 de 24 pinos.",
+      "id": "msi-vdhwifi-p37",
+      "pagina": "37",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550MPRO-VDHWIFI_B550MPRO-VDHWIFI6_English.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M PRO-VDH WIFI, p. 39: JUSB2, USB 5 Gbps do painel (20 posições); JUSB1, USB Type-C do painel.",
+      "id": "msi-vdhwifi-p39",
+      "pagina": "39",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550MPRO-VDHWIFI_B550MPRO-VDHWIFI6_English.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M PRO-VDH WIFI, p. 40: JUSB3 e JUSB4, USB 2.0 do painel (2×5, pino 9 sem pino).",
+      "id": "msi-vdhwifi-p40",
+      "pagina": "40",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550MPRO-VDHWIFI_B550MPRO-VDHWIFI6_English.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M PRO-VDH WIFI, p. 41: CPU_FAN1 em modo automático, máx. 2 A / 24 W; PUMP_FAN1 em modo PWM, máx. 3 A / 36 W; SYS_FAN1~3 em modo DC, máx. 1 A / 12 W; o modo PWM dá 12 V constantes e o modo pode ser trocado no BIOS (Hardware Monitor).",
+      "id": "msi-vdhwifi-p41",
+      "pagina": "41",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550MPRO-VDHWIFI_B550MPRO-VDHWIFI6_English.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M PRO-VDH WIFI, p. 43: JRGB1~2 para fitas 5050 12V/G/R/B, até 3 A (12 V) e 2 m.",
+      "id": "msi-vdhwifi-p43",
+      "pagina": "43",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550MPRO-VDHWIFI_B550MPRO-VDHWIFI6_English.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M PRO-VDH WIFI, p. 44: JRAINBOW1~2 (A-RAINBOW, ARGB Gen2) para fitas WS2812B de 5 V (+5V, Data, sem pino, Ground); LED de 5 V no JRGB queima a fita.",
+      "id": "msi-vdhwifi-p44",
+      "pagina": "44",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550MPRO-VDHWIFI_B550MPRO-VDHWIFI6_English.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual MSI B550M PRO-VDH WIFI, p. 45: JRAINBOW suporta até 75 LEDs WS2812B (5V/Data/Ground), potência máxima de 3 A (5 V); com 20% de brilho, até 200 LEDs.",
+      "id": "msi-vdhwifi-p45",
+      "pagina": "45",
+      "tipo": "manual",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/B550MPRO-VDHWIFI_B550MPRO-VDHWIFI6_English.pdf"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    }
+  ],
+  "tipo": "placa_mae"
+}

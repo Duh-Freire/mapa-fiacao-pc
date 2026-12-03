@@ -1,0 +1,149 @@
+{
+  "dimensoes_mm": {
+    "altura": 86,
+    "fonte": "risemode-zeus-500",
+    "largura": 150,
+    "nota": "8,6 × 15 × 14 cm (A × L × P) na página oficial",
+    "profundidade": 140
+  },
+  "marca": "Rise Mode",
+  "modelo": "Zeus 500W RM-PSU-01-WT-500",
+  "nome": "Fonte Rise Mode Zeus 500W (RM-PSU-01-WT-500)",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "atx24",
+      "nome": "24 pinos",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "atx_24pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "cpu_eps",
+      "nome": "CPU 4+4",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "eps_cpu_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "risemode-zeus-500",
+        "texto": "Cabo PCIe 6+2: junte as duas partes para o conector de 8 pinos."
+      },
+      "id": "pcie1",
+      "nome": "PCIe 6+2 (1)",
+      "papel": "plugue",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "molex1",
+      "nome": "Molex 1",
+      "papel": "header",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "molex_4pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "molex2",
+      "nome": "Molex 2",
+      "papel": "header",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "molex_4pin"
+    }
+  ],
+  "potencia_w": {
+    "fonte": "risemode-zeus-500",
+    "valor": 500
+  },
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página oficial da Fonte Zeus 500W (RM-PSU-01-WT-500), lida em 01/12/2026: 500 W, certificação White (~80%), PFC ativo, padrão ATX; 1 × 24 pinos, 1 × 4+4 pinos, 1 × PCIe 6+2, 2 × Molex 4 pinos, 4 × SATA; fan de 120 mm; 8,6 × 15 × 14 cm (A × L × P). Não diz se é modular nem a corrente por trilho.",
+      "id": "risemode-zeus-500",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://risemode.com/p/fonte-zeus-500w"
+    }
+  ],
+  "tipo": "fonte"
+}

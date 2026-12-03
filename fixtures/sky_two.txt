@@ -1,0 +1,54 @@
+# Sky Two: fixture ouro. Fonte: "Mapa de fiação Sky Two" (HTML) e vídeo IMG_5262, 22/11/2026.
+# As "Mapa linha N" nas notas apontam para a tabela "Ligação ponto a ponto" do mapa (11 linhas).
+# Nenhum valor elétrico é escrito aqui: tensões e correntes vêm do catálogo, com fonte, ou ficam "não verificado".
+
+build sky-two "Sky Two" 2026-11-22
+observacoes "Montagem de 22/11/2026: placa-mãe MSI B560M PRO-E, controladora Montech GYPCB-22065B-1 e water cooler Rise Mode RM-WCB-04-ARGB. Ligações e nomes de porta vêm do mapa de fiação do usuário; confira CPU_FAN1 e SYS_FAN1 impressos na placa."
+
+# --- componentes ---
+componente mb     = MSI | B560M PRO-E | rev=null | bios=2.D1
+componente ctrl   = Montech | GYPCB-22065B-1 | rev=null | nome="Controladora Montech Sky Two"
+componente fonte  = Gamemax | GP 750 | rev=null
+componente bomba  = Rise Mode | RM-WCB-04-ARGB bomba | rev=null | nome="Bomba Rise Mode (logo ARGB)"
+componente r1     = Rise Mode | RM-WCB-04-ARGB fan | rev=null | nome="Fan R1 do radiador"
+componente r2     = Rise Mode | RM-WCB-04-ARGB fan | rev=null | nome="Fan R2 do radiador"
+componente g1     = Montech | Fan de gabinete genérico | rev=null | nome="Fan de gabinete 1"
+componente g2     = Montech | Fan de gabinete genérico | rev=null | nome="Fan de gabinete 2"
+componente g3     = Montech | Fan de gabinete genérico | rev=null | nome="Fan de gabinete 3"
+componente g4     = Montech | Fan de gabinete genérico | rev=null | nome="Fan de gabinete 4"
+componente botao  = Montech | Botão LED do gabinete | rev=null
+
+# --- ligações, na ordem da tabela do mapa ---
+# Linha 1: energia da controladora (SATA da fonte no POWER IN)
+ligar ctrl.power_in -> fonte.sata1 | cabo="Energia da controladora (SATA)" | feito | nota="Mapa linha 1: da fonte para o POWER IN, lado esquerdo da controladora."
+# Linha 2: sinal PWM da controladora para a placa-mãe
+ligar ctrl.pwm_in -> mb.cpu_fan1 | cabo="Sinal PWM (cabo Connect MB for fan PWM)" | feito | nota="Mapa linha 2: PWM-IN, lado direito da controladora, para o CPU_FAN1 (conector da direita na borda de cima, perto das memórias)."
+# Linha 3: bomba (3 pinos) no SYS_FAN1, falta a regra de BIOS
+ligar bomba.motor -> mb.sys_fan1 | cabo="Energia da bomba (3 pinos)" | feito | nota="Mapa linha 3: SYS_FAN1 é o conector da esquerda, ao lado do CPU_FAN1. Certo, falta o BIOS: Hardware Monitor, SYS_FAN1 em modo PWM."
+# Linha 4: motores dos fans do radiador (servem quaisquer duas FAN livres)
+ligar r1.motor -> ctrl.fan6 | cabo="Motor do fan R1 do radiador (4 pinos)" | feito | nota="Mapa linha 4: servem quaisquer duas FAN livres."
+ligar r2.motor -> ctrl.fan5 | cabo="Motor do fan R2 do radiador (4 pinos)" | feito | nota="Mapa linha 4: servem quaisquer duas FAN livres."
+# Linha 5: motores dos 4 fans do gabinete em FAN1 a FAN4
+ligar g1.motor -> ctrl.fan1 | cabo="Motor do fan de gabinete 1 (4 pinos)" | feito | nota="Mapa linha 5: a FAN1 (conector branco) precisa ter fan: a rotação que o BIOS lê vem dela."
+ligar g2.motor -> ctrl.fan2 | cabo="Motor do fan de gabinete 2 (4 pinos)" | feito | nota="Mapa linha 5."
+ligar g3.motor -> ctrl.fan3 | cabo="Motor do fan de gabinete 3 (4 pinos)" | feito | nota="Mapa linha 5."
+ligar g4.motor -> ctrl.fan4 | cabo="Motor do fan de gabinete 4 (4 pinos)" | feito | nota="Mapa linha 5."
+# Linha 6: LEDs dos 4 fans do gabinete em OUT1 a OUT4 (a ordem é livre)
+ligar g1.argb -> ctrl.out1 | cabo="LED ARGB do fan de gabinete 1 (3 pinos)" | feito | nota="Mapa linha 6: OUT1 a OUT4, em qualquer ordem."
+ligar g2.argb -> ctrl.out2 | cabo="LED ARGB do fan de gabinete 2 (3 pinos)" | feito | nota="Mapa linha 6: OUT1 a OUT4, em qualquer ordem."
+ligar g3.argb -> ctrl.out3 | cabo="LED ARGB do fan de gabinete 3 (3 pinos)" | feito | nota="Mapa linha 6: OUT1 a OUT4, em qualquer ordem."
+ligar g4.argb -> ctrl.out4 | cabo="LED ARGB do fan de gabinete 4 (3 pinos)" | feito | nota="Mapa linha 6: OUT1 a OUT4, em qualquer ordem."
+# Linha 7: LEDs dos fans do radiador: R1 na OUT5 e R2 encaixado no R1
+ligar r1.argb -> ctrl.out5 | cabo="LED ARGB do fan R1 do radiador (3 pinos)" | feito | nota="Mapa linha 7: R1 na OUT5, com o R2 encaixado nele."
+ligar r2.argb -> r1.argb_passagem | cabo="LED ARGB do fan R2 do radiador (3 pinos)" | feito | nota="Mapa linha 7: R2 encaixado na passagem do R1 (cadeia da OUT5)."
+# Linha 8: LED da logo da bomba, na mesma cadeia (a ordem na cadeia é livre; aqui: R1, R2, bomba)
+ligar bomba.argb -> r2.argb_passagem | cabo="LED ARGB da logo da bomba (3 pinos)" | feito | nota="Mapa linha 8: na cadeia da OUT5 (aqui encaixada na passagem do R2). Acende e muda de cor junto com os fans (vídeo de 22/11)."
+# Linha 9: OUT6 livre (reserva e porta de teste): sem ligação, aparece como porta livre no relatório.
+# Linha 10: botão LED do topo do gabinete
+ligar botao.sw -> ctrl.fan_led_sw | cabo="Botão LED do topo do gabinete" | feito | nota="Mapa linha 10."
+# Linha 11: ARGB IN da controladora fica solto de propósito (a placa-mãe não tem conector ARGB)
+ligar ctrl.argb_in -> - | cabo="Cabo ARGB IN (plugues IN VDG e For old Gigabyte MB only)" | intencionalmente_desconectado | nota="Mapa linha 11: fica solto; a B560M PRO-E não tem conector RGB nem ARGB."
+
+cadeia ch-out5 = ctrl.out5 : r1, r2, bomba
+
+bios mb | versoes=2.D1 | menu=Hardware Monitor > SYS_FAN1 | config=Modo | valor=PWM | pendente | motivo="Bomba de 3 pinos no SYS_FAN1: em modo DC com curva automática ela recebe menos tensão e gira menos; em modo PWM fica sempre a 100%." | fonte=obs-mapa-sky-two

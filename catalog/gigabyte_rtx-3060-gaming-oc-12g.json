@@ -1,0 +1,85 @@
+{
+  "dimensoes_mm": {
+    "altura": 117,
+    "fonte": "gigabyte-gv-n3060gaming-oc-12gd-r2",
+    "largura": 282,
+    "nota": "comprimento × altura × espessura (a página dá L=282 W=117 H=41 mm)",
+    "profundidade": 41
+  },
+  "marca": "Gigabyte",
+  "modelo": "RTX 3060 GAMING OC 12G",
+  "nome": "Placa de vídeo Gigabyte GeForce RTX 3060 GAMING OC 12G",
+  "nome_curto": "RTX 3060",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "pcie_x16",
+      "nome": "Encaixe PCIe x16",
+      "papel": "plugue",
+      "protocolo": "nenhum",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_slot_x16"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gigabyte-gv-n3060gaming-oc-12gd-r2",
+        "texto": "Um cabo PCIe 6+2 da fonte, com as duas partes juntas."
+      },
+      "id": "pcie_8pin",
+      "nome": "Energia 8 pinos",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    }
+  ],
+  "potencia_recomendada_w": {
+    "fonte": "gigabyte-gv-n3060gaming-oc-12gd-r2",
+    "valor": 550
+  },
+  "revisao": null,
+  "revisao_candidatas": [
+    "2.0"
+  ],
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Especificação oficial da Gigabyte GeForce RTX 3060 GAMING OC 12G (GV-N3060GAMING OC-12GD, rev. 2.0), lida no navegador: Card Bus PCI-E 4.0 x 16, Card size L=282 W=117 H=41 mm, Recommended PSU 550W, Power Connectors 8 pin*1.",
+      "id": "gigabyte-gv-n3060gaming-oc-12gd-r2",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.gigabyte.com/Graphics-Card/GV-N3060GAMING-OC-12GD-rev-20/sp"
+    }
+  ],
+  "tipo": "placa_video"
+}

@@ -1,0 +1,99 @@
+{
+ "conectores": {
+  "AAFP": [
+   48.01,
+   238.96
+  ],
+  "ADD_GEN 2": [
+   84.7,
+   238.48
+  ],
+  "CHA_FAN1": [
+   52.09,
+   151.04
+  ],
+  "CHA_FAN2": [
+   110.29,
+   238.48
+  ],
+  "CLRTC": [
+   216.92,
+   220.77
+  ],
+  "CPU_FAN": [
+   176.22,
+   23.91
+  ],
+  "CPU_OPT": [
+   176.22,
+   15.16
+  ],
+  "EATX12V": [
+   49.9,
+   6.75
+  ],
+  "EATXPWR": [
+   237.59,
+   95.03
+  ],
+  "F_PANEL": [
+   155.33,
+   238.33
+  ],
+  "PCIEX16_1": [
+   87.1,
+   181.67
+  ],
+  "PCIEX16_2": [
+   87.1,
+   222.61
+  ],
+  "RGB_HEADER1": [
+   178.99,
+   3.55
+  ],
+  "RGB_HEADER2": [
+   98.4,
+   238.48
+  ],
+  "SATA6G_1": [
+   230.92,
+   238.17
+  ],
+  "SATA6G_2": [
+   214.08,
+   238.17
+  ],
+  "SATA6G_3": [
+   197.14,
+   238.17
+  ],
+  "SATA6G_4": [
+   180.3,
+   238.17
+  ],
+  "SPEAKER": [
+   153.38,
+   232.34
+  ],
+  "U32G1_12": [
+   239.57,
+   145.65
+  ],
+  "USB_E12": [
+   123.85,
+   238.37
+  ],
+  "USB_E34": [
+   139.24,
+   238.33
+  ]
+ },
+ "manual": "ASUS TUF GAMING B550M-PLUS, manual E17265 (PDF AES-256, senha de usuário vazia)",
+ "pagina": 11,
+ "placa_mm": [
+  244,
+  244
+ ],
+ "referencia": "Centro do corpo de cada conector em mm do canto superior esquerdo da placa. Conferido em 29/11/2026 na tela de revisão (desenho do manual com os corpos marcados): cada rótulo cai no conector certo. Os números vêm do corpo marcado, então este gabarito trava identidade e posição contra regressão; as conferências independentes do algoritmo estão no teste (passo dos SATA e 24 pinos na borda)."
+}

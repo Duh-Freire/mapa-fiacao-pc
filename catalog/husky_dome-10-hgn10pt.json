@@ -1,0 +1,184 @@
+{
+  "arquitetura": "camara_dupla",
+  "arquitetura_fonte": "husky-dome10-hgn10pt-fotos",
+  "dimensoes_mm": {
+    "altura": 428,
+    "fonte": "husky-dome10-hgn10pt",
+    "largura": 280,
+    "nota": "a ficha dá '42,8 x 28 x 37,5 cm (com vidro)' sem dizer a ordem; pela foto de lado, medida com os fans de 120 mm como régua, o gabinete é um pouco mais alto que fundo: 428 altura, 375 profundidade. Conferir",
+    "profundidade": 375
+  },
+  "fotos": [
+    {
+      "fonte": "husky-dome10-hgn10pt-fotos",
+      "legenda": "Foto oficial com fans de exemplo (o gabinete vem sem fans): 2 na lateral perto da frente, 1 na traseira.",
+      "url": "https://images.kabum.com.br/produtos/fotos/909319/gabinete-gamer-husky-dome-10-micro-atx-lateral-e-frontal-em-vidro-sem-fans-preto-hgn10pt_1768919378_gg.jpg",
+      "vista": "isometrica"
+    },
+    {
+      "fonte": "husky-dome10-hgn10pt-fotos",
+      "legenda": "De lado, pelo vidro: a bandeja da placa-mãe à esquerda e a coluna de 2 fans da lateral à direita (frente), na parede do fundo.",
+      "url": "https://images.kabum.com.br/produtos/fotos/909319/gabinete-gamer-husky-dome-10-micro-atx-lateral-e-frontal-em-vidro-sem-fans-preto-hgn10pt_1768919377_gg.jpg",
+      "vista": "lateral_esquerda"
+    }
+  ],
+  "gpu_max_mm": {
+    "fonte": "husky-dome10-hgn10pt",
+    "valor": 320
+  },
+  "marca": "Husky",
+  "modelo": "Dome 10 HGN10PT",
+  "montagens": [
+    {
+      "fonte": "husky-dome10-hgn10pt",
+      "id": "topo",
+      "local": "topo",
+      "quantidade": 2,
+      "radiador": [
+        240
+      ],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "husky-dome10-hgn10pt",
+      "id": "lateral",
+      "local": "lateral",
+      "posicao": {
+        "fonte": "husky-dome10-hgn10pt-fotos",
+        "frente_mm": 100,
+        "parede": "oposta_ao_vidro",
+        "precisao_mm": 15
+      },
+      "quantidade": 2,
+      "radiador": [],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "husky-dome10-hgn10pt",
+      "id": "inferior",
+      "local": "inferior",
+      "quantidade": 2,
+      "radiador": [],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "husky-dome10-hgn10pt",
+      "id": "traseira",
+      "local": "traseira",
+      "quantidade": 1,
+      "radiador": [],
+      "tamanhos_fan": [
+        120
+      ]
+    }
+  ],
+  "nome": "Gabinete Husky Dome 10 (HGN10PT), aquário micro-ATX, sem fans",
+  "nome_curto": "Dome 10",
+  "painel_frontal": {
+    "fonte": "husky-dome10-hgn10pt",
+    "portas": [
+      "painel_audio",
+      "painel_usb2",
+      "painel_usb3"
+    ]
+  },
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_usb3",
+      "nome": "USB 3.0 (painel)",
+      "papel": "plugue",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_usb2",
+      "nome": "USB 2.0 (painel, 2 portas)",
+      "papel": "plugue",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_audio",
+      "nome": "HD AUDIO",
+      "papel": "plugue",
+      "protocolo": "audio",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "audio_hd"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página do produto na KaBuM (a Husky é marca da KaBuM, sem site próprio; suporte em marcas.exclusivas@kabum.com.br), lida no navegador em 01/12/2026: Husky Dome 10, modelo HGN10; placas Micro-ATX e Mini-ITX; dimensões 42,8 x 28 x 37,5 cm com vidro (ordem não informada); placa de vídeo até 320 mm; painel com 1 USB 3.0, 2 USB 2.0 e áudio HD; até 7 fans de 120 mm (1 traseira, 2 topo, 2 'placa-mãe' = lateral, 2 base); water cooler de 240 mm no topo; 4 slots; vem sem fans. Não informa a altura máxima do air cooler nem o conector de power/reset. O manual está no Google Drive (não baixado).",
+      "id": "husky-dome10-hgn10pt",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.kabum.com.br/produto/909319/gabinete-gamer-husky-dome-10-micro-atx-lateral-e-frontal-em-vidro-sem-fans-preto-hgn10pt"
+    },
+    {
+      "confirmado_em": null,
+      "confirmado_por": null,
+      "data_acesso": "2026-12-01",
+      "descricao": "Fotos oficiais da galeria, vistas no navegador em 01/12/2026 (nada baixado): aquário de câmara dupla (fonte atrás da bandeja); os 2 fans da 'placa-mãe' ficam na parede do fundo, perto da frente, um em cima do outro; centro da coluna a cerca de 100 mm do painel da frente (±15 mm), medido na foto de lado com o fan de 120 mm como escala.",
+      "id": "husky-dome10-hgn10pt-fotos",
+      "pagina": null,
+      "tipo": "pesquisa_fabricante",
+      "url": "https://www.kabum.com.br/produto/909319/gabinete-gamer-husky-dome-10-micro-atx-lateral-e-frontal-em-vidro-sem-fans-preto-hgn10pt"
+    }
+  ],
+  "tipo": "gabinete"
+}

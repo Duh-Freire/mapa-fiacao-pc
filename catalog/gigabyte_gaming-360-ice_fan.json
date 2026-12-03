@@ -1,0 +1,150 @@
+{
+  "dimensoes_mm": {
+    "altura": 120,
+    "fonte": "gb-gaming360ice-spec",
+    "largura": 120
+  },
+  "iluminacao": "argb",
+  "marca": "Gigabyte",
+  "modelo": "GAMING 360 ICE fan",
+  "nome": "Fan do GIGABYTE GAMING 360 ICE",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-gaming360ice-manual-p2",
+        "texto": "Os 3 fans já vêm ligados entre si: um só cabo de 4 pinos vai num header de fan da placa."
+      },
+      "id": "motor",
+      "nome": "Motor (cabo único de 4 pinos dos 3 fans)",
+      "papel": "plugue",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": "intel-4pin-pwm",
+        "status": "verificado",
+        "valor": 12
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "motor_passagem",
+      "nome": "Ligação de fábrica para o próximo fan",
+      "papel": "passagem",
+      "protocolo": "pwm",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "fan_4pin_pwm"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "gb-gaming360ice-manual-p2",
+        "texto": "O cabo ARGB dos fans encaixa na passagem do cabo ARGB do bloco."
+      },
+      "id": "argb",
+      "nome": "ARGB (cabo único dos 3 fans)",
+      "papel": "plugue",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "argb-3pin-5v",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "argb_passagem",
+      "nome": "Ligação de fábrica para o próximo fan (ARGB)",
+      "papel": "passagem",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "argb-3pin-5v",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Padrão de mercado do ARGB de 3 pinos (5 V, dados, terra; 'VDG'). Citado como padrão; sem URL nem página (nenhum manual aberto na Fase 1).",
+      "id": "argb-3pin-5v",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual de instalação GIGABYTE GAMING 360 ICE / GAMING 360 (20250415), p. 2, Cable Connection: cabo de energia da bomba com plugue de 3 pinos no header CPU OPT / AIO Pump, velocidade da bomba controlada por tensão (voltage mode), fixa em 4500 RPM; os 3 fans saem num só cabo de energia de 4 pinos e num só cabo ARGB, que encaixa na passagem do cabo ARGB do bloco; o cabo ARGB vai no header \"ARGB\" de 3 pinos (4 posições, uma vazia) da placa. O manual não traz tensão nem corrente.",
+      "id": "gb-gaming360ice-manual-p2",
+      "pagina": "2",
+      "tipo": "manual",
+      "url": "https://download.gigabyte.com/FileList/Manual/cooler_manual_GIGABYTE-GAMING-360-ICE_20250415.pdf"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página oficial de especificação (GP-GIGABYTE GME 360I, cor branco (ICE)), lida em 01/12/2026: radiador e bloco 403 × 120 × 35 mm; bomba 66 × 66 × 63 mm, 4500 RPM ± 10%; 3 fans ARGB de 120 mm, 500~2200 RPM; tubo de 395 mm. Não informa tensão, corrente nem conectores.",
+      "id": "gb-gaming360ice-spec",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.gigabyte.com/CPU-Cooler/GIGABYTE-GAMING-360-ICE/sp"
+    }
+  ],
+  "tamanho_mm": 120,
+  "tipo": "fan"
+}

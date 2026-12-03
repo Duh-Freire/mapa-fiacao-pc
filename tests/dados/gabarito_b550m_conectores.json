@@ -1,0 +1,65 @@
+{
+ "placa": "Gigabyte B550M AORUS ELITE rev 1.0-1.2",
+ "manual": "dados_locais/manuais/gigabyte_b550m-aorus-elite_rev1201.pdf",
+ "pagina_pdf": 4,
+ "medida": "centro do conector, mm a partir do canto superior esquerdo da placa (244 x 244)",
+ "origem": "medição manual no protótipo (27/11/2026), ~1 mm; ATX e F_U32 corrigidos em 28/11/2026 pelo contorno do conector no vetor do manual (o grupo do ATX mede 54,7 mm de altura e o do F_U32 22,6 mm de largura, compatíveis com os conectores reais; o clique manual tinha caído fora do centro)",
+ "conectores": {
+  "CPU_FAN": [
+   152.4,
+   11.9
+  ],
+  "SYS_FAN1": [
+   43.4,
+   140.9
+  ],
+  "SYS_FAN2": [
+   199.8,
+   237.9
+  ],
+  "D_LED1": [
+   66.4,
+   236.7
+  ],
+  "D_LED2": [
+   237.3,
+   40.2
+  ],
+  "LED_C1": [
+   50.8,
+   236.6
+  ],
+  "LED_C2": [
+   230.7,
+   40.2
+  ],
+  "LED_CPU": [
+   59.3,
+   141.6
+  ],
+  "ATX_12V": [
+   50.3,
+   10.5
+  ],
+  "ATX": [
+   234.1,
+   75.8
+  ],
+  "F_PANEL": [
+   178.8,
+   237.9
+  ],
+  "F_U32": [
+   150.4,
+   237.2
+  ],
+  "F_USB1": [
+   120.0,
+   235.8
+  ],
+  "F_AUDIO": [
+   22.8,
+   236.1
+  ]
+ }
+}

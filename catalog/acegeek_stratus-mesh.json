@@ -1,0 +1,156 @@
+{
+  "cooler_max_mm": {
+    "fonte": "acegeek-stratus-mesh-ficha",
+    "valor": 165
+  },
+  "dimensoes_mm": {
+    "altura": 395,
+    "fonte": "acegeek-stratus-mesh-ficha",
+    "largura": 195,
+    "nota": "a página dá \"Case Size 320*195*395mm\" sem dizer a ordem; usado 320 de profundidade, 195 de largura e 395 de altura (a única ordem compatível com placa micro-ATX de pé): conferir",
+    "profundidade": 320
+  },
+  "gpu_max_mm": {
+    "fonte": "acegeek-stratus-mesh-ficha",
+    "valor": 280
+  },
+  "marca": "Acegeek",
+  "modelo": "Stratus Mesh",
+  "montagens": [
+    {
+      "fonte": "acegeek-stratus-mesh-ficha",
+      "id": "frente",
+      "local": "frente",
+      "quantidade": 3,
+      "radiador": [],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "acegeek-stratus-mesh-ficha",
+      "id": "topo",
+      "local": "topo",
+      "quantidade": 2,
+      "radiador": [
+        240
+      ],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "acegeek-stratus-mesh-ficha",
+      "id": "traseira",
+      "local": "traseira",
+      "quantidade": 1,
+      "radiador": [],
+      "tamanhos_fan": [
+        120
+      ]
+    },
+    {
+      "fonte": "acegeek-stratus-mesh-ficha",
+      "id": "shroud",
+      "local": "shroud",
+      "quantidade": 2,
+      "radiador": [],
+      "tamanhos_fan": [
+        120
+      ]
+    }
+  ],
+  "nome": "Gabinete Acegeek Stratus Mesh (AG-STRATUS-MESH-BK, sem fans)",
+  "nome_curto": "Stratus Mesh",
+  "painel_frontal": {
+    "fonte": "acegeek-stratus-mesh-ficha",
+    "portas": [
+      "painel_audio",
+      "painel_usb2",
+      "painel_usb3"
+    ]
+  },
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_usb3",
+      "nome": "USB 3.0 (painel)",
+      "papel": "plugue",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb3_19pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_usb2",
+      "nome": "USB 2.0 (painel, 2 portas)",
+      "papel": "plugue",
+      "protocolo": "usb",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "usb2_9pin"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "painel_audio",
+      "nome": "HD AUDIO",
+      "papel": "plugue",
+      "protocolo": "audio",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "audio_hd"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página oficial do Acegeek Stratus Mesh (acegeek.com), lida no navegador em 01/12/2026: M-ATX/ITX, 4 slots; Case Size 320*195*395mm; placa de vídeo até 280 mm; cooler até 165 mm; fans: Top 120 × 2, Front 120 × 3, Rear 120 × 1, Bottom 120 × 2; radiador: Top 240 mm (memória até 38 mm de altura); I/O USB 3.0 × 1, USB 2.0 × 2, HD Audio × 1. Não lista fans inclusos (as variantes Rainbow e ARGB vêm com 3 fans e não foram cadastradas). As fotos oficiais mostram fonte embaixo, atrás, sob um shroud (gabinete convencional); a vaga \"Bottom\" foi registrada como shroud. Não informa comprimento da fonte nem o conector de power/reset.",
+      "id": "acegeek-stratus-mesh-ficha",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.acegeek.com/product/stratus-mesh"
+    }
+  ],
+  "tipo": "gabinete"
+}

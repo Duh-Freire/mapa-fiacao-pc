@@ -1,0 +1,113 @@
+{
+  "iluminacao": "argb",
+  "marca": "Husky",
+  "modelo": "Freezy bomba",
+  "nome": "Bomba do Water Cooler Husky Freezy",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "husky-freezy-p16",
+        "texto": "No header CPU_OPT (ou um fan do sistema de 3 pinos)."
+      },
+      "id": "motor",
+      "nome": "Energia da bomba (3 pinos)",
+      "papel": "plugue",
+      "protocolo": "dc",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "fan_3pin_dc"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "husky-freezy-p12",
+        "texto": "Na saída ARGB de 5 V da placa; nunca no RGB de 12 V. O manual mostra também alimentação do conjunto ARGB por SATA (p. 14)."
+      },
+      "id": "argb",
+      "nome": "ARGB da bomba (3 pinos, 5 V)",
+      "papel": "plugue",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "husky-freezy-p12",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    },
+    {
+      "chaveado": false,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "argb_passagem",
+      "nome": "ARGB passagem (divisor para os fans)",
+      "papel": "passagem",
+      "protocolo": "argb",
+      "tensao_v": {
+        "fonte": "husky-freezy-p12",
+        "status": "verificado",
+        "valor": 5
+      },
+      "tipo": "argb_3pin_5v"
+    }
+  ],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual do usuário Water Cooler Husky Freezy (HWT100 | HWT200 | HWT300; link na página da KaBuM), p. 12-13: o ARGB vai na \"saída 5V RGB\" da placa-mãe; o cabo sai da bomba e segue em cadeia pelos fans com divisores em Y; uma ventoinha no radiador de 120 mm, duas no de 240 mm e três no de 360 mm (logo, fans de 120 mm; o manual não dá a espessura).",
+      "id": "husky-freezy-p12",
+      "pagina": "12-13",
+      "tipo": "manual",
+      "url": "https://drive.google.com/file/d/1mfr6wr5hVzEz9faTlORaHii5dq8OnZjl/view"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Husky Freezy, p. 14: alternativa de alimentação do conjunto ARGB por conector SATA (\"ALIMENTAÇÃO SATA\") ou D-4PIN.",
+      "id": "husky-freezy-p14",
+      "pagina": "14",
+      "tipo": "manual",
+      "url": "https://drive.google.com/file/d/1mfr6wr5hVzEz9faTlORaHii5dq8OnZjl/view"
+    },
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Manual Husky Freezy, p. 16: \"Conecte a bomba a CPU_OPT na placa-mãe\"; conector de 3 pinos da bomba em CPU_OPT (3 pinos) ou fan do sistema (3 pinos). O manual não traz tensão, corrente nem medidas.",
+      "id": "husky-freezy-p16",
+      "pagina": "16",
+      "tipo": "manual",
+      "url": "https://drive.google.com/file/d/1mfr6wr5hVzEz9faTlORaHii5dq8OnZjl/view"
+    }
+  ],
+  "tipo": "bomba"
+}

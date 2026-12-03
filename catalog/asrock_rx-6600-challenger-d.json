@@ -1,0 +1,81 @@
+{
+  "dimensoes_mm": {
+    "altura": 132,
+    "fonte": "asrock-rx6600-challenger-d",
+    "largura": 269,
+    "nota": "comprimento × altura × espessura",
+    "profundidade": 41
+  },
+  "marca": "ASRock",
+  "modelo": "RX 6600 Challenger D",
+  "nome": "Placa de vídeo ASRock RX 6600 Challenger D",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "pcie_x16",
+      "nome": "Encaixe PCIe x16",
+      "papel": "plugue",
+      "protocolo": "nenhum",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_slot_x16"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asrock-rx6600-challenger-d",
+        "texto": "Um cabo PCIe 6+2 da fonte, com as duas partes juntas."
+      },
+      "id": "pcie_8pin",
+      "nome": "Energia 8 pinos",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    }
+  ],
+  "potencia_recomendada_w": {
+    "fonte": "asrock-rx6600-challenger-d",
+    "valor": 500
+  },
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-11-27",
+      "descricao": "Site do fabricante (asrock.com): RX 6600 Challenger D de 269 × 132 × 41 mm, 1 conector de 8 pinos, fonte recomendada de 500 W. Endereço exato do produto a conferir.",
+      "id": "asrock-rx6600-challenger-d",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.asrock.com"
+    }
+  ],
+  "tipo": "placa_video"
+}

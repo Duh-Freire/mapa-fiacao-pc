@@ -1,0 +1,82 @@
+{
+  "dimensoes_mm": {
+    "altura": 132,
+    "fonte": "asrock-rx-9060-xt-challenger-16gb-oc",
+    "largura": 249,
+    "nota": "comprimento × altura × espessura",
+    "profundidade": 41
+  },
+  "marca": "ASRock",
+  "modelo": "RX 9060 XT Challenger 16GB OC",
+  "nome": "Placa de vídeo ASRock Radeon RX 9060 XT Challenger 16GB OC",
+  "nome_curto": "RX 9060 XT",
+  "portas": [
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "id": "pcie_x16",
+      "nome": "Encaixe PCIe x16",
+      "papel": "plugue",
+      "protocolo": "nenhum",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_slot_x16"
+    },
+    {
+      "chaveado": true,
+      "consumo_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "corrente_max_a": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "guia": {
+        "fonte": "asrock-rx-9060-xt-challenger-16gb-oc",
+        "texto": "Um cabo PCIe 6+2 da fonte, com as duas partes juntas."
+      },
+      "id": "pcie_8pin",
+      "nome": "Energia 8 pinos",
+      "obrigatorio_ocupado": true,
+      "papel": "header",
+      "protocolo": "energia",
+      "tensao_v": {
+        "fonte": null,
+        "status": "nao_verificado",
+        "valor": null
+      },
+      "tipo": "pcie_8pin"
+    }
+  ],
+  "potencia_recomendada_w": {
+    "fonte": "asrock-rx-9060-xt-challenger-16gb-oc",
+    "valor": 550
+  },
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página oficial da ASRock, aba Specification (RX9060XT CL 16GO), lida no navegador: Dimensions 249 x 132 x 41 mm, Power Connector 1 x 8-pin, Recommended PSU 550W.",
+      "id": "asrock-rx-9060-xt-challenger-16gb-oc",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%209060%20XT%20Challenger%2016GB%20OC/index.asp#Specification"
+    }
+  ],
+  "tipo": "placa_video"
+}

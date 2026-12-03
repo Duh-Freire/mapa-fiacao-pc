@@ -1,0 +1,18 @@
+{
+  "marca": "Gigabyte",
+  "modelo": "GAMING 360 radiador",
+  "nome": "Radiador do GIGABYTE GAMING 360 (403 × 120 × 35 mm)",
+  "portas": [],
+  "revisao": null,
+  "sources": [
+    {
+      "data_acesso": "2026-12-01",
+      "descricao": "Página oficial de especificação (GP-GIGABYTE GME 360, cor preto), lida em 01/12/2026: radiador e bloco 403 × 120 × 35 mm; bomba 66 × 66 × 63 mm, 4500 RPM ± 10%; 3 fans ARGB de 120 mm, 500~2200 RPM; tubo de 395 mm. Não informa tensão, corrente nem conectores.",
+      "id": "gb-gaming360-spec",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.gigabyte.com/CPU-Cooler/GIGABYTE-GAMING-360/sp"
+    }
+  ],
+  "tipo": "radiador"
+}
