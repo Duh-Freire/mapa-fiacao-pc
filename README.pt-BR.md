@@ -1,4 +1,10 @@
-# Assistente de fiação para PC (Fase 1, MVP)
+# mapa-fiacao-pc: mapa de fiação de PC para agentes e linha de comando
+
+> Transforma as peças de um PC (digitadas ou fotografadas) num mapa de fiação em escala: onde liga cada fan, bomba,
+> fita ARGB e cabo de controladora, cada valor com a fonte no manual do fabricante e um termo de conferência antes de
+> ligar. Como o mapa de mesas de um casamento: cada cabo tem um lugar certo, e você confere o mapa antes de abrir as
+> portas. Exemplo: MSI B560M PRO-E + gabinete Montech SKY TWO + water cooler Rise Mode de 240 mm → 20 cabos numerados,
+> a controladora desenhada atrás da bandeja, folhas A3 em escala e alertas como a polaridade do ARGB.
 
 *English: [README.md](README.md). Regiões e idiomas: `--regiao BR|US|INT` (veja `docs/ESTRATEGIA_GLOBAL.md`).*
 
@@ -7,6 +13,13 @@
 
 > **Gratuito e de código aberto.** Se o mapa te poupou tempo ou uma peça queimada, [apoie o projeto](#apoie-o-projeto) com um Pix de qualquer valor: ajuda a manter o acervo de peças e as próximas versões.
 <!-- doacao-topo:fim -->
+
+<p align="center">
+  <a href="docs/imagens/folha_1_placa.png"><img src="docs/imagens/folha_1_placa.png" width="49%" alt="Folha 1/2: MSI B560M PRO-E em 1:1 com os cabos coloridos nas posições medidas dos conectores, balões numerados, detalhe 2:1 dos conectores de fan e a lista de cabos"></a>
+  <a href="docs/imagens/folha_2_gabinete.png"><img src="docs/imagens/folha_2_gabinete.png" width="49%" alt="Folha 2/2: lateral do gabinete Montech SKY TWO em 1:2 com o hub, os fans, o water cooler de 240 mm, a RX 6600, os cabos na frente e atrás da bandeja e o quadro completo de cabos"></a>
+</p>
+
+*Duas folhas A3 desenhadas a partir de uma montagem real, da simulação da própria skill (`exemplos/sky_two_completo/`): MSI B560M PRO-E + Montech SKY TWO + water cooler Rise Mode de 240 mm, com a mesma numeração dos 20 cabos do mapa que a skill gera. A folha 1/2 mostra as conexões da placa-mãe em 1:1; a folha 2/2, a lateral do gabinete e todos os cabos em 1:2. Moldura, legenda e escalas seguem a NBR 10068 e a NBR 8196. As posições dos conectores foram medidas no manual; os desenhos são nossos, porque desenho de fabricante nunca é distribuído. Clique numa folha para ver em tamanho real.*
 
 Lê uma lista de componentes e ligações em texto, junta com o catálogo local de modelos e gera um
 build em JSON, um relatório em Markdown e alertas de segurança elétrica. Python 3.13, só biblioteca
@@ -23,7 +36,7 @@ verificador de layout).
 | `schema/` | contrato dos dados (`build.schema.json`) |
 | `catalog/` | fichas das peças, cada valor com a sua fonte |
 | `docs/` | projeto, fluxo de coleta, acervo e layout |
-| `exemplos/` | simulações completas: `sky_two`, `teste_e2e` (1ª simulação), `teste_e2e_2` (cooler a ar), `pc_real` |
+| `exemplos/` | simulações completas: `sky_two_completo` (a das folhas acima, 20 cabos), `sky_two` (a 1ª versão, só a controladora), `teste_e2e` (1ª simulação), `teste_e2e_2` (cooler a ar), `pc_real` |
 | `fixtures/` | entradas usadas pelos testes |
 | `tests/` | testes (`python tools/testar.py --rapido` no dia a dia; veja "Testes") |
 | `tools/` | extrator de conectores do manual em PDF e `testar.py` (testes em paralelo) |

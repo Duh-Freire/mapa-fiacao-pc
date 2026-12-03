@@ -3,12 +3,15 @@
 > Turns the parts of a PC build (typed or photographed) into a to-scale wiring map: where every fan, pump, ARGB strip
 > and controller cable plugs in, each value traced to the manufacturer's manual, with a sign-off before power-on.
 > Like a seating chart at a wedding: every cable has one right seat, and you check the chart before the doors open.
-> Example: MSI B560M PRO-E + Montech Sky Two controller + Rise Mode water cooler → 15 numbered cables, a side view of
-> the case and warnings such as ARGB polarity.
+> Example: MSI B560M PRO-E + Montech SKY TWO case + Rise Mode 240 mm water cooler → 20 numbered cables, the case
+> controller placed behind the tray, A3 sheets to scale and warnings such as ARGB polarity.
 
-![Wiring map of a real build: side view of the case and motherboard with numbered connector callouts](docs/imagens/mapa_exemplo.png)
+<p align="center">
+  <a href="docs/imagens/folha_1_placa.png"><img src="docs/imagens/folha_1_placa.png" width="49%" alt="Sheet 1/2: MSI B560M PRO-E at 1:1 with color-coded cables on the measured connector positions, numbered balloons, a 2:1 detail of the fan headers and the list of cables"></a>
+  <a href="docs/imagens/folha_2_gabinete.png"><img src="docs/imagens/folha_2_gabinete.png" width="49%" alt="Sheet 2/2: Montech SKY TWO case side at 1:2 with the hub, fans, 240 mm AIO, RX 6600, cables in front of and behind the tray, and the full cable table"></a>
+</p>
 
-*A real build: Gigabyte B550M AORUS ELITE + Rise Mode water cooler on top + Magneto Pro ARGB fans. The board is drawn as a schematic; manufacturers' drawings are never distributed.*
+*Two A3 sheets drawn from a real build in the skill's own simulation (`exemplos/sky_two_completo/`): MSI B560M PRO-E + Montech SKY TWO + Rise Mode 240 mm AIO, with the same 20 cable numbers as the map the skill generates. Sheet 1/2 shows the motherboard connections at 1:1; sheet 2/2 shows the case side and every cable at 1:2. Frame, title block and scales follow NBR 10068 and NBR 8196 (ISO 5457 and ISO 5455). Connector positions are measured from the manual; the drawings are our own, since manufacturers' drawings are never distributed. Click a sheet to see it full size.*
 
 [![skills.sh](https://skills.sh/b/Duh-Freire/mapa-fiacao-pc)](https://skills.sh/Duh-Freire/mapa-fiacao-pc)
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
@@ -31,12 +34,18 @@
 
 - **One file you can open on a phone at the bench:** a single offline HTML with a to-scale side view of the case,
   cables routed without crossings, the motherboard with one numbered callout per connector, a point-to-point table,
-  step-by-step instructions and a first-boot checklist. Large A3/Tabloid sheets and a PDF too.
+  step-by-step instructions and a first-boot checklist.
+- **Sheets to print:** A3 or Tabloid sheets with a frame, a title block and standard scales (NBR 10068 and NBR 8196,
+  the Brazilian versions of ISO 5457 and ISO 5455), plus a PDF. A layout checker rejects text under 2.5 mm, overlaps
+  and clipping before the sheets are handed over.
 - **No invented numbers:** every voltage, current and measurement cites its source (manual page, manufacturer page or
   connector standard). Store pages and photos never support an electrical value. What has no source is shown as
   *not verified*.
 - **Electrical safety rules:** ARGB 5 V vs RGB 12 V, header current limits, splitter and controller loads, pump on the
   right header, polarity, BIOS settings to check.
+- **Hidden parts drawn honestly:** a case controller that sits behind the motherboard tray is drawn dashed at the
+  position you describe, with every fan, ARGB and PWM cable routed to it; parts without official dimensions are dashed
+  too.
 - **The agent asks, you confirm:** the skill researches the parts on the manufacturer's site, asks you to confirm each
   value, and records a sign-off with a SHA-256 fingerprint. Change any value later and the map says so.
 - **77 parts in the catalog** (motherboards, cases, coolers, power supplies, graphics cards), plus a connector
@@ -75,9 +84,11 @@ use a `SKILL.md`. It needs Python 3.13 on the machine.
 
 Talk to your agent in your own language:
 
-- *"Make the wiring map for my PC: MSI B560M PRO-E board, Montech Sky Two case controller, Rise Mode RM-WCB-04-ARGB
-  water cooler."* The agent looks up each part, asks you to confirm the values, and delivers the map. For this build
-  (`exemplos/sky_two/`): 15 cables, 0 errors, 10 warnings (ARGB polarity, pump header voltage).
+- *"Make the wiring map for my PC: MSI B560M PRO-E board, Montech SKY TWO case, Rise Mode RM-WCB-04-ARGB 240 mm
+  water cooler on top, Gamemax GP-750."* The agent looks up each part, asks you to confirm the values, and delivers the
+  map. For this build (`exemplos/sky_two_completo/`, the one in the sheets above): 20 cables, 0 errors, 9 warnings and
+  15 values marked *undetermined* because no manufacturer publishes them. The first version of the same build, with
+  the controller only, is in `exemplos/sky_two/` (15 cables).
 - *"Where do I plug the ARGB of the Rise Mode Magneto Pro fans on a Gigabyte B550M AORUS ELITE?"* The same flow, for a
   new build with the water cooler on top and two side fans (`exemplos/pc_real/`).
 - *"Monte o mapa de fiação do meu PC"*: the Brazilian Portuguese profile, with A4/A3 sheets.

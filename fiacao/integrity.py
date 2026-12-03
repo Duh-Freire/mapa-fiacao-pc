@@ -320,6 +320,8 @@ def _refs_de_fonte(build: dict):
                 yield f"{base}.fotos[{j}].fonte", f.get("fonte"), False
         if isinstance(c.get("painel_frontal"), dict):
             yield f"{base}.painel_frontal.fonte", c["painel_frontal"].get("fonte"), False
+        if isinstance(c.get("controladora_posicao"), dict):
+            yield f"{base}.controladora_posicao.fonte", c["controladora_posicao"].get("fonte"), False
         if c.get("arquitetura_fonte") is not None or c.get("arquitetura") == "camara_dupla":
             yield f"{base}.arquitetura_fonte", c.get("arquitetura_fonte"), False
         for j, p in enumerate(c["portas"]):
@@ -433,6 +435,8 @@ def _i13_montagem(build: dict, comps, probs: list[Problema]) -> None:
         base = f"$.components[{i}]"
         if c.get("arquitetura") is not None and c["tipo"] != "gabinete":
             probs.append(Problema("I13", f"{base}.arquitetura", tr('arquitetura só vale para gabinete')))
+        if c.get("controladora_posicao") is not None and c["tipo"] != "gabinete":
+            probs.append(Problema("I13", f"{base}.controladora_posicao", tr('controladora_posicao só vale para gabinete')))
         if c.get("arquitetura") == "camara_dupla":
             if c["tipo"] == "gabinete" and any(m["local"] == "shroud" for m in c.get("montagens") or []):
                 probs.append(Problema("I13", f"{base}.montagens", tr('gabinete de câmara dupla não tem shroud (a fonte fica atrás da bandeja)')))

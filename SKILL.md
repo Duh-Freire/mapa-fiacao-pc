@@ -3,7 +3,7 @@ name: mapa-fiacao-pc
 description: Gera o mapa de fiação de um PC (fans, bomba, ARGB, controladora, botões) a partir de texto ou fotos das peças, pesquisa as especificações no site do fabricante, pede ao usuário para confirmar cada dado, registra um termo de aceite e entrega um HTML único com desenho, tabela, alertas e sugestões. Use quando o usuário pedir mapa de fiação, onde ligar fans/ARGB/bomba, montagem de PC, ligação de controladora de gabinete ou water cooler. Também para pedidos como "wiring map", "where do I plug the ARGB", "montar PC", "ligação dos fans".
 metadata:
   author: Duh-Freire
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Mapa de fiação de PC
@@ -11,12 +11,12 @@ metadata:
 > Turns the parts of a PC build (typed or photographed) into a to-scale wiring map: where every fan, pump, ARGB strip
 > and controller cable plugs in, each value traced to the manufacturer's manual, with a sign-off before power-on.
 > Like a seating chart at a wedding: every cable has one right seat, and you check the chart before the doors open.
-> Example: MSI B560M PRO-E + Montech Sky Two controller + Rise Mode water cooler → 15 numbered cables, a side view of
-> the case and warnings such as ARGB polarity.
+> Example: MSI B560M PRO-E + Montech SKY TWO case + Rise Mode 240 mm water cooler → 20 numbered cables, the case
+> controller placed behind the tray, A3 sheets to scale and warnings such as ARGB polarity.
 
-![Wiring map of a real build: side view of the case and motherboard with numbered connector callouts](https://raw.githubusercontent.com/Duh-Freire/mapa-fiacao-pc/main/docs/imagens/mapa_exemplo.png)
+[![Sheet 1/2: MSI B560M PRO-E at 1:1 with color-coded cables on the measured connector positions, numbered balloons, a 2:1 detail of the fan headers and the list of cables](https://raw.githubusercontent.com/Duh-Freire/mapa-fiacao-pc/main/docs/imagens/folha_1_placa.png)](https://raw.githubusercontent.com/Duh-Freire/mapa-fiacao-pc/main/docs/imagens/folha_1_placa.png) [![Sheet 2/2: Montech SKY TWO case side at 1:2 with the hub, fans, 240 mm AIO, RX 6600, cables in front of and behind the tray, and the full cable table](https://raw.githubusercontent.com/Duh-Freire/mapa-fiacao-pc/main/docs/imagens/folha_2_gabinete.png)](https://raw.githubusercontent.com/Duh-Freire/mapa-fiacao-pc/main/docs/imagens/folha_2_gabinete.png)
 
-*A real build: Gigabyte B550M AORUS ELITE + Rise Mode water cooler on top + Magneto Pro ARGB fans. The board is drawn as a schematic; manufacturers' drawings are never distributed.*
+*Two A3 sheets drawn from a real build in the skill's own simulation (`exemplos/sky_two_completo/`): MSI B560M PRO-E + Montech SKY TWO + Rise Mode 240 mm AIO, with the same 20 cable numbers as the map the skill generates. Sheet 1/2 shows the motherboard connections at 1:1; sheet 2/2 shows the case side and every cable at 1:2. Frame, title block and scales follow NBR 10068 and NBR 8196 (ISO 5457 and ISO 5455). Connector positions are measured from the manual; the drawings are our own, since manufacturers' drawings are never distributed. Click a sheet to see it full size.*
 
 Fluxo em 5 etapas. **Nunca pule a etapa 3.** Detalhes de projeto: `docs/FLUXO_COLETA.md`;
 contrato dos dados: `schema/build.schema.json`; núcleo: pacote `fiacao/` (Python, só biblioteca padrão). O desenho em escala
@@ -63,7 +63,7 @@ Depois, por peça (pule as que não existem). "Não sei" é sempre resposta vál
 | Peça | Pergunta | Foto que ajuda |
 | --- | --- | --- |
 | Placa-mãe | marca e modelo | etiqueta da caixa; placa vista de cima |
-| Gabinete | marca e modelo; tem controladora/hub? | etiqueta; a placa da controladora |
+| Gabinete | marca e modelo; tem controladora/hub? onde fica (atrás da bandeja: em cima, no meio ou embaixo; ou na frente)? → `controladora_posicao`, fonte `observacao_usuario` | etiqueta; a placa da controladora |
 | Cooler / water cooler | marca e modelo | etiqueta da caixa |
 | Fans avulsos | quantos; têm LED? | conectores de frente, mostrando os pinos |
 | Fonte | marca e modelo | etiqueta lateral |

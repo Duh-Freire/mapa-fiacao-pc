@@ -1,0 +1,2298 @@
+{
+  "aceite": {
+    "data_hora": "2026-12-03T13:55:25-03:00",
+    "itens_confirmados": [
+      "gamemax-gp750-pagina",
+      "montech-sky-two-ficha",
+      "montech-sky-two-foto",
+      "msi-b560mproe-p13",
+      "msi-b560mproe-p14",
+      "msi-b560mproe-p15",
+      "msi-b560mproe-p16",
+      "msi-b560mproe-p17",
+      "msi-b560mproe-p5",
+      "msi-b560mproe-p9",
+      "obs-sky-two-controladora"
+    ],
+    "itens_corrigidos": [],
+    "itens_nao_verificados": [
+      "bomba.argb.consumo_a",
+      "bomba.motor.consumo_a",
+      "ctrl.fan1.corrente_max_a",
+      "ctrl.fan2.corrente_max_a",
+      "ctrl.fan3.corrente_max_a",
+      "ctrl.fan4.corrente_max_a",
+      "ctrl.fan5.corrente_max_a",
+      "ctrl.fan6.corrente_max_a",
+      "ctrl.out1.corrente_max_a",
+      "ctrl.out2.corrente_max_a",
+      "ctrl.out3.corrente_max_a",
+      "ctrl.out4.corrente_max_a",
+      "ctrl.out5.corrente_max_a",
+      "ctrl.power_in.consumo_a",
+      "ctrl.pwm_in.tensao_v",
+      "fonte.sata1.corrente_max_a",
+      "g1.argb.consumo_a",
+      "g1.motor.consumo_a",
+      "g2.argb.consumo_a",
+      "g2.motor.consumo_a",
+      "g3.argb.consumo_a",
+      "g3.motor.consumo_a",
+      "g4.argb.consumo_a",
+      "g4.motor.consumo_a",
+      "r1.argb.consumo_a",
+      "r1.motor.consumo_a",
+      "r2.argb.consumo_a",
+      "r2.motor.consumo_a"
+    ],
+    "papel": "usuario_final",
+    "responsavel": "Duh-Freire",
+    "sha256": "0e7dd218bf59f3c8d3fc9562fde728a8e6fd41ba628d76c4d48269bdae4c0bf1",
+    "texto_termo": "WIRING MAP REVIEW STATEMENT\n\nI, the person identified in this statement, declare that:\n1. I checked the data in this map against the parts I have in hand and against the manuals and pages cited in the sources.\n2. I understand that the items listed as \"not verified\" have no source and must be checked by me before turning the PC on.\n3. The data I corrected are listed as corrected and now count as my own observation.\n4. I understand that this map must be reviewed before turning the PC on and that it does not replace the manuals of the motherboard, the power supply and the other parts.\n5. I know that if any data is changed after this statement, the verification code (SHA-256) will no longer match and the map will show \"data changed after the sign-off\".\n6. I understand that this map is a checking aid: it is not a technical report, a certification or a manufacturer warranty, and it does not change the manufacturer's liability for the parts or that of whoever provided the build service.\n7. I know that the name I gave stays only in this file and that the program does not send it to the catalog or to anyone.\n\nStatement version 2 (3 Dec 2026). Nature and limits: docs/legal/SIGN_OFF_STATEMENT.md."
+  },
+  "bios_rules": [
+    {
+      "bios_versoes": [
+        "2.D1"
+      ],
+      "caminho_menu": [
+        "Hardware Monitor",
+        "SYS_FAN1"
+      ],
+      "componente": "mb",
+      "configuracao": "Modo",
+      "fonte": "msi-b560mproe-p17",
+      "id": "bios-001",
+      "motivo": "Bomba de 3 pinos no SYS_FAN1, que sai de fábrica em modo DC: em PWM ela recebe 12 V constantes e gira sempre a 100%.",
+      "status": "conferir_no_primeiro_boot",
+      "valor": "PWM"
+    }
+  ],
+  "build": {
+    "data": "2026-12-03",
+    "id": "sky-two-completo",
+    "nome": "Sky Two: B560M PRO-E + SKY TWO + RM-WCB-04-ARGB 240 mm",
+    "observacoes": "Montagem de 22/11/2026, conferida de novo em 03/12/2026. Os 4 fans de fábrica do SKY TWO e o water cooler vão na controladora do gabinete; a placa só dá o sinal PWM (CPU_FAN1) e alimenta a bomba (SYS_FAN1). A B560M PRO-E não tem conector RGB, ARGB nem USB-C interno."
+  },
+  "chains": [
+    {
+      "dispositivos": [
+        "r1",
+        "r2",
+        "bomba"
+      ],
+      "id": "ch-out5",
+      "saida": {
+        "componente": "ctrl",
+        "porta": "out5"
+      }
+    }
+  ],
+  "components": [
+    {
+      "catalogo": "encontrado",
+      "firmware": null,
+      "id": "bomba",
+      "iluminacao": "argb",
+      "marca": "Rise Mode",
+      "modelo": "Water Cooler Black 240mm ARGB RM-WCB-04-ARGB bomba",
+      "nome": "Bomba Rise Mode (logo ARGB)",
+      "nome_curto": "bomba",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB da logo (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb_passagem",
+          "nome": "ARGB passagem",
+          "papel": "passagem",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "Energia (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "dc",
+          "tensao_v": {
+            "fonte": "risemode-rm-wcb-04-argb",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_3pin_dc"
+        }
+      ],
+      "revisao": null,
+      "tipo": "bomba"
+    },
+    {
+      "catalogo": "encontrado",
+      "firmware": null,
+      "id": "botao",
+      "marca": "Montech",
+      "modelo": "Botão LED do gabinete",
+      "nome": "Botão LED do topo do gabinete",
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "sw",
+          "nome": "Cabo do botão (2 pinos)",
+          "papel": "plugue",
+          "protocolo": "contato",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "botao_2pin"
+        }
+      ],
+      "revisao": null,
+      "tipo": "botao"
+    },
+    {
+      "catalogo": "encontrado",
+      "firmware": null,
+      "id": "ctrl",
+      "marca": "Montech",
+      "modelo": "GYPCB-22065B-1",
+      "nome": "Controladora Montech Sky Two",
+      "nome_curto": "controladora",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb_in",
+          "nome": "ARGB IN",
+          "papel": "entrada_sinal",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "fan1",
+          "nome": "FAN1",
+          "obrigatorio_ocupado": true,
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "fan2",
+          "nome": "FAN2",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "fan3",
+          "nome": "FAN3",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "fan4",
+          "nome": "FAN4",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "fan5",
+          "nome": "FAN5",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "fan6",
+          "nome": "FAN6",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "fan_led_sw",
+          "nome": "FAN LED SW",
+          "papel": "header",
+          "protocolo": "contato",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "botao_2pin"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "out1",
+          "nome": "OUT1",
+          "papel": "header",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "obs-seta-5v-controladora",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "out2",
+          "nome": "OUT2",
+          "papel": "header",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "obs-seta-5v-controladora",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "out3",
+          "nome": "OUT3",
+          "papel": "header",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "obs-seta-5v-controladora",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "out4",
+          "nome": "OUT4",
+          "papel": "header",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "obs-seta-5v-controladora",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "out5",
+          "nome": "OUT5",
+          "papel": "header",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "obs-seta-5v-controladora",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "out6",
+          "nome": "OUT6",
+          "papel": "header",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "obs-seta-5v-controladora",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "power_in",
+          "nome": "POWER IN",
+          "papel": "plugue",
+          "protocolo": "sata",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "sata_power"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "pwm_in",
+          "nome": "PWM-IN",
+          "papel": "entrada_sinal",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "tipo": "controladora"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 85,
+        "fonte": "gamemax-gp750-pagina",
+        "largura": 150,
+        "nota": "a página diz 140 × 85 × 150 mm (L × A × P); aqui na ordem do desenho: frente 150, altura 85, fundo 140",
+        "profundidade": 140
+      },
+      "firmware": null,
+      "id": "fonte",
+      "marca": "Gamemax",
+      "modelo": "GP 750",
+      "modular": false,
+      "nome": "Fonte Gamemax GP 750",
+      "nome_curto": "GP-750",
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "atx24",
+          "nome": "24 pinos (20+4)",
+          "papel": "plugue",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "atx_24pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "cpu_eps",
+          "nome": "CPU 8 pinos (4+4)",
+          "papel": "plugue",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "eps_cpu_8pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "cpu_eps2",
+          "nome": "CPU 8 pinos (4+4), 2º",
+          "papel": "plugue",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "eps_cpu_8pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "pcie1",
+          "nome": "PCIe 8 pinos (6+2)",
+          "papel": "plugue",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "pcie_8pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "pcie2",
+          "nome": "PCIe 8 pinos (6+2), 2º",
+          "papel": "plugue",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "pcie_8pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "sata1",
+          "nome": "Cabo SATA",
+          "papel": "header",
+          "protocolo": "sata",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "sata_power"
+        }
+      ],
+      "potencia_w": {
+        "fonte": "gamemax-gp750-pagina",
+        "valor": 750
+      },
+      "revisao": null,
+      "tipo": "fonte"
+    },
+    {
+      "catalogo": "encontrado",
+      "firmware": null,
+      "id": "g1",
+      "marca": "Montech",
+      "modelo": "Fan de gabinete genérico",
+      "nome": "Fan lateral L1 (RX120)",
+      "nome_curto": "L1",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "Motor (4 pinos)",
+          "papel": "plugue",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "tipo": "fan"
+    },
+    {
+      "catalogo": "encontrado",
+      "firmware": null,
+      "id": "g2",
+      "marca": "Montech",
+      "modelo": "Fan de gabinete genérico",
+      "nome": "Fan lateral L2 (RX120)",
+      "nome_curto": "L2",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "Motor (4 pinos)",
+          "papel": "plugue",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "tipo": "fan"
+    },
+    {
+      "catalogo": "encontrado",
+      "firmware": null,
+      "id": "g3",
+      "marca": "Montech",
+      "modelo": "Fan de gabinete genérico",
+      "nome": "Fan da cobertura da fonte (RX120)",
+      "nome_curto": "S1",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "Motor (4 pinos)",
+          "papel": "plugue",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "tipo": "fan"
+    },
+    {
+      "catalogo": "encontrado",
+      "firmware": null,
+      "id": "g4",
+      "marca": "Montech",
+      "modelo": "Fan de gabinete genérico",
+      "nome": "Fan traseiro (AX120)",
+      "nome_curto": "T",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "Motor (4 pinos)",
+          "papel": "plugue",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "tipo": "fan"
+    },
+    {
+      "catalogo": "encontrado",
+      "controladora_posicao": {
+        "fonte": "obs-sky-two-controladora",
+        "regiao": "atras_da_bandeja_topo"
+      },
+      "cooler_max_mm": {
+        "fonte": "montech-sky-two-ficha",
+        "valor": 168
+      },
+      "dimensoes_mm": {
+        "altura": 490,
+        "fonte": "montech-sky-two-ficha",
+        "largura": 215,
+        "profundidade": 430
+      },
+      "firmware": null,
+      "gpu_max_mm": {
+        "fonte": "montech-sky-two-ficha",
+        "valor": 400
+      },
+      "id": "gab",
+      "marca": "Montech",
+      "modelo": "SKY TWO",
+      "montagens": [
+        {
+          "fonte": "montech-sky-two-ficha",
+          "id": "topo",
+          "local": "topo",
+          "quantidade": 3,
+          "radiador": [
+            120,
+            240,
+            280,
+            360
+          ],
+          "tamanhos_fan": [
+            120,
+            140
+          ]
+        },
+        {
+          "fonte": "montech-sky-two-ficha",
+          "id": "lateral",
+          "local": "lateral",
+          "posicao": {
+            "fonte": "montech-sky-two-foto",
+            "frente_mm": 113,
+            "parede": "oposta_ao_vidro",
+            "precisao_mm": 10
+          },
+          "quantidade": 2,
+          "radiador": [],
+          "tamanhos_fan": [
+            120
+          ]
+        },
+        {
+          "fonte": "montech-sky-two-ficha",
+          "id": "shroud",
+          "local": "shroud",
+          "quantidade": 2,
+          "radiador": [],
+          "tamanhos_fan": [
+            120
+          ]
+        },
+        {
+          "fonte": "montech-sky-two-ficha",
+          "id": "traseira",
+          "local": "traseira",
+          "quantidade": 1,
+          "radiador": [
+            120
+          ],
+          "tamanhos_fan": [
+            120
+          ]
+        }
+      ],
+      "nome": "Gabinete Montech SKY TWO",
+      "nome_curto": "Sky Two",
+      "painel_frontal": {
+        "fonte": "montech-sky-two-ficha",
+        "portas": [
+          "painel_audio",
+          "painel_f_panel",
+          "painel_typec",
+          "painel_usb3"
+        ]
+      },
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "painel_audio",
+          "nome": "HD AUDIO (fone e mic)",
+          "papel": "plugue",
+          "protocolo": "audio",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "audio_hd"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "painel_f_panel",
+          "nome": "Power SW e LEDs",
+          "papel": "plugue",
+          "protocolo": "contato",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "f_panel"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "painel_typec",
+          "nome": "USB-C do painel (conector interno USB-C)",
+          "papel": "plugue",
+          "protocolo": "usb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "outro"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "painel_usb3",
+          "nome": "USB 3.0 (2 portas, 19 pinos)",
+          "papel": "plugue",
+          "protocolo": "usb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "usb3_19pin"
+        }
+      ],
+      "revisao": null,
+      "tipo": "gabinete"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 236,
+        "fonte": "msi-b560mproe-p5",
+        "largura": 202,
+        "nota": "mATX 23,6 cm × 20,2 cm; no desenho do manual a borda de 23,6 cm (a dos conectores traseiros) fica na vertical"
+      },
+      "firmware": {
+        "tipo": "bios",
+        "versao": "2.D1"
+      },
+      "form_factor": "mATX",
+      "id": "mb",
+      "marca": "MSI",
+      "modelo": "B560M PRO-E",
+      "nome": "Placa-mãe MSI B560M PRO-E",
+      "nome_curto": "placa-mãe",
+      "pontos_ref": {
+        "socket_cpu": {
+          "referencia": "início da cota de 53,44 mm (centro do processador até o slot de memória), desenho do manual p. 9; medido na tela de revisão, ±2 mm",
+          "x": 103.6,
+          "y": 83.6
+        }
+      },
+      "portas": [
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 9 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 03/12/2026",
+            "x": 195.7,
+            "y": 79.07
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "msi-b560mproe-p15",
+            "texto": "Cabo de 24 pinos da fonte. Encaixa de um jeito só; confira que ficou firme."
+          },
+          "id": "atx_pwr1",
+          "nome": "ATX_PWR1",
+          "obrigatorio_ocupado": true,
+          "papel": "header",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "atx_24pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 9 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 03/12/2026",
+            "x": 142.66,
+            "y": 8.29
+          },
+          "corrente_max_a": {
+            "fonte": "msi-b560mproe-p17",
+            "status": "verificado",
+            "valor": 2
+          },
+          "guia": {
+            "fonte": "msi-b560mproe-p17",
+            "texto": "Modo PWM de fábrica, até 2 A / 24 W. É o da direita do par na borda de cima, perto das memórias."
+          },
+          "id": "cpu_fan1",
+          "nome": "CPU_FAN1",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 9 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 03/12/2026",
+            "x": 51.64,
+            "y": 7.56
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "msi-b560mproe-p15",
+            "texto": "Plugue CPU de 8 pinos (as duas metades do 4+4 juntas). Nunca use o PCIe de 8 pinos aqui: é parecido, mas a pinagem é outra."
+          },
+          "id": "cpu_pwr1",
+          "nome": "CPU_PWR1",
+          "obrigatorio_ocupado": true,
+          "papel": "header",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "eps_cpu_8pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 9 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 03/12/2026",
+            "x": 17.59,
+            "y": 230.77
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "msi-b560mproe-p13",
+            "texto": "Cabo \"HD AUDIO\" do painel frontal."
+          },
+          "id": "jaud1",
+          "nome": "JAUD1",
+          "papel": "header",
+          "protocolo": "audio",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "audio_hd"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 9 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 03/12/2026",
+            "x": 53.38,
+            "y": 231.07
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "msi-b560mproe-p14",
+            "texto": "Power SW e LEDs do gabinete (2×5, sem o pino 10). Os fios de LED têm + e −: siga o desenho do manual."
+          },
+          "id": "jfp1",
+          "nome": "JFP1",
+          "papel": "header",
+          "protocolo": "contato",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "f_panel"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 9 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 03/12/2026",
+            "x": 102.75,
+            "y": 230.47
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "msi-b560mproe-p16",
+            "texto": "Duas portas USB 2.0 do painel num conector só."
+          },
+          "id": "jusb1",
+          "nome": "JUSB1",
+          "papel": "header",
+          "protocolo": "usb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "usb2_9pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 9 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 03/12/2026",
+            "x": 195.03,
+            "y": 120.68
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "msi-b560mproe-p16",
+            "texto": "Cabo grosso de 19 pinos (USB 3.2 Gen 1) do painel frontal."
+          },
+          "id": "jusb2",
+          "nome": "JUSB2",
+          "papel": "header",
+          "protocolo": "usb",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "usb3_19pin"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do slot PCI_E1 no desenho do manual, p. 9 (mm do canto superior esquerdo da placa); extraído do vetor do manual em 03/12/2026",
+            "x": 85.74,
+            "y": 162.41
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "guia": {
+            "fonte": "msi-b560mproe-p9",
+            "texto": "Slot comprido de cima (PCI_E1, PCIe 3.0 x16 do processador)."
+          },
+          "id": "pci_e1",
+          "nome": "PCI_E1",
+          "papel": "header",
+          "protocolo": "energia",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "pcie_slot_x16"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "coordenadas": {
+            "referencia": "centro do conector no desenho do manual, p. 9 (mm do canto superior esquerdo da placa); extraído do vetor do manual (tools/extrator_pdf, linhas guia) em 03/12/2026",
+            "x": 128.02,
+            "y": 8.29
+          },
+          "corrente_max_a": {
+            "fonte": "msi-b560mproe-p17",
+            "status": "verificado",
+            "valor": 1
+          },
+          "guia": {
+            "fonte": "msi-b560mproe-p17",
+            "texto": "Sai de fábrica em modo DC, até 1 A / 12 W. Fan de 3 pinos em modo PWM gira sempre a 100% (BIOS > Hardware Monitor)."
+          },
+          "id": "sys_fan1",
+          "nome": "SYS_FAN1",
+          "papel": "header",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "tipo": "placa_mae"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 120,
+        "fonte": "risemode-rm-wcb-04-argb",
+        "largura": 120,
+        "profundidade": 25
+      },
+      "firmware": null,
+      "id": "r1",
+      "iluminacao": "argb",
+      "marca": "Rise Mode",
+      "modelo": "Water Cooler Black 240mm ARGB RM-WCB-04-ARGB fan",
+      "nome": "Fan R1 do radiador",
+      "nome_curto": "R1",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb_passagem",
+          "nome": "ARGB passagem",
+          "papel": "passagem",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "Motor (4 pinos)",
+          "papel": "plugue",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor_passagem",
+          "nome": "Cabo Y do kit (acessório H): saída para o outro fan",
+          "papel": "passagem",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "tamanho_mm": 120,
+      "tipo": "fan"
+    },
+    {
+      "catalogo": "encontrado",
+      "dimensoes_mm": {
+        "altura": 120,
+        "fonte": "risemode-rm-wcb-04-argb",
+        "largura": 120,
+        "profundidade": 25
+      },
+      "firmware": null,
+      "id": "r2",
+      "iluminacao": "argb",
+      "marca": "Rise Mode",
+      "modelo": "Water Cooler Black 240mm ARGB RM-WCB-04-ARGB fan",
+      "nome": "Fan R2 do radiador",
+      "nome_curto": "R2",
+      "portas": [
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb",
+          "nome": "ARGB (3 pinos)",
+          "papel": "plugue",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": false,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "argb_passagem",
+          "nome": "ARGB passagem",
+          "papel": "passagem",
+          "protocolo": "argb",
+          "tensao_v": {
+            "fonte": "argb-3pin-5v",
+            "status": "verificado",
+            "valor": 5
+          },
+          "tipo": "argb_3pin_5v"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor",
+          "nome": "Motor (4 pinos)",
+          "papel": "plugue",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": "intel-4pin-pwm",
+            "status": "verificado",
+            "valor": 12
+          },
+          "tipo": "fan_4pin_pwm"
+        },
+        {
+          "chaveado": true,
+          "consumo_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "corrente_max_a": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "id": "motor_passagem",
+          "nome": "Cabo Y do kit (acessório H): saída para o outro fan",
+          "papel": "passagem",
+          "protocolo": "pwm",
+          "tensao_v": {
+            "fonte": null,
+            "status": "nao_verificado",
+            "valor": null
+          },
+          "tipo": "fan_4pin_pwm"
+        }
+      ],
+      "revisao": null,
+      "tamanho_mm": 120,
+      "tipo": "fan"
+    },
+    {
+      "catalogo": "encontrado",
+      "firmware": null,
+      "id": "radiador",
+      "marca": "Rise Mode",
+      "modelo": "Water Cooler Black 240mm ARGB RM-WCB-04-ARGB radiador",
+      "nome": "Radiador do Water Cooler Black 240mm ARGB (RM-WCB-04-ARGB, medida não informada)",
+      "nome_curto": "radiador",
+      "portas": [],
+      "revisao": null,
+      "tipo": "radiador"
+    }
+  ],
+  "connections": [
+    {
+      "cabo": "24 pinos",
+      "destino": {
+        "componente": "mb",
+        "porta": "atx_pwr1"
+      },
+      "id": "lig-001",
+      "origem": {
+        "componente": "fonte",
+        "porta": "atx24"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "CPU 8 pinos (as duas metades do 4+4 juntas)",
+      "destino": {
+        "componente": "mb",
+        "porta": "cpu_pwr1"
+      },
+      "id": "lig-002",
+      "nota": "O 2º cabo de CPU da GP-750 fica guardado: a placa tem um conector só.",
+      "origem": {
+        "componente": "fonte",
+        "porta": "cpu_eps"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "Energia da controladora (SATA)",
+      "destino": {
+        "componente": "fonte",
+        "porta": "sata1"
+      },
+      "id": "lig-003",
+      "nota": "Da fonte para o POWER IN, lado esquerdo da controladora.",
+      "origem": {
+        "componente": "ctrl",
+        "porta": "power_in"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "Sinal PWM (cabo Connect MB for fan PWM)",
+      "destino": {
+        "componente": "mb",
+        "porta": "cpu_fan1"
+      },
+      "id": "lig-004",
+      "nota": "PWM-IN, lado direito da controladora, para o CPU_FAN1 (o da direita na borda de cima, perto das memórias).",
+      "origem": {
+        "componente": "ctrl",
+        "porta": "pwm_in"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "Energia da bomba (3 pinos)",
+      "destino": {
+        "componente": "mb",
+        "porta": "sys_fan1"
+      },
+      "id": "lig-005",
+      "nota": "SYS_FAN1 é o da esquerda, ao lado do CPU_FAN1. No BIOS, SYS_FAN1 em modo PWM: a bomba fica sempre a 100%.",
+      "origem": {
+        "componente": "bomba",
+        "porta": "motor"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "Motor do fan R1 do radiador (4 pinos)",
+      "destino": {
+        "componente": "ctrl",
+        "porta": "fan6"
+      },
+      "id": "lig-006",
+      "nota": "Servem quaisquer duas FAN livres.",
+      "origem": {
+        "componente": "r1",
+        "porta": "motor"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "Motor do fan R2 do radiador (4 pinos)",
+      "destino": {
+        "componente": "ctrl",
+        "porta": "fan5"
+      },
+      "id": "lig-007",
+      "origem": {
+        "componente": "r2",
+        "porta": "motor"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "Motor do fan lateral L1 (4 pinos)",
+      "destino": {
+        "componente": "ctrl",
+        "porta": "fan1"
+      },
+      "id": "lig-008",
+      "nota": "A FAN1 (conector branco) precisa ter fan: a rotação que o BIOS lê vem dela.",
+      "origem": {
+        "componente": "g1",
+        "porta": "motor"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "Motor do fan lateral L2 (4 pinos)",
+      "destino": {
+        "componente": "ctrl",
+        "porta": "fan2"
+      },
+      "id": "lig-009",
+      "origem": {
+        "componente": "g2",
+        "porta": "motor"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "Motor do fan da cobertura da fonte (4 pinos)",
+      "destino": {
+        "componente": "ctrl",
+        "porta": "fan3"
+      },
+      "id": "lig-010",
+      "origem": {
+        "componente": "g3",
+        "porta": "motor"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "Motor do fan traseiro (4 pinos)",
+      "destino": {
+        "componente": "ctrl",
+        "porta": "fan4"
+      },
+      "id": "lig-011",
+      "origem": {
+        "componente": "g4",
+        "porta": "motor"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "LED ARGB do fan L1 (3 pinos)",
+      "destino": {
+        "componente": "ctrl",
+        "porta": "out1"
+      },
+      "id": "lig-012",
+      "nota": "OUT1 a OUT4 em qualquer ordem.",
+      "origem": {
+        "componente": "g1",
+        "porta": "argb"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "LED ARGB do fan L2 (3 pinos)",
+      "destino": {
+        "componente": "ctrl",
+        "porta": "out2"
+      },
+      "id": "lig-013",
+      "origem": {
+        "componente": "g2",
+        "porta": "argb"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "LED ARGB do fan da cobertura (3 pinos)",
+      "destino": {
+        "componente": "ctrl",
+        "porta": "out3"
+      },
+      "id": "lig-014",
+      "origem": {
+        "componente": "g3",
+        "porta": "argb"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "LED ARGB do fan traseiro (3 pinos)",
+      "destino": {
+        "componente": "ctrl",
+        "porta": "out4"
+      },
+      "id": "lig-015",
+      "origem": {
+        "componente": "g4",
+        "porta": "argb"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "LED ARGB do fan R1 do radiador (3 pinos)",
+      "destino": {
+        "componente": "ctrl",
+        "porta": "out5"
+      },
+      "id": "lig-016",
+      "nota": "R1 na OUT5; R2 e a bomba encaixados em cadeia.",
+      "origem": {
+        "componente": "r1",
+        "porta": "argb"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "LED ARGB do fan R2 (3 pinos)",
+      "destino": {
+        "componente": "r1",
+        "porta": "argb_passagem"
+      },
+      "id": "lig-017",
+      "origem": {
+        "componente": "r2",
+        "porta": "argb"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "LED ARGB da logo da bomba (3 pinos)",
+      "destino": {
+        "componente": "r2",
+        "porta": "argb_passagem"
+      },
+      "id": "lig-018",
+      "origem": {
+        "componente": "bomba",
+        "porta": "argb"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "Botão LED do topo do gabinete",
+      "destino": {
+        "componente": "ctrl",
+        "porta": "fan_led_sw"
+      },
+      "id": "lig-019",
+      "origem": {
+        "componente": "botao",
+        "porta": "sw"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "Cabo ARGB IN (plugues IN VDG e For old Gigabyte MB only)",
+      "destino": null,
+      "id": "lig-020",
+      "nota": "Fica solto: a B560M PRO-E não tem conector RGB nem ARGB; os efeitos mudam no botão LED.",
+      "origem": {
+        "componente": "ctrl",
+        "porta": "argb_in"
+      },
+      "status": "intencionalmente_desconectado"
+    },
+    {
+      "cabo": "USB 3.0 do painel (19 pinos)",
+      "destino": {
+        "componente": "mb",
+        "porta": "jusb2"
+      },
+      "id": "lig-021",
+      "origem": {
+        "componente": "gab",
+        "porta": "painel_usb3"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "HD AUDIO",
+      "destino": {
+        "componente": "mb",
+        "porta": "jaud1"
+      },
+      "id": "lig-022",
+      "origem": {
+        "componente": "gab",
+        "porta": "painel_audio"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "Power SW e LEDs",
+      "destino": {
+        "componente": "mb",
+        "porta": "jfp1"
+      },
+      "id": "lig-023",
+      "nota": "Fios de LED têm + e −: siga o desenho do JFP1 no manual.",
+      "origem": {
+        "componente": "gab",
+        "porta": "painel_f_panel"
+      },
+      "status": "feito"
+    },
+    {
+      "cabo": "USB-C do painel",
+      "destino": null,
+      "id": "lig-024",
+      "nota": "A B560M PRO-E não tem conector USB-C interno: a porta USB-C da frente fica sem funcionar.",
+      "origem": {
+        "componente": "gab",
+        "porta": "painel_typec"
+      },
+      "status": "intencionalmente_desconectado"
+    }
+  ],
+  "montagem": {
+    "fans": [
+      {
+        "componente": "g1",
+        "fonte": "montech-sky-two-ficha",
+        "id": "fl1",
+        "montagem": "lateral",
+        "rotulo": "L1",
+        "sentido": "entrada",
+        "tamanho_mm": 120
+      },
+      {
+        "componente": "g2",
+        "fonte": "montech-sky-two-ficha",
+        "id": "fl2",
+        "montagem": "lateral",
+        "rotulo": "L2",
+        "sentido": "entrada",
+        "tamanho_mm": 120
+      },
+      {
+        "componente": "r1",
+        "id": "fr1",
+        "montagem": "topo",
+        "no_radiador": true,
+        "rotulo": "R1",
+        "sentido": "saida"
+      },
+      {
+        "componente": "r2",
+        "id": "fr2",
+        "montagem": "topo",
+        "no_radiador": true,
+        "rotulo": "R2",
+        "sentido": "saida"
+      },
+      {
+        "componente": "g3",
+        "fonte": "montech-sky-two-ficha",
+        "id": "fs1",
+        "montagem": "shroud",
+        "rotulo": "S1",
+        "sentido": "entrada",
+        "tamanho_mm": 120
+      },
+      {
+        "componente": "g4",
+        "fonte": "montech-sky-two-ficha",
+        "id": "ft",
+        "montagem": "traseira",
+        "rotulo": "T",
+        "sentido": "saida",
+        "tamanho_mm": 120
+      }
+    ],
+    "radiador": {
+      "aprovado_em": "2026-12-03",
+      "aprovado_por": "Duh-Freire",
+      "componente": "radiador",
+      "montagem": "topo",
+      "opcoes_avaliadas": [
+        {
+          "fonte": "montech-sky-two-ficha",
+          "montagem": "topo",
+          "nota_fonte": "Tabela Radiator Support (acesso em 03/12/2026).",
+          "pontos": [
+            "R1 e R2 no topo jogam o ar quente do processador para fora.",
+            "Os 2 fans laterais e o da cobertura da fonte puxam ar frio; o traseiro tira.",
+            "Fluxo de ar (regra geral): entram 3 × 120 mm, saem 3 × 120 mm."
+          ],
+          "resumo": "Segue a ficha da Montech: o topo aceita radiador de 120/240/280/360 mm.",
+          "situacao": "recomendada",
+          "titulo": "A. Radiador no topo"
+        },
+        {
+          "fonte": "montech-sky-two-ficha",
+          "montagem": "traseira",
+          "nota_fonte": "Mesma página.",
+          "pontos": [
+            "Só serviria com um water cooler de 120 mm."
+          ],
+          "resumo": "A traseira do SKY TWO aceita só radiador de 120 mm; o de 240 mm não cabe ali.",
+          "situacao": "nao_consta_na_ficha",
+          "titulo": "B. Radiador na traseira"
+        }
+      ]
+    }
+  },
+  "schema_version": "1.2",
+  "sources": [
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Padrão de mercado do ARGB de 3 pinos (5 V, dados, terra; 'VDG'). Citado como padrão; sem URL nem página (nenhum manual aberto na Fase 1).",
+      "id": "argb-3pin-5v",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "confirmado_em": "2026-12-03",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-12-03",
+      "descricao": "Página oficial da GP-750 (gamemaxpc.com), lida em 03/12/2026: 750 W, 80 Plus Bronze, ATX 3.1; 140 × 85 × 150 mm; cabos fixos (imagem de cabos da página): 1 × 24 pinos (20+4), 2 × CPU 8 pinos (4+4), 2 × PCIe 8 pinos (6+2) e 2 cabos com 2 SATA e 1 Molex cada. Sem limite de corrente por cabo.",
+      "id": "gamemax-gp750-pagina",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://gamemaxpc.com/gp-performance/7005.html"
+    },
+    {
+      "data_acesso": "2026-11-26",
+      "descricao": "Intel 4-Wire PWM Controlled Fans Specification: header de fan de 4 pinos com 12 V. Citado como padrão de mercado; o documento não foi aberto na Fase 1, por isso sem URL nem página.",
+      "id": "intel-4pin-pwm",
+      "pagina": null,
+      "tipo": "padrao_industria",
+      "url": null
+    },
+    {
+      "confirmado_em": "2026-12-03",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-12-03",
+      "descricao": "Ficha oficial do SKY TWO (montechpc.com/sky-two), lida em 03/12/2026: 430 × 215 × 490 mm; placas ATX, Micro-ATX e Mini-ITX; painel frontal com botão de power, botão de LED, áudio, mic, 1 USB-C e 2 USB 3.0; cooler até 168 mm, placa de vídeo até 400 mm, fonte ATX até 210 mm; fans de fábrica: lateral 2 × RX120 ARGB PWM, cobertura da fonte 1 × RX120 ARGB PWM, traseira 1 × AX120 ARGB PWM; suporte de fans: topo 3 × 120 ou 2 × 140, lateral 2 × 120, cobertura da fonte 2 × 120, traseira 1 × 120; radiador: topo 120/240/280/360, traseira 120. Os fans laterais e da cobertura puxam ar; o da traseira tira.",
+      "id": "montech-sky-two-ficha",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://www.montechpc.com/sky-two"
+    },
+    {
+      "confirmado_em": "2026-12-03",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-12-03",
+      "descricao": "Foto oficial do lado do vidro (galeria de montechpc.com/sky-two), vista no navegador em 03/12/2026, sem baixar: a escala bate nos dois eixos (1,18 px/mm sobre 430 × 490 mm); a coluna dos 2 fans laterais tem o centro a cerca de 113 mm do painel da frente (±10 mm), presa na parede oposta ao vidro e soprando para o vidro; o fan da cobertura da fonte fica deitado no meio da cobertura.",
+      "id": "montech-sky-two-foto",
+      "pagina": null,
+      "tipo": "pesquisa_fabricante",
+      "url": "https://www.montechpc.com/images/362135/0/1100"
+    },
+    {
+      "confirmado_em": "2026-12-03",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-12-03",
+      "descricao": "Manual MSI H510M/B560M, p. 13: SATA1~4 e áudio frontal JAUD1.",
+      "id": "msi-b560mproe-p13",
+      "pagina": "13",
+      "tipo": "manual",
+      "url": "https://download.msi.com/archive/mnu_exe/mb/H510MPRO_H510M-APRO_B560MPRO-E100x150.pdf"
+    },
+    {
+      "confirmado_em": "2026-12-03",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-12-03",
+      "descricao": "Manual MSI H510M/B560M, p. 14: painel frontal JFP1 (2×5, pino 10 sem pino; Power LED, HDD LED, Reset, Power Switch) e JFP2 (buzzer).",
+      "id": "msi-b560mproe-p14",
+      "pagina": "14",
+      "tipo": "manual",
+      "url": "https://download.msi.com/archive/mnu_exe/mb/H510MPRO_H510M-APRO_B560MPRO-E100x150.pdf"
+    },
+    {
+      "confirmado_em": "2026-12-03",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-12-03",
+      "descricao": "Manual MSI H510M/B560M, p. 15: ATX_PWR1 de 24 pinos e CPU_PWR1 de 8 pinos.",
+      "id": "msi-b560mproe-p15",
+      "pagina": "15",
+      "tipo": "manual",
+      "url": "https://download.msi.com/archive/mnu_exe/mb/H510MPRO_H510M-APRO_B560MPRO-E100x150.pdf"
+    },
+    {
+      "confirmado_em": "2026-12-03",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-12-03",
+      "descricao": "Manual MSI H510M/B560M, p. 16: JUSB1 (USB 2.0, 2×5, pino 9 sem pino) e JUSB2 (USB 3.2 Gen 1, 20 posições, pino 20 sem pino).",
+      "id": "msi-b560mproe-p16",
+      "pagina": "16",
+      "tipo": "manual",
+      "url": "https://download.msi.com/archive/mnu_exe/mb/H510MPRO_H510M-APRO_B560MPRO-E100x150.pdf"
+    },
+    {
+      "confirmado_em": "2026-12-03",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-12-03",
+      "descricao": "Manual MSI H510M/B560M, p. 17: CPU_FAN1 em modo PWM de fábrica, até 2 A / 24 W; SYS_FAN1 em modo DC de fábrica, até 1 A / 12 W; em modo PWM a saída é 12 V constante e fan de 3 pinos gira sempre a 100%; ajuste em BIOS > Hardware Monitor.",
+      "id": "msi-b560mproe-p17",
+      "pagina": "17",
+      "tipo": "manual",
+      "url": "https://download.msi.com/archive/mnu_exe/mb/H510MPRO_H510M-APRO_B560MPRO-E100x150.pdf"
+    },
+    {
+      "confirmado_em": "2026-12-03",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-12-03",
+      "descricao": "Manual MSI H510M/B560M (inglês), p. 5: formato mATX, 9,29 in × 7,95 in (23,6 cm × 20,2 cm); 1 header de fan de CPU e 1 de sistema, ambos de 4 pinos; sem conector RGB ou ARGB na B560M PRO-E (o RGB e o RAINBOW são só da H510M PRO).",
+      "id": "msi-b560mproe-p5",
+      "pagina": "5",
+      "tipo": "manual",
+      "url": "https://download.msi.com/archive/mnu_exe/mb/H510MPRO_H510M-APRO_B560MPRO-E100x150.pdf"
+    },
+    {
+      "confirmado_em": "2026-12-03",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-12-03",
+      "descricao": "Manual MSI H510M/B560M, p. 9: vista superior da placa (desenho vetorial usado nas coordenadas), cota de 53,44 mm do centro do processador ao slot de memória mais próximo; PCI_E1 PCIe 3.0 x16.",
+      "id": "msi-b560mproe-p9",
+      "pagina": "9",
+      "tipo": "manual",
+      "url": "https://download.msi.com/archive/mnu_exe/mb/H510MPRO_H510M-APRO_B560MPRO-E100x150.pdf"
+    },
+    {
+      "data_acesso": "2026-11-22",
+      "descricao": "Observação do usuário: mapa de fiação Sky Two (HTML) e vídeo IMG_5262, 22/11/2026. Fonte das ligações e dos nomes de porta; nomes CPU_FAN1 e SYS_FAN1 conforme informado, a conferir na placa.",
+      "id": "obs-mapa-sky-two",
+      "pagina": null,
+      "tipo": "observacao_usuario",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-11-22",
+      "descricao": "Observação do usuário: seta de 5 V impressa nas saídas ARGB da controladora (mapa de fiação Sky Two, 22/11/2026).",
+      "id": "obs-seta-5v-controladora",
+      "pagina": null,
+      "tipo": "observacao_usuario",
+      "url": null
+    },
+    {
+      "confirmado_em": "2026-12-03",
+      "confirmado_por": "usuario",
+      "data_acesso": "2026-12-03",
+      "descricao": "Observação do usuário, 03/12/2026: a controladora de fans e ARGB que vem no SKY TWO (GYPCB-22065B-1) fica atrás da bandeja da placa, na parte de cima. Posição aproximada; nenhuma foto ou ficha oficial mostra a controladora.",
+      "id": "obs-sky-two-controladora",
+      "pagina": null,
+      "tipo": "observacao_usuario",
+      "url": null
+    },
+    {
+      "data_acesso": "2026-11-30",
+      "descricao": "Página oficial do Water Cooler Black 240mm ARGB (RM-WCB-04-ARGB), lida em 30/11/2026: tensão 12 V; fan 4 pinos (CPU_FAN); LED 3 pinos (5V-D-0-G), '5v motherboard'; bomba 3 pinos (AIO_PUMP); 2 fans de 120 × 120 × 25 mm. Não informa corrente.",
+      "id": "risemode-rm-wcb-04-argb",
+      "pagina": null,
+      "tipo": "pagina_fabricante",
+      "url": "https://risemode.com/p/water-cooler-black-240mm-argb"
+    }
+  ]
+}

@@ -170,6 +170,7 @@
  "confirmado_por e confirmado_em vão juntos": "confirmado_por and confirmado_em go together",
  "confirmado_por só aceita: usuario": "confirmado_por only accepts: usuario",
  "contorno deve ser [x0, y0, x1, y1] com x1 > x0 e y1 > y0": "contorno must be [x0, y0, x1, y1] with x1 > x0 and y1 > y0",
+ "controladora_posicao só vale para gabinete": "controladora_posicao only applies to a case",
  "coordenada negativa": "negative coordinate",
  "dado sintético de teste": "synthetic test data",
  "destino inválido: {ref!r} (use componente.porta ou -)": "invalid destination: {ref!r} (use component.port or -)",

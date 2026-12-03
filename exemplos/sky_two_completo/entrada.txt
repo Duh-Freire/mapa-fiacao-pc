@@ -1,0 +1,71 @@
+# Simulação completa da skill (03/12/2026): a montagem real Sky Two de 22/11/2026, agora com o gabinete pesquisado.
+# MSI B560M PRO-E + gabinete Montech SKY TWO (4 fans ARGB de fábrica e controladora GYPCB-22065B-1) + water cooler
+# Rise Mode RM-WCB-04-ARGB de 240 mm no topo + fonte Gamemax GP-750. PC montado: ligações feitas.
+# Etapa 3 (03/12/2026, Duh-Freire): confirmou a ficha do SKY TWO, a posição dos fans laterais medida na foto oficial,
+# o manual da B560M PRO-E (medidas, posições e limites dos headers) e os cabos da GP-750; disse como terminam os
+# cabos do painel frontal (USB 3.0 de 19 pinos, HD AUDIO, Power SW e LEDs; o USB-C fica sem ligação).
+# Nenhum valor elétrico ou medida é escrito aqui: tudo vem do catálogo, cada um com a sua fonte.
+
+build sky-two-completo "Sky Two: B560M PRO-E + SKY TWO + RM-WCB-04-ARGB 240 mm" 2026-12-03
+observacoes "Montagem de 22/11/2026, conferida de novo em 03/12/2026. Os 4 fans de fábrica do SKY TWO e o water cooler vão na controladora do gabinete; a placa só dá o sinal PWM (CPU_FAN1) e alimenta a bomba (SYS_FAN1). A B560M PRO-E não tem conector RGB, ARGB nem USB-C interno."
+
+componente mb       = MSI | B560M PRO-E | rev=null | bios=2.D1 | nome_curto=placa-mãe
+componente gab      = Montech | SKY TWO | rev=null | nome_curto="Sky Two"
+componente ctrl     = Montech | GYPCB-22065B-1 | rev=null | nome="Controladora Montech Sky Two" | nome_curto=controladora
+componente fonte    = Gamemax | GP 750 | rev=null | nome_curto=GP-750
+componente radiador = Rise Mode | Water Cooler Black 240mm ARGB RM-WCB-04-ARGB radiador | rev=null | nome_curto=radiador
+componente r1       = Rise Mode | Water Cooler Black 240mm ARGB RM-WCB-04-ARGB fan | rev=null | nome="Fan R1 do radiador" | nome_curto=R1
+componente r2       = Rise Mode | Water Cooler Black 240mm ARGB RM-WCB-04-ARGB fan | rev=null | nome="Fan R2 do radiador" | nome_curto=R2
+componente bomba    = Rise Mode | Water Cooler Black 240mm ARGB RM-WCB-04-ARGB bomba | rev=null | nome="Bomba Rise Mode (logo ARGB)" | nome_curto=bomba
+componente g1       = Montech | Fan de gabinete genérico | rev=null | nome="Fan lateral L1 (RX120)" | nome_curto=L1
+componente g2       = Montech | Fan de gabinete genérico | rev=null | nome="Fan lateral L2 (RX120)" | nome_curto=L2
+componente g3       = Montech | Fan de gabinete genérico | rev=null | nome="Fan da cobertura da fonte (RX120)" | nome_curto=S1
+componente g4       = Montech | Fan de gabinete genérico | rev=null | nome="Fan traseiro (AX120)" | nome_curto=T
+componente botao    = Montech | Botão LED do gabinete | rev=null
+
+# --- energia ---
+ligar fonte.atx24 -> mb.atx_pwr1 | cabo="24 pinos" | feito
+ligar fonte.cpu_eps -> mb.cpu_pwr1 | cabo="CPU 8 pinos (as duas metades do 4+4 juntas)" | feito | nota="O 2º cabo de CPU da GP-750 fica guardado: a placa tem um conector só."
+ligar ctrl.power_in -> fonte.sata1 | cabo="Energia da controladora (SATA)" | feito | nota="Da fonte para o POWER IN, lado esquerdo da controladora."
+
+# --- velocidade dos fans: a placa comanda a controladora ---
+ligar ctrl.pwm_in -> mb.cpu_fan1 | cabo="Sinal PWM (cabo Connect MB for fan PWM)" | feito | nota="PWM-IN, lado direito da controladora, para o CPU_FAN1 (o da direita na borda de cima, perto das memórias)."
+ligar bomba.motor -> mb.sys_fan1 | cabo="Energia da bomba (3 pinos)" | feito | nota="SYS_FAN1 é o da esquerda, ao lado do CPU_FAN1. No BIOS, SYS_FAN1 em modo PWM: a bomba fica sempre a 100%."
+ligar r1.motor -> ctrl.fan6 | cabo="Motor do fan R1 do radiador (4 pinos)" | feito | nota="Servem quaisquer duas FAN livres."
+ligar r2.motor -> ctrl.fan5 | cabo="Motor do fan R2 do radiador (4 pinos)" | feito
+ligar g1.motor -> ctrl.fan1 | cabo="Motor do fan lateral L1 (4 pinos)" | feito | nota="A FAN1 (conector branco) precisa ter fan: a rotação que o BIOS lê vem dela."
+ligar g2.motor -> ctrl.fan2 | cabo="Motor do fan lateral L2 (4 pinos)" | feito
+ligar g3.motor -> ctrl.fan3 | cabo="Motor do fan da cobertura da fonte (4 pinos)" | feito
+ligar g4.motor -> ctrl.fan4 | cabo="Motor do fan traseiro (4 pinos)" | feito
+
+# --- LEDs ARGB (5 V) ---
+ligar g1.argb -> ctrl.out1 | cabo="LED ARGB do fan L1 (3 pinos)" | feito | nota="OUT1 a OUT4 em qualquer ordem."
+ligar g2.argb -> ctrl.out2 | cabo="LED ARGB do fan L2 (3 pinos)" | feito
+ligar g3.argb -> ctrl.out3 | cabo="LED ARGB do fan da cobertura (3 pinos)" | feito
+ligar g4.argb -> ctrl.out4 | cabo="LED ARGB do fan traseiro (3 pinos)" | feito
+ligar r1.argb -> ctrl.out5 | cabo="LED ARGB do fan R1 do radiador (3 pinos)" | feito | nota="R1 na OUT5; R2 e a bomba encaixados em cadeia."
+ligar r2.argb -> r1.argb_passagem | cabo="LED ARGB do fan R2 (3 pinos)" | feito
+ligar bomba.argb -> r2.argb_passagem | cabo="LED ARGB da logo da bomba (3 pinos)" | feito
+ligar botao.sw -> ctrl.fan_led_sw | cabo="Botão LED do topo do gabinete" | feito
+ligar ctrl.argb_in -> - | cabo="Cabo ARGB IN (plugues IN VDG e For old Gigabyte MB only)" | intencionalmente_desconectado | nota="Fica solto: a B560M PRO-E não tem conector RGB nem ARGB; os efeitos mudam no botão LED."
+
+# --- painel frontal ---
+ligar gab.painel_usb3 -> mb.jusb2 | cabo="USB 3.0 do painel (19 pinos)" | feito
+ligar gab.painel_audio -> mb.jaud1 | cabo="HD AUDIO" | feito
+ligar gab.painel_f_panel -> mb.jfp1 | cabo="Power SW e LEDs" | feito | nota="Fios de LED têm + e −: siga o desenho do JFP1 no manual."
+ligar gab.painel_typec -> - | cabo="USB-C do painel" | intencionalmente_desconectado | nota="A B560M PRO-E não tem conector USB-C interno: a porta USB-C da frente fica sem funcionar."
+
+cadeia ch-out5 = ctrl.out5 : r1, r2, bomba
+
+bios mb | versoes=2.D1 | menu=Hardware Monitor > SYS_FAN1 | config=Modo | valor=PWM | conferir_no_primeiro_boot | motivo="Bomba de 3 pinos no SYS_FAN1, que sai de fábrica em modo DC: em PWM ela recebe 12 V constantes e gira sempre a 100%." | fonte=msi-b560mproe-p17
+
+montagem radiador = topo | componente=radiador | aprovado_por=Duh-Freire | aprovado_em=2026-12-03
+opcao topo | titulo="A. Radiador no topo" | situacao=recomendada | resumo="Segue a ficha da Montech: o topo aceita radiador de 120/240/280/360 mm." | ponto="R1 e R2 no topo jogam o ar quente do processador para fora." | ponto="Os 2 fans laterais e o da cobertura da fonte puxam ar frio; o traseiro tira." | ponto="Fluxo de ar (regra geral): entram 3 × 120 mm, saem 3 × 120 mm." | fonte=montech-sky-two-ficha | nota_fonte="Tabela Radiator Support (acesso em 03/12/2026)."
+opcao traseira | titulo="B. Radiador na traseira" | situacao=nao_consta_na_ficha | resumo="A traseira do SKY TWO aceita só radiador de 120 mm; o de 240 mm não cabe ali." | ponto="Só serviria com um water cooler de 120 mm." | fonte=montech-sky-two-ficha | nota_fonte="Mesma página."
+
+fan fr1 = r1 | rotulo=R1 | montagem=topo | sentido=saida | no_radiador
+fan fr2 = r2 | rotulo=R2 | montagem=topo | sentido=saida | no_radiador
+fan fl1 = g1 | rotulo=L1 | montagem=lateral | sentido=entrada | tamanho=120 | fonte=montech-sky-two-ficha
+fan fl2 = g2 | rotulo=L2 | montagem=lateral | sentido=entrada | tamanho=120 | fonte=montech-sky-two-ficha
+fan fs1 = g3 | rotulo=S1 | montagem=shroud | sentido=entrada | tamanho=120 | fonte=montech-sky-two-ficha
+fan ft  = g4 | rotulo=T | montagem=traseira | sentido=saida | tamanho=120 | fonte=montech-sky-two-ficha

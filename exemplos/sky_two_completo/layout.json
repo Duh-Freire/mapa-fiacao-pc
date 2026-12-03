@@ -1,0 +1,49 @@
+{
+  "avisos": [
+    {
+      "codigo": "FAN_LATERAL_FONTE",
+      "mensagem": "Side fans: column center 113 mm from the front panel (±10 mm); they sit on the wall opposite the glass, behind the tray, and blow toward the glass (source: montech-sky-two-foto).",
+      "refs": []
+    },
+    {
+      "codigo": "HUB_APROX",
+      "mensagem": "The case controller sits behind the tray, top; it is drawn dashed at an approximate position (source: obs-sky-two-controladora).",
+      "refs": []
+    }
+  ],
+  "defeitos": [],
+  "escala_gabinete": "1:5",
+  "folhas": 4,
+  "formato_de_seguranca": false,
+  "formatos": {
+    "gabinete.energia": {
+      "arranjo": 0,
+      "cabos": 11,
+      "cruzamentos_com_salto": 0,
+      "formato": "completo",
+      "tentativas": [
+        0
+      ]
+    },
+    "gabinete.led": {
+      "arranjo": 0,
+      "cabos": 10,
+      "cruzamentos_com_salto": 0,
+      "formato": "completo",
+      "tentativas": [
+        0
+      ]
+    },
+    "placa": {
+      "aprox": false,
+      "arte": false,
+      "chamadas": 7,
+      "esc": 0.5,
+      "formato": "completo"
+    }
+  },
+  "verificador": {
+    "completo": "ok",
+    "rapido": "ok"
+  }
+}

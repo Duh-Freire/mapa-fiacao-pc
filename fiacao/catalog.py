@@ -13,7 +13,7 @@ A chave é normalizada (minúsculas, espaços colapsados; revisão ausente = vaz
 Cada porta e cada fonte é conferida contra as definições `Port` e `Source` do schema.
 
 Campos opcionais de layout (schema 1.2, ver `CAMPOS_LAYOUT`): `form_factor`, `ilustracao`, `dimensoes_mm`, `tamanho_mm`,
-`iluminacao`, `montagens`, `arquitetura` (+ `arquitetura_fonte`), `gpu_max_mm`, `cooler_max_mm`, `painel_frontal`, `potencia_w`, `potencia_recomendada_w`,
+`iluminacao`, `montagens`, `arquitetura` (+ `arquitetura_fonte`), `controladora_posicao`, `gpu_max_mm`, `cooler_max_mm`, `painel_frontal`, `potencia_w`, `potencia_recomendada_w`,
 `conectores_energia` (placa de vídeo: 0 = só o slot),
 `modular`, `pontos_ref`, `nome_curto`. Toda medida cita uma fonte que existe em `sources` da própria entrada; sem fonte,
 a medida fica ausente (o desenho mostra tracejado). Porta pode ter `coordenadas` (mm do canto superior esquerdo da
@@ -43,7 +43,7 @@ CAMPOS_ENTRADA = {"marca", "modelo", "revisao", "tipo", "nome", "sources", "port
 # (ver text_pipeline._usa_layout); assim um build antigo continua com os mesmos bytes.
 CAMPOS_LAYOUT = (
     "nome_curto", "form_factor", "ilustracao", "dimensoes_mm", "tamanho_mm", "iluminacao", "montagens",
-    "arquitetura", "arquitetura_fonte", "gpu_max_mm", "cooler_max_mm", "painel_frontal", "potencia_w", "potencia_recomendada_w", "modular", "pontos_ref", "fotos",
+    "arquitetura", "arquitetura_fonte", "controladora_posicao", "gpu_max_mm", "cooler_max_mm", "painel_frontal", "potencia_w", "potencia_recomendada_w", "modular", "pontos_ref", "fotos",
     "conectores_energia",
 )
 CAMPOS_OPCIONAIS = {"revisao_candidatas", "curadoria", *CAMPOS_LAYOUT}
@@ -52,7 +52,7 @@ CAMPOS_OPCIONAIS = {"revisao_candidatas", "curadoria", *CAMPOS_LAYOUT}
 def fontes_do_layout(obj: dict) -> list[str]:
     """Ids de fonte citados pelos campos de layout de um componente/entrada (medidas, montagens, ilustração, guias)."""
     ids: set[str] = set()
-    for campo in ("dimensoes_mm", "ilustracao", "gpu_max_mm", "cooler_max_mm", "painel_frontal", "potencia_w", "potencia_recomendada_w",
+    for campo in ("dimensoes_mm", "ilustracao", "gpu_max_mm", "cooler_max_mm", "painel_frontal", "controladora_posicao", "potencia_w", "potencia_recomendada_w",
                   "conectores_energia"):
         v = obj.get(campo)
         if isinstance(v, dict) and v.get("fonte"):

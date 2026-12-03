@@ -367,6 +367,16 @@
           "description": "Fonte (id em sources) de onde vem a arquitetura do gabinete.",
           "$ref": "#/$defs/Id"
         },
+        "controladora_posicao": {
+          "description": "Gabinete: onde fica a controladora/hub de fans e ARGB que vem com ele (região aproximada, com fonte). Sem este campo a controladora não é desenhada.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["regiao", "fonte"],
+          "properties": {
+            "regiao": {"enum": ["atras_da_bandeja_topo", "atras_da_bandeja_meio", "atras_da_bandeja_baixo", "frente"]},
+            "fonte": {"$ref": "#/$defs/Id"}
+          }
+        },
         "montagens": {
           "type": "array",
           "items": {

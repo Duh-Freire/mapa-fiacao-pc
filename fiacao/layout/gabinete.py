@@ -36,6 +36,7 @@ PSU_PADRAO = (140.0, 86.0)              # profundidade x altura, só para peça 
 GPU_PADRAO = (200.0, 40.0)
 BOMBA_LADO = 60.0
 TXT_FONTE_ATRAS = "fonte atrás da bandeja"
+HUB_W, HUB_H = 62.0, 34.0               # caixa da controladora do gabinete (nenhuma ficha dá a medida: só o lugar aproximado)
 R_SIMBOLO = 7.0                         # raio do símbolo ⊗ / ⊙ do fan lateral
 TORRE_LARG, TORRE_PROF = 125.0, 75.0     # air cooler sem medida: tracejado neste tamanho (medida não informada)
 FAN_TORRE = 25.0                        # espessura do fan do air cooler (perfil, no lado da frente)
@@ -100,6 +101,7 @@ class Geo:
     fora_da_ficha: bool = False
     avisos: list = field(default_factory=list)
     camara_dupla: bool = False
+    hub: dict | None = None         # controladora do gabinete atrás da bandeja (tracejada, posição aproximada)
 
 
 def _normal(local):
@@ -282,21 +284,39 @@ def montar_geo(cena: Cena, arte, k: float = 1.0) -> Geo:
             fx_ = radiador["x"] + radiador["w"] - 7
             caixas.append((fx_ - 14, radiador["y"], fx_ + 20, radiador["y"] + radiador["h"] + 75))
 
-        def bate(yy):
-            a = (painel[0] - 3, yy - 3, painel[0] + painel[2] + 3, yy + painel[3] + 3)
-            return any(not (c[2] < a[0] or c[0] > a[2] or c[3] < a[1] or c[1] > a[3]) for c in caixas)
-        yy = painel[1]
-        while bate(yy) and yy < H / 2:
-            yy += 10
-        painel = (painel[0], yy, painel[2], painel[3])
+        def descer(px):
+            def bate(yy):
+                a = (px - 3, yy - 3, px + painel[2] + 3, yy + painel[3] + 3)
+                return any(not (c[2] < a[0] or c[0] > a[2] or c[3] < a[1] or c[1] > a[3]) for c in caixas)
+            yy = PAREDE + 1
+            while bate(yy) and yy < H / 2:
+                yy += 10
+            return (px, yy, painel[2], painel[3])
+        painel = descer(painel[0])
 
     # ---- fans da lateral: círculos de contorno entre quem olha e a placa, na metade da frente da área útil
     laterais = {mid: sorted(lista, key=lambda f: f.id) for mid, lista in por_mont.items() if cena.mont_gab[mid]["local"] == "lateral"}
     if laterais:
         teto = max(PAREDE + 4, topo_min - 2)
         if painel is not None:
-            teto = max(teto, painel[1] + painel[3] + 4)
+            # faixa x da coluna da frente (mesma conta de _fans_laterais): o painel só empurra o teto se ficar em cima dela
+            t1 = max(f.tamanho or 120.0 for lista in laterais.values() for f in lista)
+            pos1 = next((cena.mont_gab[m].get("posicao") for m in sorted(laterais) if cena.mont_gab[m].get("posicao")), None)
+            cx0 = (min(D - pos1["frente_mm"] - t1 / 2, D - PAREDE - 2 - t1) if pos1 and pos1.get("frente_mm") is not None
+                   else min((D / 2 + D - PAREDE - 2) / 2 - t1 / 2, D - PAREDE - 2 - t1))
+
+            def em_cima(pn):
+                return not (pn[0] + pn[2] < cx0 or pn[0] > cx0 + t1) and pn[1] + pn[3] + 4 > teto
+            if em_cima(painel):                         # tenta encostar o painel na parede da frente, fora da coluna
+                alt = descer(D - PAREDE - 2 - painel[2])
+                if not em_cima(alt) or alt[1] < painel[1]:
+                    painel = alt
+            if em_cima(painel):
+                teto = max(teto, painel[1] + painel[3] + 4)
         piso_util = H - PAREDE - 4 - faixa_piso
+        if shroud_y is not None:                        # com shroud, a coluna fica acima dele e dos fans deitados nele
+            no_shroud = [g.y for g in fans if cena.mont_gab[g.fan.mid]["local"] == "shroud"]
+            piso_util = min(piso_util, min(no_shroud + [shroud_y]) - 4)
         pos = next((cena.mont_gab[m].get("posicao") for m in sorted(laterais) if cena.mont_gab[m].get("posicao")), None)
         src = next((s for s in (cena.build.get("sources") or []) + ((cena.gab or {}).get("sources") or []) if pos and s.get("id") == pos.get("fonte")), None)
         fl, rad_lat, av_lat = _fans_laterais(laterais, D, teto, piso_util, rad_mid, pos, src)
@@ -344,8 +364,36 @@ def montar_geo(cena: Cena, arte, k: float = 1.0) -> Geo:
                  "tracejada": not (d.get("profundidade") and d.get("largura"))}
     # ---- radiador fora da ficha do fabricante (só aviso no desenho)
     fora = any(v["codigo"] == "RADIADOR_MONTAGEM" and v["situacao"] != "atende" for v in _verifs(cena))
+    hub = _hub(cena, D, H, (PLACA_X, PY, pw, ph), bomba, avisos, k)
     return Geo(D, H, conhecida, (PLACA_X, PY, pw, ph), p_conhecida, arte, (arte.k if arte else 1.0), PT, fonte, gpu, fans,
-               radiador, bomba, shroud_y, painel, fora, avisos, cam)
+               radiador, bomba, shroud_y, painel, fora, avisos, cam, hub)
+
+
+def _hub(cena: Cena, D, H, placa, bomba, avisos, k=1.0):
+    """Controladora do gabinete: só com `controladora_posicao` (região com fonte) no gabinete e uma controladora no build.
+    É desenhada tracejada (atrás da bandeja ou da frente) numa posição aproximada; sem a região, não é desenhada."""
+    pos = (cena.gab or {}).get("controladora_posicao")
+    comp = next((c for c in cena.comps.values() if c["tipo"] == "controladora"), None)
+    if not pos or comp is None or cena.placa is None:
+        return None
+    px, py, pw, ph = placa
+    regiao = pos["regiao"]
+    texto = {"frente": tr("atrás do painel da frente"), "atras_da_bandeja_topo": tr("atrás da bandeja, em cima"),
+             "atras_da_bandeja_meio": tr("atrás da bandeja, no meio"), "atras_da_bandeja_baixo": tr("atrás da bandeja, embaixo")}[regiao]
+    t1 = nome_curto(comp)
+    HUB_W_ = max(HUB_W, largura_texto(t1, 5.5 * k) * 1.1 + 12, largura_texto(texto, 5.0 * k) * 1.1 + 12)   # o nome cabe dentro
+    HUB_H_ = max(HUB_H, 10.0 * k * ENTRELINHA + 14)
+    if regiao == "frente":
+        x, y = D - PAREDE - 30 - HUB_W_, py + ph / 2 - HUB_H_ / 2
+    else:
+        x = px + 8                                       # do lado da traseira da placa: longe das mangueiras, que vão para a frente
+        if bomba is not None and x + HUB_W_ > bomba["x"] - bomba["lado"] / 2 - 4:
+            x = max(px + 2, bomba["x"] - bomba["lado"] / 2 - 4 - HUB_W_)
+        y = {"atras_da_bandeja_topo": py + 24, "atras_da_bandeja_meio": py + ph / 2 - HUB_H_ / 2}.get(regiao, py + ph - HUB_H_ - 12)
+    src = next((s_ for s_ in (cena.build.get("sources") or []) + ((cena.gab or {}).get("sources") or []) if s_.get("id") == pos["fonte"]), None)
+    avisos.append(("HUB_APROX", tr("A controladora do gabinete fica {onde} e foi desenhada tracejada numa posição aproximada (fonte: {id}).",
+                                   onde=texto, id=(src or {}).get("id", pos["fonte"]))))
+    return {"comp": comp, "x": round(x, 1), "y": round(y, 1), "w": round(HUB_W_, 1), "h": round(HUB_H_, 1), "t1": t1, "t2": texto}
 
 
 def _aviso_lateral(pos, src):
@@ -699,6 +747,47 @@ def _texto_rad(rad, geo) -> str:
     return tr("radiador {tam} · medida não informada", tam=f"{rad['tamanho']:g}")
 
 
+def _pos_texto_rad(rt, tx, cyr, rad, geo, k):
+    """Onde vai o rótulo do radiador do topo ou do piso: [(y da 1ª linha, linhas)].
+
+    O normal é uma linha no meio do radiador. Num gabinete grande (escala menor) o texto fica mais largo que o vão entre
+    as setas de ar dos fans presos no radiador: então ele quebra em duas linhas no mesmo vão; se não couber, fica só
+    "radiador {tam}" (o contorno tracejado e a nota da figura já dizem que a medida não é oficial); por último desce
+    para logo abaixo dos fans, longe das setas."""
+    tam = 5.2 * k
+    setas = []                                          # setas de ar (cx ± 11) e corpo dos fans presos no radiador
+    for g_ in geo.fans:
+        if g_.lateral or g_.vertical or not (rad["x"] - 1 <= g_.centro[0] <= rad["x"] + rad["w"] + 1):
+            continue
+        if abs(g_.centro[1] - cyr) > rad["h"] / 2 + g_.h + 2:
+            continue
+        setas.append((g_.centro[0] - 11, g_.y - 15, g_.centro[0] + 11, g_.y - 2))
+        setas.append((g_.x, g_.y, g_.x + g_.w, g_.y + g_.h))
+
+    def cabe(linhas, y0):
+        larg = max(largura_texto(l_, tam) for l_ in linhas) * 1.1
+        caixa = (tx - larg / 2, y0 - tam, tx + larg / 2, y0 + 5.6 * k * (len(linhas) - 1) + 2 * k)
+        return not any(not (o[2] <= caixa[0] or o[0] >= caixa[2] or o[3] <= caixa[1] or o[1] >= caixa[3]) for o in setas)
+
+    um = [rt]
+    if cabe(um, cyr + 2.5 * k):
+        return [(cyr + 2.5 * k, um)]
+    if " · " in rt:
+        dois = rt.split(" · ", 1)
+        if cabe(dois, cyr - 0.3 * k):
+            return [(cyr - 0.3 * k, dois)]
+        curto = [dois[0]]
+        if cabe(curto, cyr + 2.5 * k):
+            return [(cyr + 2.5 * k, curto)]
+    fundo = max([g_.y + g_.h for g_ in geo.fans if not g_.lateral and abs(g_.centro[1] - cyr) <= rad["h"] / 2 + g_.h + 2]
+                + [rad["y"] + rad["h"]])
+    if rad["local"] == "inferior":                      # no piso os fans ficam em cima: o texto sobe
+        topo = min([g_.y for g_ in geo.fans if not g_.lateral and abs(g_.centro[1] - cyr) <= rad["h"] / 2 + g_.h + 2]
+                   + [rad["y"]])
+        return [(topo - 4 * k, um)]
+    return [(fundo + 7 * k, um)]
+
+
 class Vista:
     """Uma vista lateral (uma camada). `desenhar` devolve (conteúdo SVG, caixa, informações)."""
 
@@ -734,6 +823,10 @@ class Vista:
             return ("bomba", geo.bomba)
         if t == "placa_video" and geo.gpu:
             return ("gpu", geo.gpu)
+        if t == "controladora" and geo.hub and geo.hub["comp"]["id"] == comp_id:
+            return ("hub", geo.hub)
+        if t == "botao" and geo.painel and geo.hub:          # o botão de LED fica no painel do gabinete
+            return ("painel", geo.painel)
         fans = self._fans_de(comp_id)
         if len(fans) == 1:
             return ("fan", fans[0])
@@ -786,6 +879,8 @@ class Vista:
                         pr = dict(base, origem=("fonte", geo.fonte), destino_fan=outro[1])
                         pr["chega"], pr["chega_dir"] = _borda_fan(outro[1])
                         ped.append(pr)
+                    elif outro[0] == "hub":
+                        ped.append(dict(base, origem=("fonte", geo.fonte), hub_destino=True))
                     else:
                         soltos.append((it, "a peça não tem ponto de ligação no desenho"))
                 else:                                        # elo de cadeia entre duas peças (ex.: ARGB de fan para fan)
@@ -796,12 +891,16 @@ class Vista:
                         retas.append((pid, it, _reta_entre(a_o[1], a_d[1])))
                     elif a_o[0] == "fan" and a_d[0] == "fan" and _vizinhos_lateral(a_o[1], a_d[1]):
                         retas.append((pid, it, _reta_lateral(a_o[1], a_d[1])))
+                    elif a_d[0] == "hub":
+                        ped.append(dict(base, origem=a_o, hub_destino=True))
                     else:
                         ponto, lado = _chegada_em(a_d)
                         if ponto is None:
                             soltos.append((it, "a peça não tem ponto de ligação no desenho"))
                         else:
                             ped.append(dict(base, origem=a_o, chega=ponto, chega_dir=lado))
+        if geo.hub:
+            _chegadas_no_hub(ped, geo.hub)
         return self._ancorar(ped, arranjo), retas, soltos
 
     def _ancorar(self, ped, arranjo):
@@ -924,6 +1023,10 @@ class Vista:
         if fonte and fonte.get("atras"):          # câmara dupla: contorno tracejado (linha escondida), por cima da placa
             s.append(f'<rect x="{fonte["x"]:g}" y="{fonte["y"]:g}" width="{fonte["w"]:g}" height="{fonte["h"]:g}" rx="3" class="fonte-atras"'
                      f'{mk("arte", "fonte", "fonte")}/>')
+        if geo.hub:                               # controladora atrás da bandeja: contorno tracejado e nome dentro
+            hb = geo.hub
+            s.append(f'<rect x="{hb["x"]:g}" y="{hb["y"]:g}" width="{hb["w"]:g}" height="{hb["h"]:g}" rx="2" class="fonte-atras"'
+                     f'{mk("arte", "hub", "hub")}/>')
         rot_fonte_fora = False
         if fonte and not fonte.get("atras"):
             fx, fy, fw, fh = fonte["x"], fonte["y"], fonte["w"], fonte["h"]
@@ -1002,7 +1105,13 @@ class Vista:
                 if len(presos) >= 3 and len(presos) % 2 == 1:
                     meio = len(presos) // 2
                     tx = (presos[meio - 1] + presos[meio]) / 2
-                s.append(f'<text x="{tx:g}" y="{cyr + 2.5 * k:g}" class="rot-d" text-anchor="middle"{mk("texto", "radiador.t", "radiador", True)}>{e(rt)}</text>')
+                for ty_, linhas in _pos_texto_rad(rt, tx, cyr, rad, geo, k):
+                    if len(linhas) == 1:
+                        s.append(f'<text x="{tx:g}" y="{ty_:g}" class="rot-d" text-anchor="middle"{mk("texto", "radiador.t", "radiador", True)}>{e(linhas[0])}</text>')
+                    else:
+                        s.append(f'<text x="{tx:g}" y="{ty_:g}" class="rot-d" text-anchor="middle"{mk("texto", "radiador.t", "radiador", True)}>'
+                                 + "".join(f'<tspan x="{tx:g}" dy="{0 if i == 0 else 5.6 * k:g}">{e(l_)}</tspan>' for i, l_ in enumerate(linhas))
+                                 + '</text>')
             elif rad["local"] == "lateral":            # na margem de cima do retângulo, acima do primeiro fan
                 s.append(f'<text x="{cxr:g}" y="{rad["y"] + 3 + 5.2 * k:g}" class="rot-d" text-anchor="middle"{mk("texto", "radiador.t", "radiador", True)}>{e(rt)}</text>')
             else:
@@ -1112,6 +1221,31 @@ class Vista:
                 psu_caixas.append((fx_ - 1, yb_ - fs * k, fx_ + w_ + 1, yb_ + 1.5))
                 ext(fx_ - 1, yb_ - fs * k, fx_ + w_ + 1, yb_ + 1.5)
 
+        # ---- rótulo da controladora (dentro do contorno tracejado, longe dos conectores da placa e da bomba)
+        hub_caixas: list = []
+        if geo.hub:
+            hb = geo.hub
+            obst_h = [c for c in ocupado] + psu_caixas + [(x_ - 5, y_ - 5, x_ + 5, y_ + 5) for _r, (x_, y_) in geo.PT.items()]
+            if bomba:
+                obst_h.append(_cx_bomba(bomba))
+            obst_h += [(g_.x, g_.y, g_.x + g_.w, g_.y + g_.h) for g_ in geo.fans]
+            linhas_h = [(hb["t1"], 5.5), (hb["t2"], 5.0)]       # 5.0: 2,5 mm impressos em 1:2 (mínimo da NBR)
+            regiao_h = (hb["x"] + 4, hb["y"] + 4, hb["x"] + hb["w"] - 4, hb["y"] + hb["h"] - 4)
+            achou_h = None
+            for n_l in (2, 1):
+                achou_h = _achar_bloco(linhas_h[:n_l], k, regiao_h, obst_h, passo=1.5)
+                if achou_h:
+                    linhas_h = linhas_h[:n_l]
+                    break
+            if achou_h:
+                hx_, hy_ = achou_h
+                for i_, (txt, fs) in enumerate(linhas_h):
+                    yb_ = hy_ + sum(f2 * k * ENTRELINHA for _, f2 in linhas_h[:i_]) + fs * k
+                    s.append(f'<text x="{hx_:g}" y="{yb_:.1f}" class="rot-fa{" em" if i_ else ""}" style="font-size:calc({fs:g}px*var(--k,1))"'
+                             f'{mk("texto", f"hub.t{i_ + 1}", "hub", True)}>{e(txt)}</text>')
+                    w_ = largura_texto(txt, fs * k) * 1.1
+                    hub_caixas.append((hx_ - 1, yb_ - fs * k, hx_ + w_ + 1, yb_ + 1.5))
+
         # ---- áreas que cabo não deve atravessar
         area = (PAREDE + 1, PAREDE + 1, D - PAREDE - 1, H - PAREDE - 1)
         proibidas, pecas = [], []
@@ -1127,6 +1261,7 @@ class Vista:
             pecas.append(((gpu["x"], gpu["y"], gpu["x"] + gpu["w"], gpu["y"] + gpu["h"]), 0))
             for (ex_, ey_) in gpu["energia"].values():
                 pecas.append(((ex_ - 8, ey_ - 3, ex_ + 8, ey_ + 2), 0))
+        proibidas += [(c_, 60) for c_ in hub_caixas]
         if fonte and fonte.get("atras"):
             proibidas += [(c_, 60) for c_ in psu_caixas]
         elif fonte:
@@ -1211,7 +1346,7 @@ class Vista:
         if self.camada == "led" and geo.painel:
             x0_, y0_, w_, h_ = geo.painel
             s.append(f'<g class="painel"><rect x="{x0_:g}" y="{y0_:g}" width="{w_:g}" height="{h_:g}" rx="2"{mk("peca", "painel", "painel")}/>'
-                     f'<text x="{x0_ + w_ / 2:g}" y="{y0_ + 6.8 * k:g}" text-anchor="middle"{mk("texto", "painel.t", "painel", True)}>painel</text></g>')
+                     f'<text x="{x0_ + w_ / 2:g}" y="{y0_ + 6.8 * k:g}" text-anchor="middle"{mk("texto", "painel.t", "painel", True)}>{e(tr("painel"))}</text></g>')
             ext(x0_, y0_, x0_ + w_, y0_ + h_)
         for tipo, obj, (x, y) in marcas_led:
             if tipo == "livre":
@@ -1322,6 +1457,27 @@ def _chegada_em(alvo):
     return None, None
 
 
+def _chegadas_no_hub(ped, hub):
+    """Cabos que chegam à controladora: cada um pela borda que olha para a peça de origem, espalhados ao longo dela."""
+    x, y, w, h = hub["x"], hub["y"], hub["w"], hub["h"]
+    cx, cy = x + w / 2, y + h / 2
+    por_lado: dict = {}
+    for pd in ped:
+        if not pd.get("hub_destino"):
+            continue
+        ox, oy = _centro(pd["origem"])
+        dx, dy = ox - cx, oy - cy
+        lado = ("dir" if dx > 0 else "esq") if abs(dx) * h > abs(dy) * w else ("baixo" if dy > 0 else "cima")
+        por_lado.setdefault(lado, []).append((ox if lado in ("cima", "baixo") else oy, pd))
+    for lado, lst in por_lado.items():
+        lst.sort(key=lambda t: t[0])
+        n = len(lst)
+        for i, (_, pd) in enumerate(lst):
+            fr = (i + 1) / (n + 1)
+            pd["chega"] = {"cima": (x + w * fr, y), "baixo": (x + w * fr, y + h), "esq": (x, y + h * fr), "dir": (x + w, y + h * fr)}[lado]
+            pd["chega_dir"] = lado
+
+
 def _vizinhos(a: FanG, b: FanG) -> bool:
     if a.fan.mid != b.fan.mid or not (a.fan.no_radiador and b.fan.no_radiador) or a.vertical != b.vertical or a.lateral or b.lateral:
         return False
@@ -1389,7 +1545,7 @@ def _lado_saida(tipo, obj, chega, limiar):
         return "cima" if chega[1] < _cx_bomba(obj)[1] + 20 else "baixo"
     if tipo == "gpu":
         return "cima"
-    if tipo == "fonte":
+    if tipo in ("fonte", "hub"):
         cx, cy = obj["x"] + obj["w"] / 2, obj["y"] + obj["h"] / 2
         dx, dy = chega[0] - cx, chega[1] - cy
         if abs(dx) > limiar * max(abs(dy), 1e-9):
